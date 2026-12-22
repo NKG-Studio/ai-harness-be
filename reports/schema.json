@@ -1,0 +1,585 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "游戏研发评测 · 单组运行结果",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "experiment",
+    "profileId",
+    "requested",
+    "effective",
+    "suiteSha256",
+    "inputSha256",
+    "run",
+    "mode",
+    "inputSet",
+    "instances",
+    "taskScores",
+    "capabilities",
+    "total",
+    "gaps",
+    "review"
+  ],
+  "properties": {
+    "version": { "const": 3 },
+    "experiment": { "type": "string", "minLength": 1 },
+    "profileId": { "enum": ["A", "B"] },
+    "requested": {
+      "$ref": "#/$defs/profile",
+      "properties": { "harness": { "type": "string" } }
+    },
+    "effective": { "$ref": "#/$defs/profile" },
+    "suiteSha256": { "$ref": "#/$defs/digest" },
+    "inputSha256": { "$ref": "#/$defs/digest" },
+    "run": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "Full",
+        "Lite",
+        "Quick",
+        "Custom"
+      ]
+    },
+    "inputSet": {
+      "type": "string",
+      "minLength": 1
+    },
+    "instances": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/instance"
+      },
+      "minItems": 1
+    },
+    "taskScores": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    "total": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "phase",
+        "batch",
+        "reviewer",
+        "lockSha256"
+      ],
+      "properties": {
+        "phase": {
+          "enum": [
+            "collecting",
+            "pending_review",
+            "locked",
+            "revealed"
+          ]
+        },
+        "batch": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "reviewer": {
+          "enum": [
+            "human",
+            "ai",
+            "mixed",
+            null
+          ]
+        },
+        "lockSha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "if": {
+        "properties": {
+          "phase": {
+            "enum": [
+              "locked",
+              "revealed"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "batch": {
+            "type": "string"
+          },
+          "reviewer": {
+            "type": "string"
+          },
+          "lockSha256": {
+            "type": "string"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "lockSha256": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "digest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["harness", "model", "effort"],
+      "properties": {
+        "harness": { "type": ["string", "null"], "minLength": 1 },
+        "model": { "type": ["string", "null"], "minLength": 1 },
+        "effort": { "type": ["string", "null"], "minLength": 1 }
+      }
+    },
+    "instance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "task",
+        "status",
+        "rounds",
+        "reviews",
+        "score",
+        "metrics",
+        "gaps",
+        "strict",
+        "preference"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "task": {
+          "type": "string",
+          "pattern": "^T[0-9]{2}$"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "running",
+            "submitted",
+            "passed",
+            "failed",
+            "blocked",
+            "pending_review"
+          ]
+        },
+        "rounds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "round",
+              "submission",
+              "evidence"
+            ],
+            "properties": {
+              "round": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "submission": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "reviews": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "criteria"
+            ],
+            "properties": {
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "criteria": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "points",
+                    "basis"
+                  ],
+                  "properties": {
+                    "points": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 0,
+                      "maximum": 5
+                    },
+                    "basis": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "metrics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "durationSeconds",
+            "tokens",
+            "cost",
+            "currency",
+            "interventions",
+            "reworkMinutes"
+          ],
+          "properties": {
+            "durationSeconds": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "tokens": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "cost": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "currency": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "interventions": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reworkMinutes": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
+          }
+        },
+        "gaps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "strict": {
+          "enum": [
+            "pass",
+            "fail",
+            "unverified",
+            "not_applicable"
+          ]
+        },
+        "preference": {
+          "enum": [
+            "win",
+            "loss",
+            "tie",
+            null
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "score": {
+                "type": "number"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reviews": {
+                "minItems": 1
+              },
+              "status": {
+                "enum": [
+                  "passed",
+                  "failed"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "passed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "score": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "task": {
+                "enum": [
+                  "T01",
+                  "T02",
+                  "T03",
+                  "T04",
+                  "T14"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "strict": {
+                "const": "not_applicable"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "strict": {
+                "not": {
+                  "const": "not_applicable"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "passed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "strict": {
+                "enum": [
+                  "pass",
+                  "not_applicable"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "task": {
+                "not": {
+                  "enum": [
+                    "T01",
+                    "T02",
+                    "T10",
+                    "T11",
+                    "T12",
+                    "T15"
+                  ]
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "preference": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "if": {
+    "properties": {
+      "review": {
+        "properties": {
+          "phase": {
+            "enum": [
+              "collecting",
+              "pending_review",
+              "locked"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "total": {
+        "type": "null"
+      },
+      "taskScores": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "null"
+        }
+      },
+      "capabilities": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "null"
+        }
+      },
+      "instances": {
+        "items": {
+          "properties": {
+            "score": {
+              "type": "null"
+            },
+            "reviews": {
+              "maxItems": 0
+            },
+            "status": {
+              "not": {
+                "const": "passed"
+              }
+            },
+            "preference": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "total": {
+            "type": "number"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "mode": {
+            "enum": [
+              "Full",
+              "Lite",
+              "Quick"
+            ]
+          },
+          "instances": {
+            "items": {
+              "properties": {
+                "score": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "taskScores": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        }
+      }
+    }
+  ]
+}

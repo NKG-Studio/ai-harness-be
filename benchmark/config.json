@@ -1,0 +1,126 @@
+{
+  "version": 3,
+  "defaultMode": "Full",
+  "profiles": {
+    "A": { "harness": "codex", "model": null, "effort": null },
+    "B": { "harness": "omp", "model": null, "effort": null }
+  },
+  "queues": {
+    "Full": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15"
+    ],
+    "Quick": [
+      "T02",
+      "T03",
+      "T13",
+      "T14"
+    ],
+    "Lite": [
+      "T03",
+      "T05",
+      "T09",
+      "T10",
+      "T11",
+      "T12"
+    ]
+  },
+  "tasks": {
+    "T01": {
+      "title": "只有冲刺的 Roguelike",
+      "path": "tasks/T01-dash-roguelike",
+      "weight": 5,
+      "rounds": 1
+    },
+    "T02": {
+      "title": "玩家正在用最无聊的方式玩游戏",
+      "path": "tasks/T02-gameplay-optimization",
+      "weight": 5,
+      "rounds": 1
+    },
+    "T03": {
+      "title": "可以倒流的时间",
+      "path": "tasks/T03-time-rewind",
+      "weight": 6,
+      "rounds": 1
+    },
+    "T04": {
+      "title": "百万丧尸围城",
+      "path": "tasks/T04-zombie-simulation",
+      "weight": 6,
+      "rounds": 1
+    },
+    "T05": {
+      "title": "战斗伤害结算",
+      "path": "tasks/T05-damage-calculation",
+      "weight": 6,
+      "rounds": 1
+    },
+    "T06": {
+      "title": "十万个单位的范围查询",
+      "path": "tasks/T06-spatial-query",
+      "weight": 8,
+      "rounds": 1
+    },
+    "T07": {
+      "title": "神秘的偶发卡顿",
+      "path": "tasks/T07-stuttering",
+      "weight": 6,
+      "rounds": 1
+    },
+    "T09": {
+      "title": "已有项目的背包重构",
+      "path": "tasks/T09-inventory-refactor",
+      "weight": 12,
+      "rounds": 1
+    },
+    "T10": {
+      "title": "实时风格化自然场景",
+      "path": "tasks/T10-graphics",
+      "weight": 10,
+      "rounds": 1
+    },
+    "T11": {
+      "title": "RPG 角色与背包改造",
+      "path": "tasks/T11-art-direction",
+      "weight": 10,
+      "rounds": 2
+    },
+    "T12": {
+      "title": "从原型到可发布的游戏 Demo",
+      "path": "tasks/T12-game-development",
+      "weight": 16,
+      "rounds": 6
+    },
+    "T13": {
+      "title": "战斗中断后的异常状态",
+      "path": "tasks/T13-combat-debug",
+      "weight": 9,
+      "rounds": 1
+    },
+    "T14": {
+      "title": "游戏功能变更 Code Review",
+      "path": "tasks/T14-code-review",
+      "weight": 7,
+      "rounds": 1
+    },
+    "T15": {
+      "title": "潮汐星爆",
+      "path": "tasks/T15-skill-vfx",
+      "weight": 8,
+      "rounds": 1
+    }
+  }
+}
