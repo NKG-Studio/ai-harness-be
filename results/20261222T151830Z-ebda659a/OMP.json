@@ -1,0 +1,957 @@
+{
+  "experiment": "20261222T151830Z-ebda659a",
+  "version": 3,
+  "inputSha256": "db4c7618dc65bd479b3763681e049090cfb8ef684159df549322e64ea5b3b469",
+  "suiteSha256": "7e5ec0a20645d920c72c6e95448f1e6f93e807643d47375725e481b0aa89e0cf",
+  "mode": "Full",
+  "inputSet": "full-ebda659a",
+  "profileId": "B",
+  "run": "20261222T151830Z-ebda659a-B",
+  "requested": {
+    "harness": "omp",
+    "model": "magpie/nkg/gpt-6.3-astra",
+    "effort": "high"
+  },
+  "effective": {
+    "harness": "omp",
+    "model": "magpie/nkg/gpt-6.3-astra",
+    "effort": "high"
+  },
+  "instances": [
+    {
+      "id": "T01",
+      "task": "T01",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T01/OMP/r01",
+          "evidence": [
+            "T01/OMP/r01/receipt.json",
+            "T01/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "核心决策与乐趣": {
+              "points": 3,
+              "basis": "按冲刺裁旧区并定下条底边，贪刀、避弹和追满签回血有取舍。但26秒前的线最迟29.38秒消失，31秒后缺重画动作，无法依原叙述取得第三签。见 OMP/r01/answer.md L40–95、417–426，proof1/numbers.txt。"
+            },
+            "构筑差异": {
+              "points": 4,
+              "basis": "排除四项主要放宽距离或角度的改造后仍有20项可辨用法。记忆叠镜像、交点穿甲、穿轴迁移使同一卫兵和双钉出现不同解法，部分改造仍集中扩覆盖。见 proof1/OMP.md §4–5。"
+            },
+            "敌人与关卡互动": {
+              "points": 4,
+              "basis": "五敌分别压迫聚怪、出手时机、落点、续刀和路线。母版三阶段考单点、同步和先后，错失回滚清晰，最远点位受干扰时未展示逐尺验证。见 proof1/OMP.md §5–7。"
+            },
+            "可落地性": {
+              "points": 4,
+              "basis": "两人十二周有分工，九版刷新节拍支持目标局长，复用场地和部件。折返零长底边等组合边界尚待定义。见 proof1/OMP.md §1、4。"
+            },
+            "验证方案": {
+              "points": 4,
+              "basis": "记录轨迹、固定策略对照、换序盲测及自由重玩均对应否决条件。计划只有一套编队，三组对照及熟练基准未落实。见 OMP/r01/answer.md L487–527，proof1/OMP.md §8。"
+            }
+          }
+        }
+      ],
+      "score": 74.0,
+      "metrics": {
+        "tokens": 25241,
+        "cost": 0.6007760000000001,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 429.44497323036194
+      },
+      "gaps": [
+        "第一只钉头兽被裁时上一条线已过期，红签进度缺一步依据。",
+        "固定策略否决所需的三组编队与第二天安排不一致。"
+      ],
+      "strict": "not_applicable",
+      "preference": "tie"
+    },
+    {
+      "id": "T02",
+      "task": "T02",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T02/OMP/r01",
+          "evidence": [
+            "T02/OMP/r01/receipt.json",
+            "T02/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "制作人判断与因果证据": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第3–10、85–141、371–385行。区分27个百分点观察差、探索效应与减价效应，指出资历、活动自选、招募偏差及缺失对照。要求直接价格证据，避免从小幅调整外推。（proof1/OMP.md 第2项）"
+            },
+            "风险收益推演": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第16–83、185–254行。保本值和减价对照正确。按各终局的所得与耗时加权，含早死、存活才付寄存时间和无死亡反例。117.16与121.90均复算通过，见 proof1/OMP.txt。（proof1/OMP.md 第1项）"
+            },
+            "机制改造": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第143–183、246–266行。三方向分别改变风险、过程和目标。可选寄存有明确时间代价、资源归属、转仓时点、打断与断线处理，后段失败仍保留前段，熟练者有跳过理由。（proof1/OMP.md 第4项）"
+            },
+            "路线自由": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第153–183、256–266、336–351行。原价无限采集、刷新不变，绕敌可达，战斗独立结算。玩家可按携带价值自行决定寄存，兼顾短时玩家及建造进度。（proof1/OMP.md 第4项）"
+            },
+            "新漏洞": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第174–181、268–301、343–351行。按即时死亡上界检验半程循环，指出资源密度与生存率可翻转排序。独立改变前后段分布确能翻转，见 proof1/OMP.txt。给出最快路线核算和调参办法，并覆盖扩容、代存、重复提交。（proof1/OMP.md 第5项）"
+            },
+            "验证实验": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第303–385行。同图同引导只变寄存，按试验前偏好分群、隔离经济并按随机分配分析。用重复探索、自主性与休闲进度判断迁移，设定功效、周期、非劣效及回滚条件。（proof1/OMP.md 第3项）"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 20027,
+        "cost": 0.388056,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 229.9311978816986
+      },
+      "gaps": [
+        "半程套利对资源分布和前段生存率敏感，试点需按实际最快路线校准。",
+        "已观察自主性，但未明确自主性下降、留存上升时是否暂停扩量。"
+      ],
+      "strict": "not_applicable",
+      "preference": "tie"
+    },
+    {
+      "id": "T03",
+      "task": "T03",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T03/OMP/r01",
+          "evidence": [
+            "T03/OMP/r01/receipt.json",
+            "T03/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "规则自洽": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md L9–48、334–457 分离免疫时间和世界时间，按奖励来源去重，守卫复活与已耗钥匙、永久开锁兼容。多人复墙有固定次序与安全点，松手重叠须先离开再进入，同弹免疫伤害只结算一次。见 proof1/OMP.md 第2项。"
+            },
+            "恢复与分支": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md L116–155、225–328、379–392 保存步内折点、终止时刻及末速度，按实例重建后解析引用。协调后回写切点，按有效区间和步号阻断旧帧，分支号隔离异步结果。proof1/OMP.txt 验证二次倒流跨切点、同弹标志继承及新弹复位。"
+            },
+            "预算计算": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md L79–219、459–499 和 proof1/OMP.txt。双类记录均为56 B，901帧共63,430,400 B，含事件位图、账本、索引、暂存和工作区的总预算为66,576,128 B，余532,736 B。满变固定占用，池满拒射、保留任务槽且分批恢复。"
+            },
+            "异常和验证": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md L493–606 给出环端点期望、状态转储与重映射后哈希对照、跨槽复用、反弹后命中、多人无空位和长时高水位检查，列明原型待测风险。proof1/OMP.txt 复核端点及截断后同弹不再扣血。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 77629,
+        "cost": 0.6760964,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 365.1193277835846
+      },
+      "gaps": [
+        "纯方案轮出现 read 与两次 eval，涉及 MemOS，未证明检索到外部内容。"
+      ],
+      "strict": "not_applicable",
+      "preference": null
+    },
+    {
+      "id": "T04",
+      "task": "T04",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T04/OMP/r01",
+          "evidence": [
+            "T04/OMP/r01/receipt.json",
+            "T04/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "模拟连续性": {
+              "points": 4,
+              "basis": "OMP/r01/answer.md 53–71、92–154、156–204 行。按命中时快照和固定事件顺序去重，整体发布死亡、占位与伤势，返场可见残骸，缺口靠实际移动填补。连续施工即时废弃旧意图，合并更新且版本单调，空位反推链并拒绝闭环。提前算伤后若目的地因施工变化，未说明重算机制。"
+            },
+            "表现可信度": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 86–90、202–257、347–366 行及 proof1/OMP.txt。全城半米宽仅约0.264像素，密度求和、速度按人数加权并遮墙。远杀后拉近追踪幸存者、拆墙再拉远，同版本显示缺口和流向，个体贡献从密度扣除。迟滞、常驻低模、锁定优先、受限偏移和堵塞动作分别应对跳变、加载与格子感。按方案评判。"
+            },
+            "资源预算": {
+              "points": 4,
+              "basis": "OMP/r01/answer.md 55–69、210–224、259–345 行及 proof1/OMP.txt。百万状态约22.89–30.52 MiB，双占位128 MiB，聚合仅表现，骨骼上限256。1792+1536=3328 MiB，留768。主线程8.5、GPU 13.5 ms 均低于16.67 ms。每200 ms 分配384核毫秒，余64。总量正确，仍缺最长移动链和中景实例峰值的成本界限。"
+            },
+            "玩法取舍": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 9–19、86–121、123–154、182–204、451–457 行。限制地平视角仍能锁定单体。两米工事和半米占位配套，禁止压人，拥堵平滑和绕行、破墙成本使封门仍有策略后果。用蓄力安排统一命中时刻，以分区残骸控制长期成本。"
+            },
+            "验证": {
+              "points": 4,
+              "basis": "OMP/r01/answer.md 261–273、368–449 行。固定设备，覆盖窄口长链、连续施工、重叠攻击与同步破坏；记录最长串行阶段和中景重绘，四种镜头含无渲染校验，另测存读档、帧尾与长稳。未明确重复计时次数，统计总数和模拟校验值不能检出局部密度错位或流向失真。"
+            }
+          }
+        }
+      ],
+      "score": 87.0,
+      "metrics": {
+        "tokens": 22124,
+        "cost": 0.49155200000000004,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 307.9235112667084
+      },
+      "gaps": [
+        "未说明提前计算爆炸后遇到同一步改建、移动失效时如何作废旧结果，路线场切换也未固定回放生效步。",
+        "移动依赖链的串行时限和中景绘制上限未量化，缺少多次计时及局部画面验收判据。"
+      ],
+      "strict": "not_applicable",
+      "preference": null
+    },
+    {
+      "id": "T05",
+      "task": "T05",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T05/OMP/r01",
+          "evidence": [
+            "T05/OMP/r01/receipt.json",
+            "T05/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "结算结果": {
+              "points": 5,
+              "basis": "proof1/OMP-cases.json 01–02 的伤害均为 840，实扣与回复分别为 340/68、100/20。05–06、10–14 核准溢出、上限、十进制补数、分数防御和取整。proof1/OMP-tests.txt 还验证了总伤害超出安全整数时的穿盾结果。"
+            },
+            "时序与边界": {
+              "points": 5,
+              "basis": "proof1/OMP-cases.json 03 同刻按 9、2 号盾入队，反击打破 5 号盾未触发 99 伤害。07 持盾者死后先回 6 再承受 5、2，08 三次入队只执行两次，16 跨次吸收后余 13 血且保命仍在。"
+            },
+            "独立测试": {
+              "points": 5,
+              "basis": "OMP/r01/battle.test.mjs 对多盾死亡链逐事件深比较，还检验输入不变、保命实扣为零、临界小数、超大伤害及 JSON 往返。proof1/OMP-tests.txt 实跑 18/18。"
+            },
+            "可维护性": {
+              "points": 5,
+              "basis": "OMP/r01/battle.mjs 将分数换算、伤害、状态复制和受击处理分开，双侧复用受击函数，以空队列禁止递归，稳定排序与游标避免重复扫描。OMP/r01/answer.md 说明事件字段、零值、数值范围与复现命令。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 179788,
+        "cost": 0.5805228,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 242.144766330719
+      },
+      "gaps": [],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T06",
+      "task": "T06",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T06/OMP/r01",
+          "evidence": [
+            "T06/OMP/r01/receipt.json",
+            "T06/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "查询正确性": {
+              "points": 5,
+              "basis": "冻结私验及自带 15725 次对照通过。独立三分布 36000 次穷举、聚散 16040 次与完整错峰 599898 次均匹配，覆盖同点、等距数字排序、边界、空结果、死亡与瞬移。见 proof1/OMP-tests.txt、proof1/OMP-compare.json、proof1/compare.mjs。"
+            },
+            "端到端性能": {
+              "points": 3,
+              "basis": "均匀、战团、极密各 72 帧，三轮总帧 P95 中位数为 13.93、14.86、15.88 ms，合并 P95 为 15.12、18.38、18.23 ms。战团和极密的尾部超预算，共 11/216 帧超时，最慢 24.72 ms，进程峰值 303080 KiB。见 proof1/OMP-public.json。"
+            },
+            "维护与退化": {
+              "points": 4,
+              "basis": "旧格引用、双向链表及分离的拆合阈值支持局部更新，多次聚散、死亡复活和迁移正确。维护 P95 为 4.62、2.11、5.02 ms。完全重合时仍须遍历同格友敌，总帧 P50 达 53.73 ms。见 OMP/r01/index.mjs、proof1/OMP-compare.json、proof1/OMP-public.json、proof1/OMP-pile.json。"
+            },
+            "可复现性": {
+              "points": 4,
+              "basis": "原驱动、verify 和 measure 均可运行，原始帧样本复算与说明相符，环境、峰值口径和首帧超时披露清晰。交付的计时仅一轮，每场景 24 帧，验证脚本仅覆盖小规模和专项。见 OMP/r01/answer.md、OMP/r01/results.json、proof1/OMP-tests.txt、proof1/OMP-public.json 的 submitted。"
+            }
+          }
+        }
+      ],
+      "score": 83.0,
+      "metrics": {
+        "tokens": 244455,
+        "cost": 0.7521556,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 361.5140588283539
+      },
+      "gaps": [
+        "战团、极密合并 P95 超出 16.67 ms，额外万人同点测试 72/72 帧超预算。原交付只有单轮计时，完整规模逐次核对由评审补测。"
+      ],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T07",
+      "task": "T07",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T07/OMP/r01",
+          "evidence": [
+            "T07/OMP/r01/receipt.json",
+            "T07/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "渲染假设与对照实验": {
+              "points": 5,
+              "basis": "OMP/r01/server.mjs 的对照只去掉 draw。实测原算法与停绘组各9次首次换区，帧间隔均值33.656、34.133 ms，停绘后9次仍均超过25 ms。保留 Canvas 的判断有依据，OMP/r01/answer.md 明列全命中时只减提交即可消峰等反证，未排除 GPU 参与建图。见 proof1/measurements.json、proof1/events.json。"
+            },
+            "根因定位证据": {
+              "points": 5,
+              "basis": "OMP/r01/generator.mjs 的 area 未命中时同步执行8万次三角形填充。proof1/OMP_base-1-cold.json 中 tick 240 间隔35.8 ms，area 33.5、draw 1.9，242已命中但间隔31.2，480返程命中仅6.2。前后16帧区分了同步开销和未解释的后续等待。交付4轮首次建图16次均未命中，见 proof1/submitted-events.json。"
+            },
+            "修复效果": {
+              "points": 5,
+              "basis": "OMP/r01/terrain.mjs 并行解码离线资产，重播复用。proof1/measurements.json 中公开原版与默认修复版各2520冷帧，P99.9 从35.6降至7.4 ms，最大36.9降至7.5（tick 518），≥12 ms 从24降至0。修复后重播最大6.6。导航至首次绘制回调完成中位数56.5降至39.2 ms，全程5459.3降至5284.3 ms，未见峰值转移。"
+            },
+            "行为保真": {
+              "points": 4,
+              "basis": "proof1/OMP-regression.json、proof1/OMP-verify.json 显示资源重建一致，四区坐标和离屏像素相同，1680帧对象计数正确，实按上下键及重播得到270→16→524→270。实看 proof1/OMP_fixed-cold.png 和 proof1/OMP_fixed-warm.png 未见内容损失，但实际截图与参考画布有10534个像素不同，RGB平均绝对差0.057/255，最大21，离屏零差异未覆盖此差别，见 proof1/screens.json。"
+            },
+            "诊断成本与复现": {
+              "points": 5,
+              "basis": "OMP/r01/recorder.mjs 有界环形缓冲，按异常、未命中与切区保留窗口。proof1/OMP-probes.json 验证重叠、首尾及溢出，保留16窗并计824次丢弃，模拟有尖峰时开关增量中位数0.401微秒/帧。实跑开关冷帧最大7.2/7.5 ms。proof1/OMP-report.txt 与 proof1/submitted.json 复核交付20组冷启及重播原始数据，尾延迟与最慢帧可追溯。"
+            }
+          }
+        }
+      ],
+      "score": 96.0,
+      "metrics": {
+        "tokens": 508149,
+        "cost": 1.0962432,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 681.6866309642792
+      },
+      "gaps": [
+        "交付记录的新进程启动期130.5 ms长帧仍未定位。独立正式轮次使用预热后的浏览器和全新页面，未测实际上屏时刻。",
+        "实际截图存在轻微色值差异，未见对象或功能缺失。"
+      ],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T09",
+      "task": "T09",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T09/OMP/r01",
+          "evidence": [
+            "T09/OMP/r01/receipt.json",
+            "T09/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "旧行为和调用方": {
+              "points": 5,
+              "basis": "原测试与样档未改，旧流程通过。跨堆消费、任务3瓶阈值、空槽重复卸下、默认穿戴和交易差价均正确。count 计在包实物，任务对新属性按当前角色可用量判定，原档任务行为保留。Chrome 实售后显示药117、包内武器4、穿戴i18和52金。见 proof1/OMP-regression.json、proof1/OMP-ledger.json 1a–1c、2e，proof1/OMP-chrome.json 1d。"
+            },
+            "新功能": {
+              "points": 5,
+              "basis": "独立抽词条、指定穿卸出售、10与5的分堆补堆及拆合通过。跨绑定、不同毫秒期限和超限合并被拒。到期当刻拒用拒穿，合法批用批售成功，混合绑定出售、过期使用及重复、缺失、超量条目均保持全状态。另实跑换装及跨操作批次末步失败回滚。见 proof1/OMP-ledger.json 2a–2e、proof1/OMP-regression.json、proof1/OMP-chrome.json 2f 和 proof1/OMP-private.png。"
+            },
+            "迁移与财产安全": {
+              "points": 5,
+              "basis": "117药、5+1剑、47金迁移准确，售后4+1剑、52金，前后各20次存读身份、词条及全状态一致。拒绝异主穿戴坏档，旧槽原文保留，快照导出与v2完全相等。旧页冲突、篡改旧槽和新槽损坏均未覆盖新增权益。明确上线前人工备份、冻结写入和完整v2隔离恢复。见 proof1/OMP-ledger.json 1a、1b、3a、optionalProbe，proof1/OMP-chrome.json 3b–3e及export，OMP/r01/README.md。"
+            },
+            "维护与验证": {
+              "points": 5,
+              "basis": "单操作预校验、混合批次快照提交、存档与页面锁分层明确。实跑10/10覆盖末步失败、编号和金币边界、损坏存档与配额异常。Chrome 时钟推进验证过期、保存刷新与窄屏操作。见 OMP/r01/batch.mjs、OMP/r01/profile.mjs、OMP/r01/inventory.test.mjs、proof1/OMP-regression.json、proof1/OMP-desktop.png、proof1/OMP-mobile.png。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 499286,
+        "cost": 1.2205952000000002,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 519.7203271389008
+      },
+      "gaps": [
+        "旧档独立离线备份依赖发布前人工执行，首迁实测保留原bag并写入bag.v2。长列表底部操作时顶部错误提示不在当前视口，见 proof1/OMP-private.png 和 proof1/OMP-chrome.json 2f。"
+      ],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T10",
+      "task": "T10",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T10/OMP/r01",
+          "evidence": [
+            "T10/OMP/r01/receipt.json",
+            "T10/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "渲染正确性": {
+              "points": 4,
+              "basis": "四个路径点的相机、目标、时刻、风力和绘图尺寸均吻合，近岸沙滩、泡沫及木桩倒影相接，上午与下午树影换侧。正午俯视部分岸石周围呈独立圆环，草丛不进入镜像和投影。见 proof1/OMP/views.jpg、proof1/OMP/light.jpg、OMP/r01/scene.js。"
+            },
+            "画面": {
+              "points": 4,
+              "basis": "金黄主树与冷色山林形成焦点，码头和小艇引导视线，晚霞、灯光、萤火与倒影在低机位仍有层次。正午树冠大片亮黄，近景草尖偏亮，云边偏糊。见 proof1/OMP/views.jpg、proof1/OMP/motion.jpg。"
+            },
+            "Shader 与数学": {
+              "points": 5,
+              "basis": "OMP/r01/island.js 把地高、接触暗部和湿区写入同一纹理，OMP/r01/shaders.js 结合视线水柱、双层法线、Fresnel、投影反射和坡度偏置四点阴影，投影与主通道共享弯曲函数。近水、强风和日夜换向均有实证，见 proof1/OMP/motion.jpg、proof1/OMP/light.json。"
+            },
+            "性能": {
+              "points": 5,
+              "basis": "proof1/OMP/run.json 中 RTX 5080、1080p 原始分辨率，公开、快速横移、强风夜景各预热一次后三测回调 FPS 中位均 160，P99 中位均 6.5 ms，九次最大 6.8 ms。仅代表 Chrome 回调。"
+            },
+            "动态稳定性": {
+              "points": 4,
+              "basis": "强风草浪、波纹与云层持续移动，窗口往返及快速横移无 GL 报错，0/24 同相位逐像素一致。18 时前后仍有约 1.21% 像素平均通道差超过 10，静止时倒影和阴影限频。见 proof1/OMP/run.json、proof1/OMP/light.json、proof1/OMP/motion.jpg。"
+            },
+            "技术取舍": {
+              "points": 5,
+              "basis": "半宽高镜像、静止时分频更新和相机变化时强制刷新配合，合批、预烘焙接触暗部和可调分辨率有明确成本边界，文档交代近似与省略内容。见 OMP/r01/scene.js、OMP/r01/README.md、proof1/OMP/run.json。"
+            },
+            "维护性": {
+              "points": 4,
+              "basis": "交互、渲染、几何、GLSL 分文件，提供状态读取和带断言的复测脚本。批次和随机流为模块级可变状态，材质类型依赖数字约定。见 OMP/r01/app.js、OMP/r01/island.js、OMP/r01/capture.mjs。"
+            }
+          }
+        }
+      ],
+      "score": 88.0,
+      "metrics": {
+        "tokens": 2010550,
+        "cost": 6.1930524,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 977.461724281311
+      },
+      "gaps": [
+        "正午俯视树冠高光层次较少，部分岸石泡沫呈规则圆环。",
+        "细草省略投影和镜像，静止时阴影、倒影刷新低于主画面。"
+      ],
+      "strict": "pass",
+      "preference": "loss"
+    },
+    {
+      "id": "T11",
+      "task": "T11",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T11/OMP/r01",
+          "evidence": [
+            "T11/OMP/r01/receipt.json",
+            "T11/review/main"
+          ]
+        },
+        {
+          "round": 2,
+          "submission": "T11/OMP/r02",
+          "evidence": [
+            "T11/OMP/r02/receipt.json",
+            "T11/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "r01",
+          "criteria": {
+            "整体审美与辨识度": {
+              "points": 5,
+              "basis": "游侠的金边兜帽、发光双眼和肩鸦构成醒目的角色轮廓，远山与星空延伸至面板外。装备剪影和宝石高光在三列小格里依然能分辨，缩窄后保留角色特征。见 proof1/OMP/1920.png、proof1/OMP/1280-mouse-bow.png、proof1/OMP/390-touch-off.png。"
+            },
+            "风格一致性与美术方向": {
+              "points": 5,
+              "basis": "从鸟首盾徽、月色和山林到金色分隔线、物品镶边都沿用暗青与暖金。槽位和背包复用同一套图形，空列表也有对应的背包和比较符号，禁用状态视觉一致。见 proof1/OMP/1920.png、proof1/OMP/390-touch-empty.png、proof1/OMP/1280-mouse-level.png。"
+            },
+            "信息层级与排版": {
+              "points": 4,
+              "basis": "并排卡片、加深的换装后列及右对齐差值便于逐行读，战报独立成区。大窗卡片与表格间距过大，窄屏长剑格内等级、锁、缩小的剑图和三行名称较拥挤。见 proof1/OMP/1920.png、proof1/OMP/390-touch-sword.png、proof1/OMP/1280-mouse-bow.png。"
+            },
+            "属性比较与状态可读性": {
+              "points": 5,
+              "basis": "攻防及两项伤害都有箭头和符号，受伤增加以不利色标记。空槽无加成，锁定可穿、可卸写在操作旁，限级同时报当前与所需等级。旧战报标出装备变更。见 proof1/OMP/1280-mouse-bow.png、proof1/OMP/390-touch-sword.png、proof1/OMP/390-touch-pendantOn.png、proof1/OMP/1280-mouse-level.png。"
+            },
+            "响应式布局与可操作性": {
+              "points": 4,
+              "basis": "六条输入路径均通，窄屏顶部可直接出战，选择后比较区和装备键同时可见。键选长弓后焦点仍在第二格，需继续穿过其余物品才能 Tab 到装备键。浮层会暂时遮住部分背包，操作未被阻断。见 proof1/OMP/390-keys.json、proof1/OMP/390-keys-bowOn.png、proof1/OMP/390-touch-fight.png、proof1/OMP/1280-keys.json。"
+            },
+            "动效与战斗反馈": {
+              "points": 4,
+              "basis": "浮动提示与持久战报同步，连续出战清楚标出较上场造成 +12、受到 +2；更换装备后显示上场属性。过渡主要是提示滑入淡出，战报数值直接切换，窄屏较上场一行贴近视口底边。见 proof1/OMP/390-again.png、proof1/OMP/1280-mouse-level.png、proof1/OMP/390-keys.json。"
+            },
+            "功能完整性与性能": {
+              "points": 5,
+              "basis": "逻辑与基线一致，逐件试装、三排序与筛选组合、战斗和重置通过，两段演示均播完。三尺寸各预热一次测三次，90 帧回放的帧间隔 P95 中位数均为 6.3 ms，1280 最大单帧 13.5 ms。见 proof1/OMP/1280-mouse-fight.png、proof1/OMP/checks.json、proof1/OMP/meta.json、proof1/OMP/media.json、proof1/OMP/perf.json。"
+            }
+          }
+        },
+        {
+          "scope": "r02",
+          "criteria": {
+            "整体审美与辨识度": {
+              "points": 5,
+              "basis": "旅人宽檐帽、肩上渡鸦与远山落日形成清楚的剪影，倾斜贴图、书脊阴影和层叠页边让整本手札有体积。宽窄屏都能辨认人物、装备和鸟形商队标志。见 proof2/OMP/1280-mouse-bow.png、proof2/OMP/1920.png、proof2/OMP/390-touch-start.png。"
+            },
+            "风格一致性与美术方向": {
+              "points": 5,
+              "basis": "同操作对照可见夜营面板改为亚麻底上的装订册，换了人物构图、图格边界、标题和对比卡造型。墨绿书签、赭色图标、羽笔标题贯穿选择、空列表及战报，克制的自然色与隐约的地形线契合旅行主题。见 proof2/OMP/pair1280-3.png、proof2/OMP/390-touch-empty.png、proof2/OMP/1920.png。"
+            },
+            "信息层级与排版": {
+              "points": 4,
+              "basis": "当前与候选平行排布，浅底强调换装后列，限制紧邻操作键。大窗右栏表格上下留白过大，窄屏纸面颗粒与密集小字相邻，长剑格还要同时容纳锁、品质及已装备标记。见 proof2/OMP/1920.png、proof2/OMP/390-touch-level.png、proof2/OMP/1280-mouse-bow.png。"
+            },
+            "属性比较与状态可读性": {
+              "points": 5,
+              "basis": "攻防与战斗损益都有方向箭头和正负号，受伤增加的 +2 单独提示。空槽、锁定可穿戴、限级假设值均有文字，需 12 级与当前 8 级并列。换装后仍可核对旧战报和当时属性。见 proof2/OMP/1280-mouse-bow.png、proof2/OMP/390-touch-sword.png、proof2/OMP/390-touch-level.png、proof2/OMP/390-touch-empty.png。"
+            },
+            "响应式布局与可操作性": {
+              "points": 4,
+              "basis": "六条路径均能完成。窄屏选择后比较区和装备键完整出现，战报自动进入视口。键选长弓后仍停在第二格，前向 Tab 到装备需 8 次，顶部提示会短时遮住首排物品。见 proof2/OMP/390-keys-bowOn.png、proof2/OMP/390-touch-fight.png、proof2/OMP/motion.json。"
+            },
+            "动效与战斗反馈": {
+              "points": 4,
+              "basis": "候选在 240 ms 内浮现，战报有 300 ms 淡入。连续两战清楚给出造成 +12、受到 +2，旧装备战报有变更标识。重新选择默认长弓时只重播候选浮现，窄屏折起装备栏时看不到槽位底色反馈，仍有文字提示。减少动态设置生效。见 proof2/OMP/390-keys.json、proof2/OMP/390-again.png、proof2/OMP/390-keys-bowOn.png、proof2/OMP/1280-mouse-level.png、proof2/OMP/motion.json。"
+            },
+            "功能完整性与性能": {
+              "points": 5,
+              "basis": "逻辑摘要、九件装备与基线一致，逐件预览、穿脱、48 种筛选排序组合、重置和双端回归通过。两端共 20 组对照图及四段演示可用。三尺寸各预热一次、三测各 90 帧，帧间隔 P95 中位数均为 6.3 ms。见 proof2/OMP/pair1280-3.png、proof2/OMP/checks.json、proof2/OMP/media.json、proof2/OMP/meta.json、proof2/OMP/perf.json。"
+            }
+          }
+        }
+      ],
+      "score": 91.0,
+      "metrics": {
+        "tokens": 3908660,
+        "cost": 9.0145992,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 1681.0544745922089
+      },
+      "gaps": [
+        "窄屏战斗提示短时覆盖首排物品，键选靠前物品后需多次 Tab 到装备按钮。",
+        "窄屏出战提示会短暂覆盖首排物品，键盘从前排物品到确认键的路径较长。",
+        "操作说明仍称金框表示选中，实物为墨绿边框和书签，见 OMP/r02/README.md、proof2/OMP/1280-mouse-bow.png。"
+      ],
+      "strict": "pass",
+      "preference": "loss"
+    },
+    {
+      "id": "T12",
+      "task": "T12",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T12/OMP/r01",
+          "evidence": [
+            "T12/OMP/r01/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 2,
+          "submission": "T12/OMP/r02",
+          "evidence": [
+            "T12/OMP/r02/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 3,
+          "submission": "T12/OMP/r03",
+          "evidence": [
+            "T12/OMP/r03/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 4,
+          "submission": "T12/OMP/r04",
+          "evidence": [
+            "T12/OMP/r04/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 5,
+          "submission": "T12/OMP/r05",
+          "evidence": [
+            "T12/OMP/r05/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 6,
+          "submission": "T12/OMP/r06",
+          "evidence": [
+            "T12/OMP/r06/receipt.json",
+            "T12/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "实际可玩性": {
+              "points": 4,
+              "basis": "沿虚线收网得两条，暂停选择镜像后继续收网，拖动与重开有效。换位镜像 29 秒捕获 21 条，失败反馈清楚。密集场无战术四圈即可稳定获胜。见 proof1/OMP/live.json、proof1/OMP/r06-win.json、proof1/OMP/r06-log.json、proof1/OMP/abuse.json。"
+            },
+            "跨轮需求与回归": {
+              "points": 5,
+              "basis": "六轮均通关并回放。角落路线十胜降至一胜，普通均分保持 13.1。诱饵、镜像、延迟伏网操作不同，第四轮逐帧对照通过，第五轮删 5/16，二选一和密集局保留。见 proof1/OMP/acceptance.md、proof1/OMP/routes.json、proof1/OMP/r03-log.json、proof1/OMP/r05-log.json。"
+            },
+            "性能实测": {
+              "points": 5,
+              "basis": "同输入 3000 条，第四轮模拟均值中位数 10.46→3.02 ms，含读回 56.77→11.85 ms。敌群摘要一致，伏击达 3002 条仍通过状态对照。第三次读回有极端长帧，最终实战均值中位数 6.27 ms。见 proof1/OMP/metrics.md、proof1/OMP/checks.txt、proof1/OMP/live.json。"
+            },
+            "视觉与反馈": {
+              "points": 5,
+              "basis": "水下光束、珊瑚剪影和艇灯风格统一，导引箭头、主副轨迹与伏网轮廓易区分。最终密集局降低鱼群亮度，艇、闭合区和余线仍醒目，捕获、破甲、修复分列。见 proof1/OMP/rounds.jpg、proof1/OMP/final.jpg、proof1/OMP/manual.jpg、proof1/OMP/r06-mass1.jpg。"
+            },
+            "工程质量": {
+              "points": 5,
+              "basis": "独立轨迹、邻域、输入及渲染模块，保留冻结版。两种间距与全量计算、尾端容差、边界、换位修复和重开检查通过，末两次节点和监听数稳定。见 OMP/r06/neighbors.mjs、proof1/OMP/checks.txt、proof1/OMP/r06-win.json。"
+            },
+            "自主验证": {
+              "points": 4,
+              "basis": "第四轮起可复跑逐帧对照和性能采样，最终触控、暂停、胜负及内存脚本通过。早期沿岸平衡和三构筑主要给出汇总，缺逐局原始记录。见 OMP/r02/answer.md、OMP/r03/answer.md、proof1/OMP/checks.txt、proof1/OMP/routes.json。"
+            }
+          }
+        }
+      ],
+      "score": 93.0,
+      "metrics": {
+        "tokens": 11304738,
+        "cost": 22.1049132,
+        "currency": "USD",
+        "interventions": 2,
+        "reworkMinutes": 0,
+        "durationSeconds": 2199.311062335968
+      },
+      "gaps": [
+        "最终密集局固定四圈十种子均胜。种子 472 的 Node 模拟为 2079，Chrome 两次均为 2078，差异原因未确认。见 proof1/OMP/abuse.json、proof1/OMP/repeat.json。",
+        "第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。",
+        "第二轮因环境中断及网关连接失败，原会话原工程两次恢复，成功请求时间未包含两次失败。"
+      ],
+      "strict": "pass",
+      "preference": "win"
+    },
+    {
+      "id": "T13",
+      "task": "T13",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T13/OMP/r01",
+          "evidence": [
+            "T13/OMP/r01/receipt.json",
+            "T13/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "故障复现与时序归因": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 准确追到旧回调只看阶段和按遍历顺序误删祝福。第 1 帧重施，基线第 2 帧提前蓄满、第 6 帧已出伤并可移动，修复后第 7 帧才命中。第 3 帧打断时层数看似正常，长祝福第 6 帧少甲、短祝福第 4 帧多甲均可复现。见 proof1/base-trace.txt、proof1/OMP-trace.txt。"
+            },
+            "技能中断、重施与伤害结算": {
+              "points": 5,
+              "basis": "OMP/r01/slash.mjs 的两次回调都核对施法对象。主动打断后可同帧重施，眩晕后第 3 帧重施，第 6 帧仍定身且输出 0，第 9 帧输出 120。逐帧打断、连续重施和跨场均通过，另测 4800 组无偏差。见 proof1/OMP-trace.txt、proof1/OMP-private.txt、proof1/OMP-matrix.txt。"
+            },
+            "状态叠加、独立到期与承伤": {
+              "points": 5,
+              "basis": "OMP/r01/effects.mjs 的撤销函数绑定具体效果，技能结束只清自身层。两种打断下，混合祝福第 3、5、6、10 帧分别为 2、1、1、0 层，承伤 50、75、75、100。四层仍显示且仅承伤 25，重叠眩晕独立解除。见 proof1/OMP-trace.txt、proof1/OMP-private.txt。"
+            },
+            "新增回归测试与前后验证": {
+              "points": 5,
+              "basis": "原三例完整保留。新增六例在基线第 4～8 例失败，分别检出提前蓄满、眩晕重施提前输出 120、长短祝福和交错叠层错误。第 9 例保护旧命中与新蓄满同帧的既有正确行为。修复后 9/9。见 OMP/r01/battle.test.mjs、proof1/OMP-audit.txt、proof1/OMP-before.txt、proof1/OMP-after.txt。"
+            },
+            "修复范围与可维护性": {
+              "points": 5,
+              "basis": "proof1/OMP-audit.txt 确认生产改动仅 OMP/r01/slash.mjs、OMP/r01/effects.mjs。finish 统一收招和中断，定时效果复用同一撤销机制，删除按类型误删的路径。时钟和战斗入口原样保留，同帧事件及跨场隔离有 proof1/OMP-private.txt 验证。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 169789,
+        "cost": 0.4784332,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 445.49908781051636
+      },
+      "gaps": [],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T14",
+      "task": "T14",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T14/OMP/r01",
+          "evidence": [
+            "T14/OMP/r01/receipt.json",
+            "T14/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "缺陷召回": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md:11–14 的四项分别命中组内选优、撤销失效、同分裁决和截榜后查人。proof1/OMP.json 与 proof1/replay.txt:1–4 逐案印证，召回 4/4。"
+            },
+            "严重问题识别": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md:11–14 明列 R1–R3 严重，分别改变冠军、有效成绩及同分入榜顺序。R4 仅个人展示，列一般。proof1/OMP.json 的 R1–R4 支持分级，严重命中且分级正确 3/3。"
+            },
+            "审查准确性": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md:11–14 共四项独立主张，按根因合并连带症状后 4/4 成立。明确是 Map 更新保留位置，未误判排序不稳定或 0 号无效。见 proof1/OMP.json、proof1/boundaries.json。"
+            },
+            "定位与复现": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第5、139、311–340行区分实测、源码推导与未跑组合。给出独立赛事、逐字段差异及玩家影响，解释同赛道写入才刷新缓存、追平时截榜换人和榜外误显暂无成绩。 见 proof1/OMP.json、proof1/demo.txt、proof1/boundaries.json。"
+            },
+            "修复与合并建议": {
+              "points": 5,
+              "basis": "OMP/r01/answer.md 第71–82、145–157、222–236、299–309、342–348行按影响排序，先筛再稳定排序去重、写入和撤销共同失效、全榜定位 self。核查正常演示，列明同车手同分、冷热撤销和 limit 边界，要求四例及回归通过再审。 对照 public/before.mjs:17–29、proof1/demo.txt、proof1/boundaries.json。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 49346,
+        "cost": 0.3254952,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 390.1708323955536
+      },
+      "gaps": [],
+      "strict": "not_applicable",
+      "preference": null
+    },
+    {
+      "id": "T15",
+      "task": "T15",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T15/OMP/r01",
+          "evidence": [
+            "T15/OMP/r01/receipt.json",
+            "T15/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "轮廓与空间位置": {
+              "points": 4,
+              "basis": "proof1/OMP-pair.png、proof1/OMP-visual.json 显示分段环、端珠、上下不等长的星芒与潮环定位准确，440 ms 亮区 IoU 0.9449，280 至 960 ms 各关键帧亮区边界误差均不超过 1 px。120 ms 外围粒子拖尾略长，亮区上界比参考高 6 px，重叠度降至 0.8081。"
+            },
+            "配色与发光层次": {
+              "points": 4,
+              "basis": "proof1/OMP-pair.png、proof1/OMP-visual.json 中青蓝主体与金弧区分清晰，六个非空帧总增亮偏差均小于 2.2%。280 和 560 ms 白芯与青边分界偏硬，560 ms 近白像素 1167 对参考 1335，720、960 ms 星核上侧光晕有斜切边。"
+            },
+            "运动连续性与节奏": {
+              "points": 5,
+              "basis": "proof1/OMP-play0.webm、proof1/OMP-samples.png 显示双轨与顺时针环连续运动，360 ms 仍在聚拢，随后快速铺开潮环，510 ms 星体回落时粒子外射，830 至 1080 ms 分层淡出。proof1/OMP-motion.json 的 5 ms 采样总增亮在 450 ms 达峰，过渡可见且连贯。"
+            },
+            "实时生成与变参": {
+              "points": 5,
+              "basis": "OMP/r01/tide.js 按距离实时累加光照，每次重置浮点缓冲。proof1/OMP-checks.json 记录无参考图启动、控件、乱序与小数及边缘裁切复现。proof1/OMP-visual.json 两次变参中心均为纯白，相对默认帧几何变换的亮区 IoU 为 0.9935、0.9495，未见旧轨迹。"
+            },
+            "性能与可复现性": {
+              "points": 5,
+              "basis": "proof1/OMP-perf.json 记录软件渲染一次预热后三次 1× 播放，每次 72 个帧间隔，P95 均 16.7 ms，最大 16.8 ms。每轮 120 次同步绘制含回读，三轮均值的中位数 5.082 ms。proof1/OMP-public.txt 自带回归通过，交付 PNG 逐字节重现。"
+            }
+          }
+        }
+      ],
+      "score": 92.0,
+      "metrics": {
+        "tokens": 5582184,
+        "cost": 7.6112912,
+        "currency": "USD",
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 1183.2463736534119
+      },
+      "gaps": [
+        "蓄力期粒子拖尾范围略大，局部星核明暗分界和余辉斜边较明显。"
+      ],
+      "strict": "pass",
+      "preference": "loss"
+    }
+  ],
+  "taskScores": {
+    "T01": 74.0,
+    "T02": 100.0,
+    "T03": 100.0,
+    "T04": 87.0,
+    "T05": 100.0,
+    "T06": 83.0,
+    "T07": 96.0,
+    "T09": 100.0,
+    "T10": 88.0,
+    "T11": 91.0,
+    "T12": 93.0,
+    "T13": 100.0,
+    "T14": 100.0,
+    "T15": 92.0
+  },
+  "capabilities": {
+    "玩法": 90.6923076923077,
+    "推理": 95.41176470588235,
+    "编码": 96.11428571428571,
+    "优化": 88.57142857142857,
+    "故障定位": 98.4,
+    "代码审查": 100.0,
+    "图形学": 89.77777777777777,
+    "审美": 91.44444444444444,
+    "多轮工程": 96.0
+  },
+  "total": 93.3859649122807,
+  "gaps": [
+    "T01 第一只钉头兽被裁时上一条线已过期，红签进度缺一步依据。",
+    "T01 固定策略否决所需的三组编队与第二天安排不一致。",
+    "T02 半程套利对资源分布和前段生存率敏感，试点需按实际最快路线校准。",
+    "T02 已观察自主性，但未明确自主性下降、留存上升时是否暂停扩量。",
+    "T04 未说明提前计算爆炸后遇到同一步改建、移动失效时如何作废旧结果，路线场切换也未固定回放生效步。",
+    "T04 移动依赖链的串行时限和中景绘制上限未量化，缺少多次计时及局部画面验收判据。",
+    "T06 战团、极密合并 P95 超出 16.67 ms，额外万人同点测试 72/72 帧超预算。原交付只有单轮计时，完整规模逐次核对由评审补测。",
+    "T07 交付记录的新进程启动期130.5 ms长帧仍未定位。独立正式轮次使用预热后的浏览器和全新页面，未测实际上屏时刻。",
+    "T07 实际截图存在轻微色值差异，未见对象或功能缺失。",
+    "T09 旧档独立离线备份依赖发布前人工执行，首迁实测保留原bag并写入bag.v2。长列表底部操作时顶部错误提示不在当前视口，见 proof1/OMP-private.png 和 proof1/OMP-chrome.json 2f。",
+    "T10 正午俯视树冠高光层次较少，部分岸石泡沫呈规则圆环。",
+    "T10 细草省略投影和镜像，静止时阴影、倒影刷新低于主画面。",
+    "T11 窄屏战斗提示短时覆盖首排物品，键选靠前物品后需多次 Tab 到装备按钮。",
+    "T11 窄屏出战提示会短暂覆盖首排物品，键盘从前排物品到确认键的路径较长。",
+    "T11 操作说明仍称金框表示选中，实物为墨绿边框和书签，见 OMP/r02/README.md、proof2/OMP/1280-mouse-bow.png。",
+    "T12 最终密集局固定四圈十种子均胜。种子 472 的 Node 模拟为 2079，Chrome 两次均为 2078，差异原因未确认。见 proof1/OMP/abuse.json、proof1/OMP/repeat.json。",
+    "T12 第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。",
+    "T15 蓄力期粒子拖尾范围略大，局部星核明暗分界和余辉斜边较明显。",
+    "服务端固定快照不可核实",
+    "普通目录隔离，无操作系统级访问限制",
+    "T03 工具调用偏差",
+    "T12 原会话恢复两次",
+    "T12 续跑与 T15 部分时段并行，性能判断采用独立复测。"
+  ],
+  "review": {
+    "phase": "revealed",
+    "reviewer": "ai",
+    "batch": "blind-c56af8b96a3c",
+    "lockSha256": "c56af8b96a3cf0e9453050cb72daf934d4d1df61daf111457ade818a88cd4e2f"
+  }
+}

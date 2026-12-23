@@ -1,0 +1,71 @@
+﻿TAP version 13
+# Subtest: decimal boundaries, fractional defense and a single final floor
+ok 1 - decimal boundaries, fractional defense and a single final floor
+  ---
+  duration_ms: 2.6404
+  type: 'test'
+  ...
+# Subtest: compare a range of decimal inputs against integer tenths
+ok 2 - compare a range of decimal inputs against integer tenths
+  ---
+  duration_ms: 2.6206
+  type: 'test'
+  ...
+# Subtest: stable break order, both saves, actual loss, healing then fixed non-recursive counters
+ok 3 - stable break order, both saves, actual loss, healing then fixed non-recursive counters
+  ---
+  duration_ms: 1.3449
+  type: 'test'
+  ...
+# Subtest: dead owner counters, overkill excluded, stop immediately on target death
+ok 4 - dead owner counters, overkill excluded, stop immediately on target death
+  ---
+  duration_ms: 0.208
+  type: 'test'
+  ...
+# Subtest: exact shield break queues even without HP loss, counters share shield state
+ok 5 - exact shield break queues even without HP loss, counters share shield state
+  ---
+  duration_ms: 0.1882
+  type: 'test'
+  ...
+# Subtest: partial absorption preserves survivor input order and does not mutate input
+ok 6 - partial absorption preserves survivor input order and does not mutate input
+  ---
+  duration_ms: 0.1309
+  type: 'test'
+  ...
+# Subtest: life steal floors exactly and respects available space
+ok 7 - life steal floors exactly and respects available space
+  ---
+  duration_ms: 0.2954
+  type: 'test'
+  ...
+# Subtest: one HP save is spent once and grants no healing
+ok 8 - one HP save is spent once and grants no healing
+  ---
+  duration_ms: 0.182
+  type: 'test'
+  ...
+# Subtest: zero damage, empty shields and initially dead fighters
+ok 9 - zero damage, empty shields and initially dead fighters
+  ---
+  duration_ms: 0.4183
+  type: 'test'
+  ...
+# Subtest: large damage stays exact and JSON serializable
+ok 10 - large damage stays exact and JSON serializable
+  ---
+  duration_ms: 0.4115
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 104.1462
+exit=0

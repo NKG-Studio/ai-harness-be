@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>林地穿行</title>
+<h1>林地穿行</h1>
+<canvas width="960" height="540"></canvas>
+<p>按上下键移动角色。刷新即冷启动，路线自动往返，重播保留缓存。基准采样期间请勿按键。</p>
+<button disabled>重播</button> <output>准备中</output>
+<script type="module">
+  import {area, cached, prepare} from './terrain.mjs'
+  import {draw} from './scene.mjs'
+  import {FlightRecorder} from './recorder.mjs'
+  const threshold = Number(new URLSearchParams(location.search).get('trace'))
+  const ctx = document.querySelector('canvas').getContext('2d')
+  const button = document.querySelector('button')
+  const status = document.querySelector('output')
+  const route = [0,1,2,3,2,1,0]
+  const keys = new Set()
+  window.onkeydown = e => keys.add(e.key)
+  window.onkeyup = e => keys.delete(e.key)
+  async function start() {
+    button.disabled = true
+    const samples = []
+    window.samples = samples
+    const trace = window.trace = threshold > 0 ? new FlightRecorder(samples, threshold) : null
+    const started = performance.now()
+    try {
+      await prepare(route)
+    } catch (error) {
+      status.textContent = '地形加载失败，请重试：' + error.message
+      button.disabled = false
+      return
+    }
+    window.readyMs = performance.now() - started
+    let tick = 0, last = started, y = 270
+    function frame() {
+      const now = performance.now()
+      if (tick) {
+        samples[tick - 1].ms = now - last
+        if (trace) trace.complete(tick - 1)
+      }
+      last = now
+      if (tick === route.length * 120) {
+        window.elapsed = now - started
+        status.textContent = '完成 · 数据见 window.samples'
+        button.disabled = false
+        return
+      }
+      const zone = route[Math.floor(tick / 120)]
+      const hit = trace && cached(zone)
+      const beforeArea = trace && performance.now()
+      const terrain = area(zone)
+      const afterArea = trace && performance.now()
+      y = Math.max(16, Math.min(524,y + 4 * (keys.has('ArrowDown') - keys.has('ArrowUp'))))
+      const beforeDraw = trace && performance.now()
+      draw(ctx, terrain, tick, y)
+      const afterDraw = trace && performance.now()
+      if (!tick) {
+        window.firstFrame = performance.now() - started
+        window.firstDrawAt = performance.now()
+      }
+      samples.push({tick, zone, stones: terrain.stones.length})
+      status.textContent = '区块 ' + zone + ' · 帧 ' + tick
+      if (trace) trace.record(tick, hit, afterArea - beforeArea, afterDraw - beforeDraw, performance.now() - now)
+      tick++
+      requestAnimationFrame(frame)
+    }
+    requestAnimationFrame(frame)
+  }
+  button.onclick = start
+  start()
+</script>
+</html>

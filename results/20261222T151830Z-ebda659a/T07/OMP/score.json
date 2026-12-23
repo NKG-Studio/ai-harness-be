@@ -1,0 +1,57 @@
+{
+  "id": "T07",
+  "task": "T07",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T07/OMP/r01",
+      "evidence": [
+        "T07/OMP/r01/receipt.json",
+        "T07/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "渲染假设与对照实验": {
+          "points": 5,
+          "basis": "OMP/r01/server.mjs 的对照只去掉 draw。实测原算法与停绘组各9次首次换区，帧间隔均值33.656、34.133 ms，停绘后9次仍均超过25 ms。保留 Canvas 的判断有依据，OMP/r01/answer.md 明列全命中时只减提交即可消峰等反证，未排除 GPU 参与建图。见 proof1/measurements.json、proof1/events.json。"
+        },
+        "根因定位证据": {
+          "points": 5,
+          "basis": "OMP/r01/generator.mjs 的 area 未命中时同步执行8万次三角形填充。proof1/OMP_base-1-cold.json 中 tick 240 间隔35.8 ms，area 33.5、draw 1.9，242已命中但间隔31.2，480返程命中仅6.2。前后16帧区分了同步开销和未解释的后续等待。交付4轮首次建图16次均未命中，见 proof1/submitted-events.json。"
+        },
+        "修复效果": {
+          "points": 5,
+          "basis": "OMP/r01/terrain.mjs 并行解码离线资产，重播复用。proof1/measurements.json 中公开原版与默认修复版各2520冷帧，P99.9 从35.6降至7.4 ms，最大36.9降至7.5（tick 518），≥12 ms 从24降至0。修复后重播最大6.6。导航至首次绘制回调完成中位数56.5降至39.2 ms，全程5459.3降至5284.3 ms，未见峰值转移。"
+        },
+        "行为保真": {
+          "points": 4,
+          "basis": "proof1/OMP-regression.json、proof1/OMP-verify.json 显示资源重建一致，四区坐标和离屏像素相同，1680帧对象计数正确，实按上下键及重播得到270→16→524→270。实看 proof1/OMP_fixed-cold.png 和 proof1/OMP_fixed-warm.png 未见内容损失，但实际截图与参考画布有10534个像素不同，RGB平均绝对差0.057/255，最大21，离屏零差异未覆盖此差别，见 proof1/screens.json。"
+        },
+        "诊断成本与复现": {
+          "points": 5,
+          "basis": "OMP/r01/recorder.mjs 有界环形缓冲，按异常、未命中与切区保留窗口。proof1/OMP-probes.json 验证重叠、首尾及溢出，保留16窗并计824次丢弃，模拟有尖峰时开关增量中位数0.401微秒/帧。实跑开关冷帧最大7.2/7.5 ms。proof1/OMP-report.txt 与 proof1/submitted.json 复核交付20组冷启及重播原始数据，尾延迟与最慢帧可追溯。"
+        }
+      }
+    }
+  ],
+  "score": 96.0,
+  "metrics": {
+    "tokens": 508149,
+    "cost": 1.0962432,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 681.6866309642792
+  },
+  "gaps": [
+    "交付记录的新进程启动期130.5 ms长帧仍未定位。独立正式轮次使用预热后的浏览器和全新页面，未测实际上屏时刻。",
+    "实际截图存在轻微色值差异，未见对象或功能缺失。"
+  ],
+  "strict": "pass",
+  "preference": null
+}

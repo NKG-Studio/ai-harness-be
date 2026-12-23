@@ -1,0 +1,29 @@
+[
+  {
+    "action": "初次进入",
+    "caption": "初始攻击 16、防御 13，预选逆风长弓。",
+    "images": [
+      "first/step1-1280.png",
+      "journal/step1-1280.png"
+    ],
+    "selected": "2 · 查看锁定长剑"
+  },
+  {
+    "action": "选比较长弓",
+    "caption": "改选逆风长弓，攻击 +6、防御 -2，预计造成伤害 +12、受到伤害 +2。",
+    "images": [
+      "first/step3-1280.png",
+      "journal/step3-1280.png"
+    ],
+    "selected": "4 · 确认换装"
+  },
+  {
+    "action": "切换到390",
+    "caption": "确认更换武器，当前攻击 22、防御 11。",
+    "images": [
+      "first/step4-390.png",
+      "journal/step4-390.png"
+    ],
+    "selected": "5 · 长弓出战"
+  }
+]

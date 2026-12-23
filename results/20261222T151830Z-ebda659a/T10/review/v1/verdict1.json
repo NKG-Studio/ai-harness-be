@@ -1,0 +1,8 @@
+{
+  "order": [
+    "Codex",
+    "OMP"
+  ],
+  "choice": "left",
+  "reason": "两侧在相同回放条件下均能锁定视角和时刻，横移后可恢复昼夜循环（proof1/left.json、proof1/right.json）。我更喜欢左侧的水面和昼夜光照。公开视角和正午俯瞰中，左侧从沙岸、荷叶旁的浅青水带到深蓝湖面的过渡清楚，细碎波光保留了岸线轮廓。右侧较长的白色亮纹和栈桥前成片的高光使局部浅滩较难辨认（proof1/pair-public.jpg、proof1/pair-path2.jpg）。同机位入夜后，左侧三盏石灯照亮草丛和石径，暖色倒影与冷色远山、星空形成清晰层次，右侧暖光主要集中在码头（proof1/pair-sunset.jpg、proof1/pair-night.jpg）。右侧强风下长草成片倾斜和回摆更鲜明（proof1/pair-path3.jpg、proof1/pair-path3B.jpg），但综合近岸、全景与夜景，我更看重左侧在这些视角下的空间层次和光色表现。"
+}

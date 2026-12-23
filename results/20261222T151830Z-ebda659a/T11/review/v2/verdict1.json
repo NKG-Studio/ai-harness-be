@@ -1,0 +1,8 @@
+{
+  "order": [
+    "OMP",
+    "Codex"
+  ],
+  "choice": "right",
+  "reason": "两轮双方均能穿戴锁定长剑、拦截超等级装备、恢复空筛选并在排序后装备吊坠，最终攻防 19/19，重置回 16/13（proof1/summary.txt）。首轮手机出战后，右侧仍能同屏核对匕首换长弓的攻击 +6、防御 -2 和实战造成 44、受到 13，左侧两栏已变成同一把弓，差值归零（proof1/R1-390-touch-fight.png、proof1/L1-390-touch-fight.png）。第二轮左侧的装订线、贴画和品质文字很有手札感，右侧用淡山、墨圈和独立贴纸区分选中物品与比较区，层次更清楚（proof1/L2-1280-mouse-bow.png、proof1/R2-1280-mouse-bow.png）。右侧窄屏还能同时核对吊坠带来的防御 +4、预计受伤 9→5 和上次实战受伤 13（proof1/R2-390-touch-final.png、proof1/L2-390-touch-final.png）。1280 宽下用正向 Tab 和 Enter，右侧选弓和换装后焦点依次直达装备、出战，左侧分别要再按 8、10 次 Tab（proof1/R2-1280-key.json、proof1/L2-1280-key.json）。综合更偏好右侧。"
+}

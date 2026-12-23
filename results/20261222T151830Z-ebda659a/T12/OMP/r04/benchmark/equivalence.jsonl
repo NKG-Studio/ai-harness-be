@@ -1,0 +1,10 @@
+{"name":"school","count":3000,"seed":42,"ticks":240,"enemies":2776,"hull":2,"caught":224,"state":"won","events":{"hurt":3,"burst":224,"loop":1},"loops":[[240,285,224]]}
+{"name":"shore","count":3000,"seed":7,"ticks":310,"enemies":3002,"hull":0,"caught":0,"state":"lost","events":{"hurt":4,"warning":2},"loops":[]}
+{"name":"normal","count":7,"seed":42,"ticks":1920,"enemies":10,"hull":4,"caught":22,"state":"won","events":{"hurt":6,"burst":22,"loop":8},"loops":[[240,1,1],[480,4,4],[720,1,1],[960,3,3],[1200,3,3],[1440,5,4],[1680,5,3],[1920,4,3]]}
+{"name":"lure","count":7,"seed":42,"ticks":396,"enemies":9,"hull":2,"caught":2,"state":"playing","events":{"burst":2,"loop":2,"hurt":2},"loops":[[171,2,2],[345,0,0]]}
+{"name":"mirror","count":7,"seed":42,"ticks":396,"enemies":6,"hull":4,"caught":5,"state":"playing","events":{"burst":5,"loop":2,"hurt":1},"loops":[[171,2,2],[345,3,3]]}
+{"name":"net","count":7,"seed":42,"ticks":396,"enemies":6,"hull":4,"caught":5,"state":"playing","events":{"burst":5,"loop":2,"hurt":1},"loops":[[171,2,2],[364,3,3]]}
+{"name":"cluster","count":64,"seed":19,"ticks":150,"enemies":64,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":65,"seed":19,"ticks":150,"enemies":65,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":96,"seed":19,"ticks":150,"enemies":96,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":257,"seed":19,"ticks":150,"enemies":257,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}

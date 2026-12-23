@@ -1,0 +1,21 @@
+﻿{
+    "CPU_MiB":  1280,
+    "GPU_MiB":  1600,
+    "total_MiB":  2880,
+    "spare_MiB":  1216,
+    "entity_MiB":  30.517578125,
+    "snapshot_MiB":  15.2587890625,
+    "upload_MiB_s":  183.10546875,
+    "grid_u32_MiB":  16,
+    "two_fields_MiB":  32,
+    "min_area_m2":  250000,
+    "circle100_dense_estimate":  125663.70614359173,
+    "neighbor_checks_s":  96000000,
+    "frame_ms":  16.666666666666668,
+    "gpu_ms":  14,
+    "gpu_spare_ms":  2.6666666666666679,
+    "main_spare_ms":  11.666666666666668,
+    "step_ms":  83.333333333333329,
+    "step_spare_normal_ms":  43.333333333333329,
+    "step_spare_mass_ms":  18.333333333333329
+}

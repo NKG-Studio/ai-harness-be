@@ -1,0 +1,1022 @@
+{
+  "left": {
+    "errors": [],
+    "views": {
+      "public": {
+        "input": {
+          "camera": [
+            0,
+            6,
+            15
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 9,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            6,
+            15
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 0.731300000000001,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            6,
+            15
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 1.1313000000000017,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "dawn": {
+        "input": {
+          "camera": [
+            0,
+            1,
+            7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 6,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            1,
+            7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 6,
+          "wind": 1,
+          "playing": false,
+          "animation": 1.1376000000000017,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            1,
+            7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 6,
+          "wind": 1,
+          "playing": false,
+          "animation": 1.5314000000000008,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "high": {
+        "input": {
+          "camera": [
+            0,
+            18,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 12,
+          "wind": 0
+        },
+        "before": {
+          "camera": [
+            0,
+            18,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 12,
+          "wind": 0,
+          "playing": false,
+          "animation": 1.5314000000000008,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            18,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 12,
+          "wind": 0,
+          "playing": false,
+          "animation": 1.9188999999999996,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "close": {
+        "input": {
+          "camera": [
+            3,
+            2,
+            3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 18,
+          "wind": 3
+        },
+        "before": {
+          "camera": [
+            3,
+            2,
+            3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 18,
+          "wind": 3,
+          "playing": false,
+          "animation": 1.9188999999999996,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            3,
+            2,
+            3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 18,
+          "wind": 3,
+          "playing": false,
+          "animation": 3.0375999999999808,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "night": {
+        "input": {
+          "camera": [
+            -8,
+            5,
+            -7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 23,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            -8,
+            5,
+            -7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.0375999999999808,
+          "width": 1280,
+          "height": 720
+        },
+        "after": {
+          "camera": [
+            -8,
+            5,
+            -7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.4187999999999734,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "day": {
+        "input": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 9,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.4187999999999734,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.8188999999999664,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "sunset": {
+        "input": {
+          "camera": [
+            -6,
+            1.5,
+            14
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "hour": 17.4,
+          "wind": 0.7
+        },
+        "before": {
+          "camera": [
+            -6,
+            1.5,
+            14
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "hour": 17.4,
+          "wind": 0.7,
+          "playing": false,
+          "animation": 3.8188999999999664,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            -6,
+            1.5,
+            14
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "hour": 17.4,
+          "wind": 0.7,
+          "playing": false,
+          "animation": 4.212599999999964,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "dark": {
+        "input": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 23,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 4.212599999999964,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 4.600099999999967,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "water": {
+        "input": {
+          "camera": [
+            6,
+            0.55,
+            6
+          ],
+          "target": [
+            1,
+            0.6,
+            1
+          ],
+          "hour": 11,
+          "wind": 3
+        },
+        "before": {
+          "camera": [
+            6,
+            0.55,
+            6
+          ],
+          "target": [
+            1,
+            0.6,
+            1
+          ],
+          "hour": 11,
+          "wind": 3,
+          "playing": false,
+          "animation": 4.600099999999967,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            6,
+            0.55,
+            6
+          ],
+          "target": [
+            1,
+            0.6,
+            1
+          ],
+          "hour": 11,
+          "wind": 3,
+          "playing": false,
+          "animation": 5.743899999999977,
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "graphics": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "moved": {
+      "camera": [
+        8.5054914577783,
+        0.55,
+        3.4945085422216993
+      ],
+      "target": [
+        3.5054914577782905,
+        0.6,
+        -1.5054914577782947
+      ],
+      "hour": 11,
+      "wind": 3,
+      "playing": false,
+      "animation": 6.13759999999998,
+      "width": 1920,
+      "height": 1080
+    },
+    "resumed": {
+      "camera": [
+        8.5054914577783,
+        0.55,
+        3.4945085422216993
+      ],
+      "target": [
+        3.5054914577782905,
+        0.6,
+        -1.5054914577782947
+      ],
+      "hour": 11.0341733333333,
+      "wind": 3,
+      "playing": true,
+      "animation": 6.650199999999984,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "right": {
+    "errors": [],
+    "views": {
+      "public": {
+        "input": {
+          "camera": [
+            0,
+            6,
+            15
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 9,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            6,
+            15
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 0.7399000000000012,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            6,
+            15
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 1.133800000000002,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "dawn": {
+        "input": {
+          "camera": [
+            0,
+            1,
+            7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 6,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            1,
+            7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 6,
+          "wind": 1,
+          "playing": false,
+          "animation": 1.1399000000000021,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            1,
+            7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 6,
+          "wind": 1,
+          "playing": false,
+          "animation": 1.527400000000001,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "high": {
+        "input": {
+          "camera": [
+            0,
+            18,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 12,
+          "wind": 0
+        },
+        "before": {
+          "camera": [
+            0,
+            18,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 12,
+          "wind": 0,
+          "playing": false,
+          "animation": 1.527400000000001,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            18,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 12,
+          "wind": 0,
+          "playing": false,
+          "animation": 1.9150000000000005,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "close": {
+        "input": {
+          "camera": [
+            3,
+            2,
+            3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 18,
+          "wind": 3
+        },
+        "before": {
+          "camera": [
+            3,
+            2,
+            3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 18,
+          "wind": 3,
+          "playing": false,
+          "animation": 1.9212000000000002,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            3,
+            2,
+            3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 18,
+          "wind": 3,
+          "playing": false,
+          "animation": 3.039999999999983,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "night": {
+        "input": {
+          "camera": [
+            -8,
+            5,
+            -7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 23,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            -8,
+            5,
+            -7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.046199999999983,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            -8,
+            5,
+            -7
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.4274999999999753,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "day": {
+        "input": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 9,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.4274999999999753,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 9,
+          "wind": 1,
+          "playing": false,
+          "animation": 3.8149999999999675,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "sunset": {
+        "input": {
+          "camera": [
+            -6,
+            1.5,
+            14
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "hour": 17.4,
+          "wind": 0.7
+        },
+        "before": {
+          "camera": [
+            -6,
+            1.5,
+            14
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "hour": 17.4,
+          "wind": 0.7,
+          "playing": false,
+          "animation": 3.8212999999999675,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            -6,
+            1.5,
+            14
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "hour": 17.4,
+          "wind": 0.7,
+          "playing": false,
+          "animation": 4.208699999999967,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "dark": {
+        "input": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 23,
+          "wind": 1
+        },
+        "before": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 4.214899999999966,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            0,
+            3.5,
+            15
+          ],
+          "target": [
+            0,
+            1.9,
+            0
+          ],
+          "hour": 23,
+          "wind": 1,
+          "playing": false,
+          "animation": 4.596199999999969,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "water": {
+        "input": {
+          "camera": [
+            6,
+            0.55,
+            6
+          ],
+          "target": [
+            1,
+            0.6,
+            1
+          ],
+          "hour": 11,
+          "wind": 3
+        },
+        "before": {
+          "camera": [
+            6,
+            0.55,
+            6
+          ],
+          "target": [
+            1,
+            0.6,
+            1
+          ],
+          "hour": 11,
+          "wind": 3,
+          "playing": false,
+          "animation": 4.596199999999969,
+          "width": 1920,
+          "height": 1080
+        },
+        "after": {
+          "camera": [
+            6,
+            0.55,
+            6
+          ],
+          "target": [
+            1,
+            0.6,
+            1
+          ],
+          "hour": 11,
+          "wind": 3,
+          "playing": false,
+          "animation": 5.727499999999985,
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "graphics": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "moved": {
+      "camera": [
+        8.544948016168508,
+        0.55,
+        3.455051983831492
+      ],
+      "target": [
+        3.5449480161684983,
+        0.6,
+        -1.5449480161685027
+      ],
+      "hour": 11,
+      "wind": 3,
+      "playing": false,
+      "animation": 6.139999999999989,
+      "width": 1920,
+      "height": 1080
+    },
+    "resumed": {
+      "camera": [
+        8.544948016168508,
+        0.55,
+        3.455051983831492
+      ],
+      "target": [
+        3.5449480161684983,
+        0.6,
+        -1.5449480161685027
+      ],
+      "hour": 11.040495999999985,
+      "wind": 3,
+      "playing": true,
+      "animation": 6.646199999999992,
+      "width": 1920,
+      "height": 1080
+    }
+  }
+}

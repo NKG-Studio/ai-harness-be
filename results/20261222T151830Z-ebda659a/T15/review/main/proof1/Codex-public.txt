@@ -1,0 +1,20 @@
+Chrome 159.0.8154.112 repeat, pause, dimensions, background OK
+.5x { elapsed: 2401, frames: 385 }
+1x { elapsed: 1202, frames: 193 }
+2x { elapsed: 602, frames: 97 }
+renderAt + readback (ms) { count: 240, mean: 3.6154166673620542, p95: 3.8000000715255737 } requests [ '/', '/effect.js' ]
+┌─────────┬──────┬───────┬───────┐
+│ (index) │ ms   │ MAE   │ RMSE  │
+├─────────┼──────┼───────┼───────┤
+│ 0       │ 0    │ 0     │ 0     │
+│ 1       │ 120  │ 0.691 │ 3.638 │
+│ 2       │ 280  │ 0.872 │ 4.09  │
+│ 3       │ 440  │ 1.361 │ 4.889 │
+│ 4       │ 560  │ 1.641 │ 5.683 │
+│ 5       │ 720  │ 1.469 │ 5.047 │
+│ 6       │ 960  │ 0.985 │ 3.436 │
+│ 7       │ 1200 │ 0     │ 0     │
+└─────────┴──────┴───────┴───────┘
+
+status 0
+PNG byte identity [["example.png",true],["rendered.png",true],["tide.png",true]]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="660" height="480" viewBox="0 0 660 480">
+<defs>
+ <pattern id="linen" width="5" height="5" patternUnits="userSpaceOnUse"><path fill="#263b37" d="M0 0h5v5H0z"/><path stroke="#4e5947" stroke-width=".6" opacity=".49" d="M0 0h5M0 3h5M1 0v5"/><path stroke="#152924" opacity=".5" d="M3 0v5"/></pattern>
+ <path id="hill" d="M-322 164C-300 70-130 126-151 20S-10-94 71-123s100-166 224-127 30 189 138 228-12 156-91 183S199 355 100 297-340 302-322 164Z"/>
+ <g id="lines" fill="none" stroke="#afb393" opacity=".13"><use xlink:href="#hill"/><use xlink:href="#hill" transform="scale(.9)"/><use xlink:href="#hill" transform="scale(.81)"/><use xlink:href="#hill" transform="scale(.72)"/><use xlink:href="#hill" transform="scale(.65)"/><use xlink:href="#hill" transform="scale(.58)"/><use xlink:href="#hill" transform="scale(.51)"/><use xlink:href="#hill" transform="scale(.44)"/><use xlink:href="#hill" transform="scale(.37)"/><use xlink:href="#hill" transform="scale(.3)"/><use xlink:href="#hill" transform="scale(.22)"/><use xlink:href="#hill" transform="scale(.15)"/></g>
+ <radialGradient id="fade"><stop offset=".56" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient><mask id="m"><ellipse rx="330" ry="240" cx="330" cy="240" fill="url(#fade)"/></mask>
+</defs>
+<path fill="url(#linen)" d="M0 0h660v480H0z"/>
+<g mask="url(#m)"><use xlink:href="#lines" transform="translate(265 163) rotate(34)"/><use xlink:href="#lines" transform="translate(40 314) scale(.65)"/></g></svg>

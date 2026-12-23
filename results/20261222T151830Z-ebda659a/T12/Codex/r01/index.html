@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>环线猎手 · LOOP HUNTER</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 50 50" fill="none">
+      <path d="M37 14 26 7 8 17 8 35 25 44 42 34 42 23" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M45 20 29 16 40 6Z" fill="currentColor"/>
+      <path d="M25 17 33 25 25 33 17 25Z" fill="#ff536e"/>
+    </svg>
+    <h1>环线<span>猎手</span></h1><b>LOOP HUNTER</b>
+  </div>
+  <nav>
+    <button id="audio" aria-label="开关音效" title="开关音效" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path id="mute" d="m16 10 5 5m0-5-5 5"/></svg>
+    </button>
+    <button id="pause"><svg viewBox="0 0 24 24"><path id="pauseIcon" stroke-width="3.5" d="M8 5v14m8-14v14"/></svg><span>暂停</span><kbd>P</kbd></button>
+    <button id="restart"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8.5 8.5 0 1 1 2 7"/></svg>重开<kbd>R</kbd></button>
+  </nav>
+</header>
+<section class="layout">
+  <div class="arena">
+    <canvas width="960" height="540" aria-label="环线猎手游戏区。方向键或 WASD 移动，也可按住场地拖动。"></canvas>
+    <div class="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M10 2h4m-2 7v4l3 2"/></svg><span id="timer">00:00</span></div>
+    <div id="status">等待出击</div>
+    <button id="tip"><kbd>↓</kbd>按住下方向键，完成首次围击</button>
+    <div id="cover" hidden>
+      <div id="result"></div><h2></h2><p></p><button id="again"></button>
+    </div>
+  </div>
+  <aside>
+    <section class="panel stats">
+      <div class="label"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="1.5"/></svg>清除目标</div>
+      <div class="count"><strong id="score">00</strong><span>/</span>18</div>
+      <div id="bar"></div>
+      <div class="health">生命值<div id="hearts"></div></div>
+    </section>
+    <section class="panel guide">
+      <div class="label"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>作战指南</div>
+      <div class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>或</span><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></div>
+      <p>按键或拖动飞船，留下光轨。</p>
+      <p>穿过光轨形成<b>闭环</b>，消灭圈内敌人。一次围住 <b>4 个</b>或更多可回复一颗心。</p>
+      <p>撞敌<span>扣一颗心</span>，耗尽即失败。</p>
+    </section>
+  </aside>
+</section>
+</main><script type="module" src="main.mjs"></script></body></html>

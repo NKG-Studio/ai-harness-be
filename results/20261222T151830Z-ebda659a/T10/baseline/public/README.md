@@ -1,0 +1,1 @@
+HTTP 启动，提供 Three r179、assets.mjs、grass.png、rock.png。导入 assets.mjs，应用 window.replay({camera:[x,y,z],target:[x,y,z],hour:0到24,wind:0到3}) 传入状态，固定视角和时间直至操作恢复，岛中心原点，半径约5，Y向上。

@@ -1,0 +1,33 @@
+﻿<!doctype html>
+<html lang="zh">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>秋屿 · 湖上四时</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#142735;color:#fff;font:14px system-ui,sans-serif; font-variant-numeric:tabular-nums}
+canvas{display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+aside{position:fixed;bottom:22px;left:24px;background:#10232baf;border:1px solid #fff3;backdrop-filter:blur(16px);border-radius:17px;box-shadow:0 6px 25px #0a152622;user-select:none}
+header{display:flex;align-items:center;gap:14px;padding:9px 11px 9px 18px}
+b{font:600 16px SimSun,serif;letter-spacing:4px;color:#ffdfa1}
+button{cursor:pointer;color:inherit;background:#ffffff12;border:none;border-radius:9px;min-width:31px;height:30px}
+button:hover{background:#ffffff38}
+section{padding:4px 18px 17px;width:294px;max-height:72vh;overflow:auto}
+label{display:flex;gap:10px;margin:10px 0;align-items:center}
+input{width:144px;accent-color:#ffd28b}
+output{margin-left:auto}
+p{line-height:1.8;color:#d7e3e2;font-size:12px}
+svg{vertical-align:middle}
+</style>
+<canvas></canvas>
+<aside>
+<header><b>秋屿</b><span id="time"></span><button id="play" title="空格 播放/暂停"></button><button id="menu" aria-label="场景设置" title="场景设置"><svg width="19" height="19" stroke="currentColor" stroke-width="1.6" fill="none" viewBox="0 0 20 20"><path d="M2 6h5m4 0h7M2 14h8m4 0h4"/><circle cx="9" cy="6" r="2"/><circle cx="12" cy="14" r="2"/></svg></button></header>
+<section hidden><button id="sunset">落日</button> <button id="night">萤夜</button><div id="sliders"></div>
+<p>拖动环绕 · 右键转向 · 滚轮推拉<br>WASD 飞行 · Q/E 降升 · Shift 加速<br>空格 切换昼夜循环 · H 隐藏/显示</p>
+<button id="reset">恢复初始视角与参数</button>　<span id="fps"></span></section>
+</aside>
+<script type="module" src="./main.js"></script>
+</html>
+

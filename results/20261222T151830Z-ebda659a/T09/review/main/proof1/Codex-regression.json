@@ -1,0 +1,14 @@
+{
+  "id": "Codex",
+  "node": "v22.24.0",
+  "save.json": "identical to public",
+  "old.test.mjs": "identical to public",
+  "--test": {
+    "exit": 0,
+    "log": "TAP version 13\n# Subtest: 旧档含独立装备槽，迁移和反复读写均不调用随机源\nok 1 - 旧档含独立装备槽，迁移和反复读写均不调用随机源\n  ---\n  duration_ms: 3.522\n  type: 'test'\n  ...\n# Subtest: 新武器逐件抽取，指定穿卸保留全部属性和 ID，已售编号不复用\nok 2 - 新武器逐件抽取，指定穿卸保留全部属性和 ID，已售编号不复用\n  ---\n  duration_ms: 2.1815\n  type: 'test'\n  ...\n# Subtest: 不同上限，按绑定与精确期限补堆，持有量与可用量分开\nok 3 - 不同上限，按绑定与精确期限补堆，持有量与可用量分开\n  ---\n  duration_ms: 2.0093\n  type: 'test'\n  ...\n# Subtest: 拆分保留元数据、部分合并、满堆失败和整堆转移\nok 4 - 拆分保留元数据、部分合并、满堆失败和整堆转移\n  ---\n  duration_ms: 0.9243\n  type: 'test'\n  ...\n# Subtest: 批量使用或出售任一行非法时全状态不变，拒绝重复实例\nok 5 - 批量使用或出售任一行非法时全状态不变，拒绝重复实例\n  ---\n  duration_ms: 1.6383\n  type: 'test'\n  ...\n# Subtest: 过期边界、角色检查、默认穿戴和出售跳过不合格实例\nok 6 - 过期边界、角色检查、默认穿戴和出售跳过不合格实例\n  ---\n  duration_ms: 0.8587\n  type: 'test'\n  ...\n# Subtest: 数量、配置、属性、余额和安全整数边界校验\nok 7 - 数量、配置、属性、余额和安全整数边界校验\n  ---\n  duration_ms: 2.3736\n  type: 'test'\n  ...\n# Subtest: 损坏或未来版本不猜测修复，不重抽缺失词条\nok 8 - 损坏或未来版本不猜测修复，不重抽缺失词条\n  ---\n  duration_ms: 0.494\n  type: 'test'\n  ...\n# Subtest: 备份写入优先，失败可重试，旧页不能覆盖新版，坏档不降级\nok 9 - 备份写入优先，失败可重试，旧页不能覆盖新版，坏档不降级\n  ---\n  duration_ms: 0.8623\n  type: 'test'\n  ...\n# Subtest: 连续混合操作，每步核对独立账本、实例属性与序列化往返\nok 10 - 连续混合操作，每步核对独立账本、实例属性与序列化往返\n  ---\n  duration_ms: 75.0241\n  type: 'test'\n  ...\n# Subtest: old.test.mjs\nok 2 - old.test.mjs\n  ---\n  duration_ms: 93.5191\n  type: 'test'\n  ...\n1..11\n# tests 11\n# suites 0\n# pass 11\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 218.4633\n"
+  },
+  "browser.check.mjs --preview": {
+    "exit": 0,
+    "log": "Chrome passed: migration, actions, save/reload, mobile width, corrupt data\n"
+  }
+}

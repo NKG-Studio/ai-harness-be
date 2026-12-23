@@ -1,0 +1,1 @@
+export const ready=s=>s.items[101]>=3

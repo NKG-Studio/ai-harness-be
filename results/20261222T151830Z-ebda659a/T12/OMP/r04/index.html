@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061421">
+<link rel="icon" href="data:,">
+<title>深海织网 · Abyss Loop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 52 52" aria-hidden="true">
+        <path fill="#46f2d2" d="M25 3C21 12 4 22 4 33a16 16 0 0 0 27 11l14-13-5-5-14 13A9 9 0 0 1 11 33c0-5 8-12 14-19l5 5 5-5Z"/>
+        <path fill="#ffca60" d="m28 27 13-12 2 6 6 3-14 6-6 6-8-1-4-6 2-6 5-2Z"/><circle fill="#0c2739" cx="23" cy="28" r="2"/>
+      </svg>
+      <div><h1>深海织网</h1><div class="en">ABYSS LOOP</div></div>
+    </div>
+    <a id="mode"></a>
+    <div class="readouts">
+      <div><span>船体</span><div id="hull" aria-label="船体 4 格"></div></div>
+      <div><span>捕获</span><div class="number"><b id="caught">00</b><small> / 20</small></div></div>
+      <div><span>潜航时间</span><div class="number" id="timer">00:00</div></div>
+    </div>
+    <nav aria-label="游戏控制">
+      <button id="sound" title="音效 (M)" aria-label="音效" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M16 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/><path class="off" d="m16 10 5 5m0-5-5 5"/></svg></button>
+      <button id="pause" title="暂停 (空格)" aria-label="暂停"><svg viewBox="0 0 24 24"><path class="on" d="M8 6v12m8-12v12" stroke-width="3.8"/><path class="off" d="M7 5v14l12-7z"/></svg></button>
+      <button id="restart" title="重开 (R)" aria-label="重开"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+    </nav>
+  </header>
+  <section class="sea" aria-label="潜航区">
+    <canvas width="960" height="540" aria-label="黄色潜艇移动时留下航迹。用航迹围住猎鱼，捕获 20 条获胜，船体耗尽失败。"></canvas>
+    <div id="intro">
+      <div class="objective"><strong>捕获 <em>20</em> 条猎鱼</strong><p>交叉航迹，围住鱼群。船体耗尽则失败。</p></div>
+      <div class="action"><span class="keys"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></span><span id="startText">或 WASD 移动开始</span><i>›</i></div>
+    </div>
+    <section id="workshop" hidden aria-label="潜艇改装">
+      <div class="en">DRY DOCK</div>
+      <h2>选择改装</h2>
+      <p id="credits"></p>
+      <div id="cards">
+        <button><b>1　诱饵浮标</b><span>按 Q 在船下投放浮标，吸引圈内鱼群 4 秒。绕到侧面包围，伏鱼不受诱导。</span><span>二阶 · 转移诱饵<br>生效期间再按 Q，可将浮标移到船下一次。</span><strong></strong></button>
+        <button><b>2　镜像双艇</b><span>自动投射左右对称的航迹。两艇同步收网，重叠区只结算一次。</span><span>二阶 · 切换镜轴<br>按 E 在左右、上下镜像间切换，重新瞄准整条副线。</span><strong></strong></button>
+        <button><b>3　定时伏网</b><span>按 F 预备，下一次闭环保留 4 秒。引鱼入网后再按 F 收网，到时自动收。</span><span>二阶 · 黏性网衣<br>伏网中的鱼只以平常两成的速度游动，离网恢复。</span><strong></strong></button>
+      </div>
+      <button id="leave">保留点数，继续潜航 [U]</button>
+    </section>
+    <div id="overlay" hidden aria-live="polite">
+      <div class="panel"><div id="resultTag" class="en"></div><h2></h2><p id="summary"></p><button id="resume"></button></div>
+    </div>
+  </section>
+  <section class="rack" aria-label="成长与技能">
+    <button id="dock"><b>U　改装</b><span id="progress" aria-live="polite"></span></button>
+    <button class="skill"><b>Q　诱饵浮标</b><span></span></button>
+    <button class="skill"><b>E　镜像双艇</b><span></span></button>
+    <button class="skill"><b>F　定时伏网</b><span></span></button>
+  </section>
+  <footer>
+    <div><svg viewBox="0 0 44 44"><path d="M5 32h16a8 8 0 1 0 0-16h-3" stroke-dasharray="3 5"/><path d="m22 8 16 7-16 7 3-7Z" fill="currentColor"/></svg><div><h3>移动布线</h3><p>原路折返收线，超长时尾端消退</p></div></div>
+    <div><svg viewBox="0 0 44 44"><path d="M5 35 24 9a8 8 0 0 1 14 6l-2 10a8 8 0 0 1-11 6L7 21"/><circle cx="25" cy="20" r="3" fill="currentColor"/></svg><div><h3>交叉收网</h3><p>圈住鱼心造成伤害，金甲鱼需两网</p></div></div>
+    <div><svg viewBox="0 0 44 44"><path d="M22 37 7 22C-2 11 13 1 22 12c9-11 24-1 15 10Z"/><path d="M16 21h12m-6-6v12"/></svg><div><h3>修复船体</h3><p>碰鱼损失 1 格，一网捕获 3 条回 1 格</p></div></div>
+  </footer>
+</main>
+<script type="module" src="main.mjs"></script>
+</body></html>

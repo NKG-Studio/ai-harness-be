@@ -1,0 +1,21 @@
+﻿OMP/r01/answer.md SHA256 47724B1DC58B7D2085A7175494A2795F0589D618722ECB479EC4D0C0E0541C44
+growth rows=24 time segments=13 end=60
+Codex/r01/answer.md SHA256 32E5ED6BDC94A1B6E98B6CFC600FCCF4900C44063C996941BB42ACB6D7922CDA
+growth rows=24 time segments=18 end=60
+OMP L16-18,60-61,117,396,412-424
+nine boards min before last wave plus boss and transitions (min)=20.6 upper budget (min)=27.5
+boss nominal seconds=180
+first walk seconds=1; upper y at x=7 is 8.4; guard y=7
+latest expiry for dash started by t=26 is 29.38; gap to t=31 is 1.62
+if warning at 52, expiry=55.88
+Codex L149-177,536-599,621-642
+nominal minutes=22 to 27; extra at most 3 min from tides
+nominal full boss cycles plus final window seconds=141
+quota 26/48
+quota 30/48
+quota 34/48
+quota 39/48
+quota 42/48
+quota 49/48
+durability 2/4
+first three core slots + one auxiliary at start of tide 5: 4

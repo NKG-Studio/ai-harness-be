@@ -1,0 +1,50 @@
+{
+  "id": "T05",
+  "task": "T05",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T05/OMP/r01",
+      "evidence": [
+        "T05/OMP/r01/receipt.json",
+        "T05/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "结算结果": {
+          "points": 5,
+          "basis": "proof1/OMP-cases.json 01–02 的伤害均为 840，实扣与回复分别为 340/68、100/20。05–06、10–14 核准溢出、上限、十进制补数、分数防御和取整。proof1/OMP-tests.txt 还验证了总伤害超出安全整数时的穿盾结果。"
+        },
+        "时序与边界": {
+          "points": 5,
+          "basis": "proof1/OMP-cases.json 03 同刻按 9、2 号盾入队，反击打破 5 号盾未触发 99 伤害。07 持盾者死后先回 6 再承受 5、2，08 三次入队只执行两次，16 跨次吸收后余 13 血且保命仍在。"
+        },
+        "独立测试": {
+          "points": 5,
+          "basis": "OMP/r01/battle.test.mjs 对多盾死亡链逐事件深比较，还检验输入不变、保命实扣为零、临界小数、超大伤害及 JSON 往返。proof1/OMP-tests.txt 实跑 18/18。"
+        },
+        "可维护性": {
+          "points": 5,
+          "basis": "OMP/r01/battle.mjs 将分数换算、伤害、状态复制和受击处理分开，双侧复用受击函数，以空队列禁止递归，稳定排序与游标避免重复扫描。OMP/r01/answer.md 说明事件字段、零值、数值范围与复现命令。"
+        }
+      }
+    }
+  ],
+  "score": 100.0,
+  "metrics": {
+    "tokens": 179788,
+    "cost": 0.5805228,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 242.144766330719
+  },
+  "gaps": [],
+  "strict": "pass",
+  "preference": null
+}

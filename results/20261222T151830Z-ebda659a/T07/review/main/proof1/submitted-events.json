@@ -1,0 +1,3196 @@
+{
+ "OMP/r01/results/base-1797955170848.json cold": {
+  "n": 840,
+  "windows": 12,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 35.2,
+    "hit": false,
+    "areaMs": 31.2,
+    "drawMs": 2.3,
+    "workMs": 33.6
+   },
+   {
+    "tick": 1,
+    "zone": 0,
+    "stones": 70,
+    "ms": 118.7,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "ms": 45.5,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.2
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 32.7,
+    "hit": false,
+    "areaMs": 30.4,
+    "drawMs": 1.9,
+    "workMs": 32.3
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "ms": 27.7,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 36.1,
+    "hit": false,
+    "areaMs": 33.7,
+    "drawMs": 2,
+    "workMs": 35.7
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "ms": 31.6,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 32.6,
+    "hit": false,
+    "areaMs": 30.8,
+    "drawMs": 1.3,
+    "workMs": 32.2
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "ms": 26.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/base-1797955170848.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.1,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/base-1797955379573.json cold": {
+  "n": 840,
+  "windows": 11,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 34.4,
+    "hit": false,
+    "areaMs": 30.7,
+    "drawMs": 2.3,
+    "workMs": 33
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "ms": 31.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 33.4,
+    "hit": false,
+    "areaMs": 30.6,
+    "drawMs": 2.4,
+    "workMs": 33
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "ms": 28.5,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 37.3,
+    "hit": false,
+    "areaMs": 34.7,
+    "drawMs": 2.3,
+    "workMs": 37
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "ms": 26.7,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 32,
+    "hit": false,
+    "areaMs": 30.3,
+    "drawMs": 1.3,
+    "workMs": 31.6
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "ms": 26.6,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/base-1797955379573.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 5,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.5,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.2
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/base-1797955423347.json cold": {
+  "n": 840,
+  "windows": 11,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 34.5,
+    "hit": false,
+    "areaMs": 30.5,
+    "drawMs": 2.3,
+    "workMs": 32.9
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "ms": 29.7,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 33.4,
+    "hit": false,
+    "areaMs": 31.1,
+    "drawMs": 1.9,
+    "workMs": 33
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "ms": 31.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 35.9,
+    "hit": false,
+    "areaMs": 33.4,
+    "drawMs": 2.2,
+    "workMs": 35.6
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "ms": 31.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 31.3,
+    "hit": false,
+    "areaMs": 29.6,
+    "drawMs": 1.3,
+    "workMs": 30.9
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "ms": 25.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/base-1797955423347.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 5.8,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.1,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/base-1797955488841.json cold": {
+  "n": 840,
+  "windows": 11,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 34.9,
+    "hit": false,
+    "areaMs": 31,
+    "drawMs": 2.5,
+    "workMs": 33.6
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "ms": 34.7,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 33.4,
+    "hit": false,
+    "areaMs": 30.7,
+    "drawMs": 2.3,
+    "workMs": 33
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "ms": 28.9,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 36.9,
+    "hit": false,
+    "areaMs": 34.4,
+    "drawMs": 2.1,
+    "workMs": 36.5
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "ms": 31.7,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 31.8,
+    "hit": false,
+    "areaMs": 30,
+    "drawMs": 1.4,
+    "workMs": 31.4
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "ms": 25,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/base-1797955488841.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/baseOff-1797955193024.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/baseOff-1797955193024.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/baseOff-1797955412380.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/baseOff-1797955412380.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/baseOff-1797955466975.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/baseOff-1797955466975.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/baseOff-1797955540047.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/baseOff-1797955540047.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/control-1797955182075.json cold": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 33.2,
+    "hit": false,
+    "areaMs": 29.9,
+    "drawMs": 0,
+    "workMs": 29.9
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 33.4,
+    "hit": false,
+    "areaMs": 31,
+    "drawMs": 0,
+    "workMs": 31
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 37.7,
+    "hit": false,
+    "areaMs": 34.9,
+    "drawMs": 0,
+    "workMs": 34.9
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 31.4,
+    "hit": false,
+    "areaMs": 29.8,
+    "drawMs": 0,
+    "workMs": 29.8
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/control-1797955182075.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/control-1797955390624.json cold": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 33.9,
+    "hit": false,
+    "areaMs": 30.4,
+    "drawMs": 0,
+    "workMs": 30.4
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 33.7,
+    "hit": false,
+    "areaMs": 31.1,
+    "drawMs": 0,
+    "workMs": 31.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 38.2,
+    "hit": false,
+    "areaMs": 35.3,
+    "drawMs": 0,
+    "workMs": 35.3
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 32.4,
+    "hit": false,
+    "areaMs": 30.7,
+    "drawMs": 0,
+    "workMs": 30.7
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/control-1797955390624.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/control-1797955456013.json cold": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 33.6,
+    "hit": false,
+    "areaMs": 30.2,
+    "drawMs": 0,
+    "workMs": 30.3
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 34,
+    "hit": false,
+    "areaMs": 31.7,
+    "drawMs": 0,
+    "workMs": 31.7
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 35.2,
+    "hit": false,
+    "areaMs": 32.9,
+    "drawMs": 0,
+    "workMs": 32.9
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 32,
+    "hit": false,
+    "areaMs": 30.1,
+    "drawMs": 0,
+    "workMs": 30.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/control-1797955456013.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/control-1797955562691.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 35.3,
+    "hit": false,
+    "areaMs": 31.3,
+    "drawMs": 0,
+    "workMs": 31.3
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "ms": 120.1,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 33.8,
+    "hit": false,
+    "areaMs": 31.5,
+    "drawMs": 0,
+    "workMs": 31.5
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 37.1,
+    "hit": false,
+    "areaMs": 34.4,
+    "drawMs": 0,
+    "workMs": 34.4
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 31.7,
+    "hit": false,
+    "areaMs": 29.9,
+    "drawMs": 0,
+    "workMs": 29.9
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/control-1797955562691.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.1,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955368519.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 7,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.4,
+    "workMs": 0.5
+   },
+   {
+    "tick": 3,
+    "zone": 0,
+    "stones": 70,
+    "ms": 130.5,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.2
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955368519.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.2
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955434384.json cold": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.5,
+    "workMs": 0.6
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955434384.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955478012.json cold": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 1.8,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.5,
+    "workMs": 0.5
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.1,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955478012.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.1,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955528573.json cold": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 1.8,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.5,
+    "workMs": 0.5
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   }
+  ]
+ },
+ "OMP/r01/results/fixed-1797955528573.json warm": {
+  "n": 840,
+  "windows": 7,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.4,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "ms": 6.3,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "workMs": 0.1
+   },
+   {
+    "tick": 480,
+    "zone": 2,
+    "stones": 150,
+    "ms": 6.1,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0
+   },
+   {
+    "tick": 600,
+    "zone": 1,
+    "stones": 110,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   },
+   {
+    "tick": 720,
+    "zone": 0,
+    "stones": 70,
+    "ms": 6.2,
+    "hit": true,
+    "areaMs": 0,
+    "drawMs": 0,
+    "workMs": 0.1
+   }
+  ]
+ },
+ "OMP/r01/results/fixedOff-1797955401583.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/fixedOff-1797955401583.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/fixedOff-1797955445200.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/fixedOff-1797955445200.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/fixedOff-1797955517417.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/fixedOff-1797955517417.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/fixedOff-1797955551240.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "OMP/r01/results/fixedOff-1797955551240.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/base-1-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/base-1-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/base-2-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/base-2-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-1-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-1-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-2-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-2-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-3-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-3-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-4-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/before-4-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-1-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-1-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-2-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-2-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-3-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-3-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-4-cold.json cold": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/fixed-4-warm.json warm": {
+  "n": 840,
+  "details": []
+ },
+ "Codex/r01/results/old-1-cold.json cold": {
+  "n": 840,
+  "windows": 9,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 146.7,
+    "ms": 35.1,
+    "miss": 1,
+    "areaMs": 31.1,
+    "drawMs": 2.5,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 1.5
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 185.2,
+    "ms": 154.5,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 154.5
+   },
+   {
+    "tick": 3,
+    "zone": 0,
+    "stones": 70,
+    "start": 339.7,
+    "ms": 22.5,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 22.5
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "start": 1085.2,
+    "ms": 32.3,
+    "miss": 1,
+    "areaMs": 30,
+    "drawMs": 1.9,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.4
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "start": 1122.7,
+    "ms": 27.2,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 27.1
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "start": 1878.8,
+    "ms": 37.3,
+    "miss": 1,
+    "areaMs": 34.8,
+    "drawMs": 2.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.4
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "start": 1916.4,
+    "ms": 32.4,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 32.4
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "start": 2678.9,
+    "ms": 31,
+    "miss": 1,
+    "areaMs": 29.3,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.3
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "start": 2710.3,
+    "ms": 29.2,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 29.1
+   }
+  ]
+ },
+ "Codex/r01/results/old-1-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/old-2-cold.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 13.5,
+    "ms": 32.5,
+    "miss": 1,
+    "areaMs": 29.5,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 1.6
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 51,
+    "ms": 27.7,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 27.7
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "start": 807.2,
+    "ms": 30.4,
+    "miss": 1,
+    "areaMs": 28.8,
+    "drawMs": 1.2,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.4
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "start": 838.5,
+    "ms": 29.7,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 29.7
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "start": 1594.8,
+    "ms": 33.4,
+    "miss": 1,
+    "areaMs": 31.6,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.4
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "start": 1632.4,
+    "ms": 18.6,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 18.6
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "start": 2382.3,
+    "ms": 30.7,
+    "miss": 1,
+    "areaMs": 29.1,
+    "drawMs": 1.3,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.3
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "start": 2413.7,
+    "ms": 29.9,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 29.8
+   }
+  ]
+ },
+ "Codex/r01/results/old-2-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/old-3-cold.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 14.3,
+    "ms": 32.5,
+    "miss": 1,
+    "areaMs": 30.4,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.7
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 51.1,
+    "ms": 28.1,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 28.1
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "start": 807.4,
+    "ms": 31.3,
+    "miss": 1,
+    "areaMs": 29.6,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.3
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "start": 844.8,
+    "ms": 25.5,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 25.4
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "start": 1601.2,
+    "ms": 35,
+    "miss": 1,
+    "areaMs": 33.4,
+    "drawMs": 1.2,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.4
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "start": 1638.7,
+    "ms": 29,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 29
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "start": 2394.8,
+    "ms": 30.7,
+    "miss": 1,
+    "areaMs": 29.1,
+    "drawMs": 1.2,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.4
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "start": 2426.2,
+    "ms": 31.2,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 31.2
+   }
+  ]
+ },
+ "Codex/r01/results/old-3-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/old-4-cold.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 12.9,
+    "ms": 33.8,
+    "miss": 1,
+    "areaMs": 30.6,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 1.8
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 50.3,
+    "ms": 27.9,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 27.9
+   },
+   {
+    "tick": 120,
+    "zone": 1,
+    "stones": 110,
+    "start": 806.6,
+    "ms": 31.4,
+    "miss": 1,
+    "areaMs": 29.6,
+    "drawMs": 1.3,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.5
+   },
+   {
+    "tick": 122,
+    "zone": 1,
+    "stones": 110,
+    "start": 844.2,
+    "ms": 25.7,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 25.7
+   },
+   {
+    "tick": 240,
+    "zone": 2,
+    "stones": 150,
+    "start": 1600.3,
+    "ms": 34.5,
+    "miss": 1,
+    "areaMs": 32.7,
+    "drawMs": 1.5,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.3
+   },
+   {
+    "tick": 242,
+    "zone": 2,
+    "stones": 150,
+    "start": 1637.9,
+    "ms": 28.1,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 28.1
+   },
+   {
+    "tick": 360,
+    "zone": 3,
+    "stones": 190,
+    "start": 2394.1,
+    "ms": 31.6,
+    "miss": 1,
+    "areaMs": 29.9,
+    "drawMs": 1.3,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.4
+   },
+   {
+    "tick": 362,
+    "zone": 3,
+    "stones": 190,
+    "start": 2431.6,
+    "ms": 25.4,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 25.3
+   }
+  ]
+ },
+ "Codex/r01/results/old-4-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/shift-1-cold.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 17.9,
+    "ms": 32.1,
+    "miss": 1,
+    "areaMs": 30,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.7
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 55.2,
+    "ms": 28,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 27.9
+   },
+   {
+    "tick": 60,
+    "zone": 0,
+    "stones": 70,
+    "start": 436.5,
+    "ms": 31.4,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": 1,
+    "prepMs": 29.7,
+    "afterDrawMs": 1.7
+   },
+   {
+    "tick": 62,
+    "zone": 0,
+    "stones": 70,
+    "start": 468.4,
+    "ms": 22.3,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 22.3
+   },
+   {
+    "tick": 180,
+    "zone": 1,
+    "stones": 110,
+    "start": 1217.8,
+    "ms": 34.4,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": 2,
+    "prepMs": 32.8,
+    "afterDrawMs": 1.6
+   },
+   {
+    "tick": 182,
+    "zone": 1,
+    "stones": 110,
+    "start": 1255.3,
+    "ms": 20.2,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 20.2
+   },
+   {
+    "tick": 300,
+    "zone": 2,
+    "stones": 150,
+    "start": 2005.3,
+    "ms": 30.7,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": 3,
+    "prepMs": 29,
+    "afterDrawMs": 1.7
+   },
+   {
+    "tick": 302,
+    "zone": 2,
+    "stones": 150,
+    "start": 2036.5,
+    "ms": 22.2,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 22.1
+   }
+  ]
+ },
+ "Codex/r01/results/shift-1-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/shift-2-cold.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 15.8,
+    "ms": 32.5,
+    "miss": 1,
+    "areaMs": 29.5,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 1.6
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 53.2,
+    "ms": 28.4,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 28.3
+   },
+   {
+    "tick": 60,
+    "zone": 0,
+    "stones": 70,
+    "start": 434.6,
+    "ms": 32,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": 1,
+    "prepMs": 30.3,
+    "afterDrawMs": 1.7
+   },
+   {
+    "tick": 62,
+    "zone": 0,
+    "stones": 70,
+    "start": 467.2,
+    "ms": 21.9,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 21.9
+   },
+   {
+    "tick": 180,
+    "zone": 1,
+    "stones": 110,
+    "start": 1215.8,
+    "ms": 34.7,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": 2,
+    "prepMs": 32.8,
+    "afterDrawMs": 1.8
+   },
+   {
+    "tick": 182,
+    "zone": 1,
+    "stones": 110,
+    "start": 1253.4,
+    "ms": 19.7,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 19.7
+   },
+   {
+    "tick": 300,
+    "zone": 2,
+    "stones": 150,
+    "start": 2003.4,
+    "ms": 31.8,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": 3,
+    "prepMs": 29.9,
+    "afterDrawMs": 1.9
+   },
+   {
+    "tick": 302,
+    "zone": 2,
+    "stones": 150,
+    "start": 2035.7,
+    "ms": 14.6,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 14.6
+   }
+  ]
+ },
+ "Codex/r01/results/shift-2-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/shift-3-cold.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 11.8,
+    "ms": 33.3,
+    "miss": 1,
+    "areaMs": 30.2,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 1.7
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 49.1,
+    "ms": 29,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 29
+   },
+   {
+    "tick": 60,
+    "zone": 0,
+    "stones": 70,
+    "start": 430.3,
+    "ms": 32.1,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": 1,
+    "prepMs": 30.4,
+    "afterDrawMs": 1.6
+   },
+   {
+    "tick": 62,
+    "zone": 0,
+    "stones": 70,
+    "start": 462.7,
+    "ms": 23.8,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 23.7
+   },
+   {
+    "tick": 180,
+    "zone": 1,
+    "stones": 110,
+    "start": 1217.9,
+    "ms": 35.9,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": 2,
+    "prepMs": 33.6,
+    "afterDrawMs": 2.2
+   },
+   {
+    "tick": 182,
+    "zone": 1,
+    "stones": 110,
+    "start": 1255.3,
+    "ms": 21.6,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 21.5
+   },
+   {
+    "tick": 300,
+    "zone": 2,
+    "stones": 150,
+    "start": 2005.3,
+    "ms": 30.5,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": 3,
+    "prepMs": 28.8,
+    "afterDrawMs": 1.7
+   },
+   {
+    "tick": 302,
+    "zone": 2,
+    "stones": 150,
+    "start": 2036.6,
+    "ms": 21.6,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 21.6
+   }
+  ]
+ },
+ "Codex/r01/results/shift-3-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/shift-4-cold.json cold": {
+  "n": 840,
+  "windows": 8,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 15.6,
+    "ms": 32.9,
+    "miss": 1,
+    "areaMs": 30.8,
+    "drawMs": 1.4,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 0.7
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 52.5,
+    "ms": 29.8,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 29.7
+   },
+   {
+    "tick": 60,
+    "zone": 0,
+    "stones": 70,
+    "start": 433.8,
+    "ms": 31.9,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": 1,
+    "prepMs": 29.9,
+    "afterDrawMs": 1.9
+   },
+   {
+    "tick": 62,
+    "zone": 0,
+    "stones": 70,
+    "start": 465.9,
+    "ms": 22.4,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 22.4
+   },
+   {
+    "tick": 180,
+    "zone": 1,
+    "stones": 110,
+    "start": 1221.3,
+    "ms": 34.2,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": 2,
+    "prepMs": 32.3,
+    "afterDrawMs": 1.8
+   },
+   {
+    "tick": 182,
+    "zone": 1,
+    "stones": 110,
+    "start": 1258.8,
+    "ms": 19.8,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 19.8
+   },
+   {
+    "tick": 300,
+    "zone": 2,
+    "stones": 150,
+    "start": 2008.9,
+    "ms": 31.4,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0,
+    "prepZone": 3,
+    "prepMs": 29.4,
+    "afterDrawMs": 2
+   },
+   {
+    "tick": 302,
+    "zone": 2,
+    "stones": 150,
+    "start": 2040.5,
+    "ms": 22.3,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 0.1,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 22.2
+   }
+  ]
+ },
+ "Codex/r01/results/shift-4-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/trace-1-cold.json cold": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/trace-1-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/trace-2-cold.json cold": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/trace-2-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ },
+ "Codex/r01/results/trace-3-cold.json cold": {
+  "n": 840,
+  "windows": 2,
+  "dropped": 0,
+  "details": [
+   {
+    "tick": 0,
+    "zone": 0,
+    "stones": 70,
+    "start": 153.3,
+    "ms": 131.6,
+    "miss": 0,
+    "areaMs": 0,
+    "drawMs": 15.7,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 115.9
+   },
+   {
+    "tick": 2,
+    "zone": 0,
+    "stones": 70,
+    "start": 290.1,
+    "ms": 20.3,
+    "miss": 0,
+    "areaMs": 0.1,
+    "drawMs": 0,
+    "prepZone": -1,
+    "prepMs": 0,
+    "afterDrawMs": 20.2
+   }
+  ]
+ },
+ "Codex/r01/results/trace-3-warm.json warm": {
+  "n": 840,
+  "windows": 0,
+  "dropped": 0,
+  "details": []
+ }
+}

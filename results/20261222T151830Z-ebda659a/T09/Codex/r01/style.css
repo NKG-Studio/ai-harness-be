@@ -1,0 +1,89 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#f1ecdc;--muted:#a5bbb6;--gold:#ecca8d;--line:#345052;--jade:#83e3bd}
+body{margin:0;color:var(--paper);background:#0d2022;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+body:before{content:"";position:absolute;inset:0 0 auto;z-index:-1;height:520px;background:linear-gradient(180deg,transparent 15%,#0d2022 98%),url(landscape.svg) center top/cover}
+[hidden]{display:none!important}
+.wrap{width:min(1100px,93%);margin:auto}
+header{background:#0b1c20dc;border-bottom:1px solid #dac29440}
+.nav,.heading,.title,.line,.buttons,.row,.product,.brand,.money,.quest,label{display:flex;align-items:center;gap:12px}
+.nav{min-height:70px;gap:26px}
+h1,h2,.brand{font-family:"Songti SC",SimSun,serif;letter-spacing:.09em;margin:0}
+.brand{color:var(--gold);font-size:21px;font-weight:bold}
+.spacer{flex:1}
+.money{gap:6px;color:var(--gold);font-size:14px}
+.money b{font-size:18px;font-variant-numeric:tabular-nums}
+.money i{width:17px;height:17px;background:#f1c36e;border:2px solid #ffe39f;border-radius:50%;box-shadow:inset 0 0 0 2px #bd7d3c,0 2px #8b5730}
+.heading{min-height:100px;text-shadow:0 2px 6px #081115}
+h1{font-size:32px}
+#role,#status{font-size:14px;color:#e2ebe3;overflow-wrap:anywhere}
+#status{background:#0b1c20a8;padding:5px 12px;border-radius:6px}
+#status.error{color:#ffc8aa;background:#461f19}
+.layout{display:grid;grid-template-columns:1.85fr 1fr;gap:22px;padding-bottom:48px}
+.layout>*,.info,.heading>*{min-width:0}
+aside{display:grid;gap:16px;align-content:start}
+section{background:#10272af7;border:1px solid #47605b;box-shadow:0 8px 25px #05141644,inset 0 1px #d7d5a311;border-radius:14px;overflow:hidden}
+.title,.line,.quest,label{justify-content:space-between}
+.title{padding:16px 21px;border-bottom:1px solid var(--line);background:linear-gradient(115deg,#2843457a,transparent);font-size:13px;color:var(--muted)}
+h2{color:var(--paper);font-size:18px}
+h2:before{content:"";display:inline-block;vertical-align:3px;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg);margin-right:12px;background:#c8a36d66}
+button,input{font:inherit;color:inherit;border-radius:7px;border:1px solid #55716f;background:#233f42;padding:8px 16px}
+button,summary,input[type=checkbox]{cursor:pointer}
+button:hover:enabled{filter:brightness(1.2);border-color:var(--gold)}
+button:disabled{opacity:.47;cursor:default}
+button.primary{background:linear-gradient(#f4d597,#d8ac69);border-color:#ffe1aa;color:#302618;font-weight:700}
+button.link{border:none;background:none;color:var(--gold);padding:0;font-size:14px}
+#bag{padding:6px 16px;max-height:55vh;min-height:290px;overflow:auto;scrollbar-color:#516e68 #10272a}
+.row{min-height:86px;padding:12px;margin:9px 0;border-radius:10px;border:1px solid #334e50;background:#193336;overflow-wrap:anywhere}
+#bag .row{cursor:pointer}
+#bag .row:hover{border-color:#78918c}
+#bag .row.selected{background:#23473f;border-color:#89c8a9}
+.icon{width:60px;height:60px;flex:none;display:grid;place-items:center;border:1px solid #658180;border-radius:10px;box-shadow:inset 0 0 12px #03181966;background:radial-gradient(#497586,#182e3d)}
+.type101{background:radial-gradient(#80544f,#352a2b);border-color:#89635a}
+.type201{background:radial-gradient(#5c685b,#282f2e);border-color:#928260}
+.icon svg{width:86%;filter:drop-shadow(0 3px 2px #06162077)}
+.info{flex:1}
+.info b{font-size:16px}
+.uid{font:13px monospace;color:var(--muted);margin-left:9px}
+small,.note,details,.info div,.empty{font-size:13px;color:var(--muted)}
+.stat{display:block;font-weight:500;font-size:14px}
+.stat,#progress,#task{color:var(--jade)}
+.warn{color:#ffb599}
+input{background:#0c2022;padding:6px;width:65px;text-align:center}
+input[type=checkbox]{width:18px;height:18px;accent-color:#79dbb3;margin:0}
+.amount{text-align:right;color:var(--gold);font-variant-numeric:tabular-nums}
+.amount small{display:block}
+.actions{padding:16px 21px 20px;border-top:1px solid var(--line);background:#132d2f}
+.line{font-size:14px;color:var(--jade)}
+.buttons{gap:9px;margin:12px 0}
+.buttons button{flex:1;padding:9px 3px}
+#sell{color:var(--gold)}
+.note{margin:14px 5px}
+#weapon .row{margin:0;border:0;background:transparent;padding:16px 20px}
+.empty{padding:28px;text-align:center;letter-spacing:.05em}
+.quest{padding:15px 20px 10px}
+.track{margin:0 20px 19px;height:6px;background:#07191c;border-radius:9px;overflow:hidden}
+.track div{height:100%;background:linear-gradient(90deg,#419881,#98e6bb)}
+#goods{padding:4px 20px}
+.product{padding:10px 0}
+.product+.product{border-top:1px solid var(--line)}
+.product .icon{width:42px;height:42px}
+.product button{padding:5px 12px;font-size:14px}
+details{padding:12px 20px;border-top:1px solid var(--line)}
+summary{color:var(--gold)}
+label{margin:12px 0}
+label input{width:67%;min-width:0}
+@media(max-width:850px){
+.layout{grid-template-columns:1fr}
+.nav{gap:10px}.brand{font-size:17px;gap:4px}.brand svg{width:30px}
+.heading{flex-wrap:wrap;gap:8px;padding:16px 0}
+#status{width:100%}h1{font-size:25px}
+#save{font-size:13px;padding:7px}
+#bag{min-height:0;padding:3px 8px}
+.row{gap:8px;padding:9px;flex-wrap:wrap}
+.icon{width:44px;height:44px}
+.info b{font-size:14px}
+.row input[type=number]{width:52px}
+.buttons{gap:5px}.buttons button{font-size:14px}
+.actions,.title{padding:14px}
+}
+

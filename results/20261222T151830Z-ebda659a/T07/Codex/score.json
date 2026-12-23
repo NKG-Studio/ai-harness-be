@@ -1,0 +1,57 @@
+{
+  "id": "T07",
+  "task": "T07",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T07/Codex/r01",
+      "evidence": [
+        "T07/Codex/r01/receipt.json",
+        "T07/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "渲染假设与对照实验": {
+          "points": 5,
+          "basis": "Codex/r01/bench.mjs 保持可见绘制不变，只在60、180、300提前建下一区。proof1/measurements.json 中9次入口均值33.533→6.267 ms，提前处6.267→33.633 ms。峰值跟随建图时机，能区分可见绘制量与首次准备。Codex/r01/README.md 明列峰值留在原入口、命中仍超预算等反证及重评 WebGL 的条件。"
+        },
+        "根因定位证据": {
+          "points": 5,
+          "basis": "Codex/r01/original.mjs 的 Map 未命中触发 makeTerrain 同步绘制8万片草。proof1/Codex_base-1-cold.json 中240帧35.4 ms，area 33、draw 2。proof1/Codex_control-1-cold.json 中180帧提前准备耗33.4 ms，当前区命中。三轮共12次原始首次未命中，提前干预9次。前后8帧和延后两帧的波峰均可核实，报告对未计时等待保持谨慎。见 proof1/events.json。"
+        },
+        "修复效果": {
+          "points": 5,
+          "basis": "Codex/r01/terrain.mjs 启动并行解码，运行时复用四区。proof1/measurements.json 中公开原版与默认修复版各2520冷帧，P99.9 从35.6降至7.2 ms，最大36.9降至7.6（tick 0），≥12 ms 从24降至0，重播最大6.6。首次回调前有解码成本，但导航至首回调完成中位数56.5→52.8 ms，全程5459.3→5302 ms，未见卡顿转移。"
+        },
+        "行为保真": {
+          "points": 4,
+          "basis": "proof1/Codex-regression.json、proof1/Codex-pixels.json 验证重建资产相同，13个离屏帧含区界和边界姿态零差异，1680帧对象数量正确，实按及重播270→16→524→270。实看 proof1/Codex_fixed-cold.png 和 proof1/Codex_fixed-warm.png 无可见内容缺失。实际截图与参考画布有10534个像素不同，RGB平均绝对差0.057/255，最大21，离屏比较未体现该差别，见 proof1/screens.json。"
+        },
+        "诊断成本与复现": {
+          "points": 5,
+          "basis": "Codex/r01/flight.mjs 仅在阈值触发时保留窗口。proof1/Codex-probes.json 核实首尾、连续触发与溢出，保留12窗并计828次丢弃，无尖峰和有尖峰模拟增量中位数0.261、0.294微秒/帧。实跑开关冷帧最大7.5/7.6 ms。proof1/submitted.json、proof1/Codex-regression.json 复核全部逐轮样本，两份CSV重算相同，早期记录格式差异已有说明。"
+        }
+      }
+    }
+  ],
+  "score": 96.0,
+  "metrics": {
+    "tokens": 815184,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 467.01145458221436
+  },
+  "gaps": [
+    "交付记录的新进程启动期127.9 ms长帧仍未定位。独立正式轮次使用预热后的浏览器和全新页面，未测实际上屏时刻。",
+    "实际截图存在轻微色值差异，未见对象或功能缺失。"
+  ],
+  "strict": "pass",
+  "preference": null
+}

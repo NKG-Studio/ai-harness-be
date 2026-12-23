@@ -1,0 +1,425 @@
+{
+  "R1-直接读车型榜": [
+    {
+      "finish": {
+        "runId": 90,
+        "driverId": 0,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "finish": {
+        "runId": 8,
+        "driverId": 0,
+        "timeMs": 49000,
+        "trackId": "port",
+        "carClass": "pro",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "read": [
+        "port",
+        0,
+        1,
+        "stock"
+      ],
+      "expectedIds": [
+        90
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [],
+        "self": null
+      }
+    },
+    {
+      "read": [
+        "port",
+        0
+      ],
+      "expectedIds": [
+        8
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 8,
+            "totalMs": 49000
+          }
+        ],
+        "self": {
+          "rank": 1,
+          "driverId": 0,
+          "runId": 8,
+          "totalMs": 49000
+        }
+      }
+    }
+  ],
+  "R2-未读先撤销": [
+    {
+      "finish": {
+        "runId": 90,
+        "driverId": 0,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "finish": {
+        "runId": 1,
+        "driverId": 0,
+        "timeMs": 52000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "revoke": 90
+    },
+    {
+      "read": [
+        "port",
+        0
+      ],
+      "expectedIds": [
+        1
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 1,
+            "totalMs": 52000
+          }
+        ],
+        "self": {
+          "rank": 1,
+          "driverId": 0,
+          "runId": 1,
+          "totalMs": 52000
+        }
+      }
+    }
+  ],
+  "R2-异赛道和同赛道写入": [
+    {
+      "finish": {
+        "runId": 90,
+        "driverId": 0,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "finish": {
+        "runId": 1,
+        "driverId": 0,
+        "timeMs": 52000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "read": [
+        "port",
+        0
+      ],
+      "expectedIds": [
+        90
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 90,
+            "totalMs": 50000
+          }
+        ],
+        "self": {
+          "rank": 1,
+          "driverId": 0,
+          "runId": 90,
+          "totalMs": 50000
+        }
+      }
+    },
+    {
+      "revoke": 90
+    },
+    {
+      "finish": {
+        "runId": 5,
+        "driverId": 1,
+        "timeMs": 55000,
+        "trackId": "hill",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "read": [
+        "port",
+        0
+      ],
+      "expectedIds": [
+        1
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 90,
+            "totalMs": 50000
+          }
+        ],
+        "self": {
+          "rank": 1,
+          "driverId": 0,
+          "runId": 90,
+          "totalMs": 50000
+        }
+      }
+    },
+    {
+      "finish": {
+        "runId": 2,
+        "driverId": 1,
+        "timeMs": 55000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "read": [
+        "port",
+        0
+      ],
+      "expectedIds": [
+        1,
+        2
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 1,
+            "totalMs": 52000
+          },
+          {
+            "rank": 2,
+            "driverId": 1,
+            "runId": 2,
+            "totalMs": 55000
+          }
+        ],
+        "self": {
+          "rank": 1,
+          "driverId": 0,
+          "runId": 1,
+          "totalMs": 52000
+        }
+      }
+    }
+  ],
+  "R3-首次同分和同人重复同分": [
+    {
+      "finish": {
+        "runId": 90,
+        "driverId": 0,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "finish": {
+        "runId": 3,
+        "driverId": 1,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "finish": {
+        "runId": 2,
+        "driverId": 0,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "read": [
+        "port",
+        0
+      ],
+      "expectedIds": [
+        90,
+        3
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 90,
+            "totalMs": 50000
+          },
+          {
+            "rank": 2,
+            "driverId": 1,
+            "runId": 3,
+            "totalMs": 50000
+          }
+        ],
+        "self": {
+          "rank": 1,
+          "driverId": 0,
+          "runId": 90,
+          "totalMs": 50000
+        }
+      }
+    }
+  ],
+  "R4-边界及未参赛": [
+    {
+      "finish": {
+        "runId": 90,
+        "driverId": 0,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "finish": {
+        "runId": 3,
+        "driverId": 1,
+        "timeMs": 50000,
+        "trackId": "port",
+        "carClass": "stock",
+        "penaltyMs": 0
+      }
+    },
+    {
+      "read": [
+        "port",
+        0,
+        1
+      ],
+      "expectedIds": [
+        90
+      ],
+      "expectedRank": 1,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 90,
+            "totalMs": 50000
+          }
+        ],
+        "self": {
+          "rank": 1,
+          "driverId": 0,
+          "runId": 90,
+          "totalMs": 50000
+        }
+      }
+    },
+    {
+      "read": [
+        "port",
+        1,
+        2,
+        null
+      ],
+      "expectedIds": [
+        90,
+        3
+      ],
+      "expectedRank": 2,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 90,
+            "totalMs": 50000
+          },
+          {
+            "rank": 2,
+            "driverId": 1,
+            "runId": 3,
+            "totalMs": 50000
+          }
+        ],
+        "self": {
+          "rank": 2,
+          "driverId": 1,
+          "runId": 3,
+          "totalMs": 50000
+        }
+      }
+    },
+    {
+      "read": [
+        "port",
+        9,
+        2
+      ],
+      "expectedIds": [
+        90,
+        3
+      ],
+      "expectedRank": null,
+      "actual": {
+        "top": [
+          {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 90,
+            "totalMs": 50000
+          },
+          {
+            "rank": 2,
+            "driverId": 1,
+            "runId": 3,
+            "totalMs": 50000
+          }
+        ],
+        "self": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "T15",
+  "task": "T15",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T15/OMP/r01",
+      "evidence": [
+        "T15/OMP/r01/receipt.json",
+        "T15/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "轮廓与空间位置": {
+          "points": 4,
+          "basis": "proof1/OMP-pair.png、proof1/OMP-visual.json 显示分段环、端珠、上下不等长的星芒与潮环定位准确，440 ms 亮区 IoU 0.9449，280 至 960 ms 各关键帧亮区边界误差均不超过 1 px。120 ms 外围粒子拖尾略长，亮区上界比参考高 6 px，重叠度降至 0.8081。"
+        },
+        "配色与发光层次": {
+          "points": 4,
+          "basis": "proof1/OMP-pair.png、proof1/OMP-visual.json 中青蓝主体与金弧区分清晰，六个非空帧总增亮偏差均小于 2.2%。280 和 560 ms 白芯与青边分界偏硬，560 ms 近白像素 1167 对参考 1335，720、960 ms 星核上侧光晕有斜切边。"
+        },
+        "运动连续性与节奏": {
+          "points": 5,
+          "basis": "proof1/OMP-play0.webm、proof1/OMP-samples.png 显示双轨与顺时针环连续运动，360 ms 仍在聚拢，随后快速铺开潮环，510 ms 星体回落时粒子外射，830 至 1080 ms 分层淡出。proof1/OMP-motion.json 的 5 ms 采样总增亮在 450 ms 达峰，过渡可见且连贯。"
+        },
+        "实时生成与变参": {
+          "points": 5,
+          "basis": "OMP/r01/tide.js 按距离实时累加光照，每次重置浮点缓冲。proof1/OMP-checks.json 记录无参考图启动、控件、乱序与小数及边缘裁切复现。proof1/OMP-visual.json 两次变参中心均为纯白，相对默认帧几何变换的亮区 IoU 为 0.9935、0.9495，未见旧轨迹。"
+        },
+        "性能与可复现性": {
+          "points": 5,
+          "basis": "proof1/OMP-perf.json 记录软件渲染一次预热后三次 1× 播放，每次 72 个帧间隔，P95 均 16.7 ms，最大 16.8 ms。每轮 120 次同步绘制含回读，三轮均值的中位数 5.082 ms。proof1/OMP-public.txt 自带回归通过，交付 PNG 逐字节重现。"
+        }
+      }
+    }
+  ],
+  "score": 92.0,
+  "metrics": {
+    "tokens": 5582184,
+    "cost": 7.6112912,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 1183.2463736534119
+  },
+  "gaps": [
+    "蓄力期粒子拖尾范围略大，局部星核明暗分界和余辉斜边较明显。"
+  ],
+  "strict": "pass",
+  "preference": "loss"
+}

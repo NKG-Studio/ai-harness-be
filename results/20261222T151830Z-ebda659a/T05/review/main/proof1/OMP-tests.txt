@@ -1,0 +1,119 @@
+﻿TAP version 13
+# Subtest: 非暴击忽略暴击倍率，0.29 × 100 正好为 29
+ok 1 - 非暴击忽略暴击倍率，0.29 × 100 正好为 29
+  ---
+  duration_ms: 1.4686
+  type: 'test'
+  ...
+# Subtest: 减伤补数按十进制计算
+ok 2 - 减伤补数按十进制计算
+  ---
+  duration_ms: 0.181
+  type: 'test'
+  ...
+# Subtest: 多个减伤连乘，0.7 × 0.7 正好为 0.49
+ok 3 - 多个减伤连乘，0.7 × 0.7 正好为 0.49
+  ---
+  duration_ms: 0.1752
+  type: 'test'
+  ...
+# Subtest: 小数攻击与暴击，防御和减伤结算前不取整
+ok 4 - 小数攻击与暴击，防御和减伤结算前不取整
+  ---
+  duration_ms: 0.2408
+  type: 'test'
+  ...
+# Subtest: 小数防御
+ok 5 - 小数防御
+  ---
+  duration_ms: 0.0986
+  type: 'test'
+  ...
+# Subtest: 负防御按零处理
+ok 6 - 负防御按零处理
+  ---
+  duration_ms: 0.0677
+  type: 'test'
+  ...
+# Subtest: 略小于整数不向上修正
+ok 7 - 略小于整数不向上修正
+  ---
+  duration_ms: 0.1137
+  type: 'test'
+  ...
+# Subtest: 科学计数法
+ok 8 - 科学计数法
+  ---
+  duration_ms: 0.0745
+  type: 'test'
+  ...
+# Subtest: 完整减伤
+ok 9 - 完整减伤
+  ---
+  duration_ms: 0.2983
+  type: 'test'
+  ...
+# Subtest: 跨时间、同时间稳定击破，持盾者死亡后仍依次反击，吸血在前且只算实扣
+ok 10 - 跨时间、同时间稳定击破，持盾者死亡后仍依次反击，吸血在前且只算实扣
+  ---
+  duration_ms: 0.6853
+  type: 'test'
+  ...
+# Subtest: 恰好破盾仍触发反击，反击消耗一次保命，目标死亡后停止
+ok 11 - 恰好破盾仍触发反击，反击消耗一次保命，目标死亡后停止
+  ---
+  duration_ms: 0.3888
+  type: 'test'
+  ...
+# Subtest: 满额致死和溢出致死均保留 1，仅按实际掉血吸血
+ok 12 - 满额致死和溢出致死均保留 1，仅按实际掉血吸血
+  ---
+  duration_ms: 0.1969
+  type: 'test'
+  ...
+# Subtest: 1 HP 保命时实扣为零；零伤害不触发保命或破盾
+ok 13 - 1 HP 保命时实扣为零；零伤害不触发保命或破盾
+  ---
+  duration_ms: 0.1613
+  type: 'test'
+  ...
+# Subtest: 剩余护盾按原顺序返回，零值护盾不再触发，无反击护盾只吸收
+ok 14 - 剩余护盾按原顺序返回，零值护盾不再触发，无反击护盾只吸收
+  ---
+  duration_ms: 0.1554
+  type: 'test'
+  ...
+# Subtest: 反击不复用主击倍率、减伤或吸血，反击破盾不会递归；非致死保命不消耗
+ok 15 - 反击不复用主击倍率、减伤或吸血，反击破盾不会递归；非致死保命不消耗
+  ---
+  duration_ms: 1.263
+  type: 'test'
+  ...
+# Subtest: 吸血十进制边界与上限，事件只报有效治疗量
+ok 16 - 吸血十进制边界与上限，事件只报有效治疗量
+  ---
+  duration_ms: 0.18
+  type: 'test'
+  ...
+# Subtest: 总伤害超过安全整数仍精确穿盾，返回值可序列化
+ok 17 - 总伤害超过安全整数仍精确穿盾，返回值可序列化
+  ---
+  duration_ms: 0.2067
+  type: 'test'
+  ...
+# Subtest: 开场任一方已死则不出手，也不消耗保命
+ok 18 - 开场任一方已死则不出手，也不消耗保命
+  ---
+  duration_ms: 0.1009
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105.4438
+exit=0

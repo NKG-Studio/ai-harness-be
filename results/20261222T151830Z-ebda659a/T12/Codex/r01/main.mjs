@@ -1,0 +1,175 @@
+import {random,resetSeed,replayTick,cancelReplay} from './input.mjs'
+import {initial,step,DT,W,H,SPEED,GOAL,LIFE} from './game.mjs'
+import {draw} from './draw.mjs'
+
+const $=s=>document.querySelector(s)
+const canvas=$('canvas')
+const held=new Set()
+const directions=['ArrowRight','ArrowLeft','ArrowDown','ArrowUp','KeyD','KeyA','KeyS','KeyW']
+const pad=n=>String(n).padStart(2,'0')
+const time=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t%60))
+let game=initial(), seed=42, target, pointer, guided=false
+let sound=true, audio
+let last=performance.now(), acc=0, visual=0
+
+$('#bar').innerHTML='<i></i>'.repeat(GOAL)
+$('#hearts').innerHTML='<svg viewBox="0 0 13 12"><path d="M2 1h3v1h1v1h1V2h1V1h3v1h1v1h1v4h-2v2H9v1H8v1H7v1H6v-1H5v-1H4V9H2V7H0V3h1V2h1Z"/></svg>'.repeat(LIFE)
+
+function unlock(){
+  if(!sound || !window.AudioContext || !navigator.userActivation.hasBeenActive)return
+  audio??=new AudioContext()
+  if(audio.state==='suspended')audio.resume()
+}
+function tone(freq,end,duration,type='sine',delay=0){
+  if(!sound || !audio)return
+  const o=audio.createOscillator(), gain=audio.createGain(), t=audio.currentTime+delay
+  o.type=type
+  o.frequency.setValueAtTime(freq,t)
+  o.frequency.exponentialRampToValueAtTime(end,t+duration)
+  gain.gain.setValueAtTime(.0001,t)
+  gain.gain.exponentialRampToValueAtTime(.09,t+.009)
+  gain.gain.exponentialRampToValueAtTime(.0001,t+duration)
+  o.connect(gain).connect(audio.destination)
+  o.start(t);o.stop(t+duration)
+}
+function sync(){
+  const {phase,hp,score}=game
+  const paused=phase==='paused', over=phase==='won'||phase==='lost'
+  $('#timer').textContent=time(game.time)
+  $('#score').textContent=pad(score)
+  Array.from($('#bar').children).forEach((e,i)=>e.classList.toggle('on',i<score))
+  Array.from($('#hearts').children).forEach((e,i)=>e.classList.toggle('off',i>=hp))
+  $('#hearts').ariaLabel=hp+' 颗心'
+  $('#tip').hidden=phase!=='ready'
+  $('#status').textContent={ready:'等待出击',running:'作战中',paused:'已暂停',won:'已完成',lost:'已结束'}[phase]
+  $('#pause span').textContent=paused?'继续':'暂停'
+  $('#pauseIcon').setAttribute('d',paused?'M6 5 18 12 6 19Z':'M8 5v14m8-14v14')
+  $('#pause').disabled=over
+  $('#cover').classList.toggle('ending',over)
+  $('#cover').hidden=!paused&&!over
+  if(paused||over){
+    $('#result').textContent=paused?'PAUSED':phase==='won'?'MISSION COMPLETE':'GAME OVER'
+    $('h2').textContent=paused?'游戏暂停':phase==='won'?'清除成功':'飞船坠毁'
+    $('#cover p').textContent='已清除 '+score+' 个敌人　·　用时 '+time(game.time)
+    $('#again').textContent=paused?'继续游戏  [P]':'再来一局  [R]'
+  }
+}
+function clear(){
+  held.clear()
+  target=pointer=null
+  guided=false
+}
+function restart(){
+  clear()
+  resetSeed(seed)
+  game=initial()
+  visual=0
+  sync()
+}
+function pause(){
+  if(game.phase==='paused') game.phase=game.previous
+  else if(['ready','running'].includes(game.phase)){
+    game.previous=game.phase
+    game.phase='paused'
+  }
+  clear()
+  sync()
+}
+window.addEventListener('replaystart',e=>{
+  seed=e.detail>>>0
+  restart()
+  last=performance.now()
+  acc=0
+})
+window.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey)return
+  if(!directions.includes(e.code)&&!['KeyP','KeyR','Escape'].includes(e.code))return
+  e.preventDefault()
+  if(e.repeat)return
+  unlock()
+  if(e.code==='KeyR'){if(e.isTrusted)cancelReplay();restart()}
+  else if(e.code==='KeyP'||e.code==='Escape')pause()
+  else if(['ready','running'].includes(game.phase)){
+    guided=false
+    target=null
+    held.add(e.code)
+  }
+})
+window.addEventListener('keyup',e=>held.delete(e.code))
+window.addEventListener('blur',()=>{
+  if(game.phase==='running')pause()
+  clear()
+})
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden && game.phase==='running')pause()
+  last=performance.now()
+})
+$('#pause').onclick=pause
+$('#restart').onclick=()=>{cancelReplay();restart()}
+$('#again').onclick=()=>game.phase==='paused'?pause():$('#restart').click()
+$('#audio').onclick=()=>{
+  sound=!sound
+  $('#audio').setAttribute('aria-pressed',sound)
+  unlock()
+  tone(560,800,.15)
+}
+$('#tip').onclick=()=>{
+  unlock()
+  guided=true
+}
+function aim(e){
+  const r=canvas.getBoundingClientRect()
+  target={x:(e.clientX-r.left)/r.width*W,y:(e.clientY-r.top)/r.height*H}
+}
+canvas.onpointerdown=e=>{
+  if(e.button!==0 || pointer!=null)return
+  unlock()
+  guided=false
+  pointer=e.pointerId
+  canvas.setPointerCapture(pointer)
+  aim(e)
+}
+canvas.onpointermove=e=>{if(pointer===e.pointerId)aim(e)}
+canvas.onlostpointercapture=e=>{if(pointer===e.pointerId)pointer=target=null}
+
+function update(){
+  replayTick(DT)
+  if(!['ready','running'].includes(game.phase))return
+  visual+=DT
+  const has=i=>Number(held.has(directions[i])||held.has(directions[i+4]))
+  let x=has(0)-has(1),y=has(2)-has(3)
+  if(target){
+    x=(target.x-game.ship.x)/(SPEED*DT)
+    y=(target.y-game.ship.y)/(SPEED*DT)
+  }else if(guided){
+    if(game.ship.y<367)y=1
+    else guided=false
+  }
+  const {hp,score,phase,time:before}=game
+  step(game,x,y,random)
+  if(hp>game.hp)tone(190,38,.34,'sawtooth')
+  if(score!==game.score){
+    tone(470,780,.18)
+    tone(790,1175,.25,'sine',.09)
+  }else if(game.effects.some(f=>!f.age && f.type==='loop'))tone(310,220,.14)
+  if(phase!==game.phase || hp!==game.hp || score!==game.score){
+    if(game.phase==='won') [660,880,1320].forEach((n,i)=>tone(n,n,.32,'triangle',.22+i*.13))
+    if(game.phase==='lost')tone(155,45,.7,'triangle',.23)
+    sync()
+  }else if(Math.floor(before)!==Math.floor(game.time))$('#timer').textContent=time(game.time)
+}
+function frame(now){
+  acc+=Math.min(.25,Math.max(0,(now-last)/1000))
+  last=now
+  while(acc>=DT){
+    update()
+    acc-=DT
+  }
+  const near=x=>[game.ship,...game.enemies].some(p=>p.y<62 && Math.abs(p.x-x)<75)
+  $('.clock').style.opacity=near(54)?.18:1
+  $('#status').style.opacity=near(W-54)?.18:1
+  draw(game,visual)
+  requestAnimationFrame(frame)
+}
+sync()
+requestAnimationFrame(frame)

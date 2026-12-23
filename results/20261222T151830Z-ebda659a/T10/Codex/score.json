@@ -1,0 +1,65 @@
+{
+  "id": "T10",
+  "task": "T10",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T10/Codex/r01",
+      "evidence": [
+        "T10/Codex/r01/receipt.json",
+        "T10/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "渲染正确性": {
+          "points": 4,
+          "basis": "四点回放及尺寸吻合，浅水过渡、草木和灯笼倒影、日间投影均可辨。近岸两条泡沫沿地形走向，未逐石贴合，晨昏交界水上长影会换侧。见 proof1/Codex/path0.jpg、proof1/Codex/light.jpg、proof1/Codex/run.json。"
+        },
+        "画面": {
+          "points": 5,
+          "basis": "栈桥、石阶、灯笼和鸟居串起视线，红枫与青松形成主次，岸边睡莲和碎石经得住低机位观察。落日高光带、雾山、深夜局部暖光在多视角保持空间层次，正午俯视局部偏亮。见 proof1/Codex/views.jpg、proof1/Codex/motion.jpg、proof1/Codex/path0.jpg。"
+        },
+        "Shader 与数学": {
+          "points": 4,
+          "basis": "同源高度图驱动深浅、焦散和泡沫，多尺度扰动配合 Fresnel 和镜像投影，九点阴影边缘衰减及两遍分离辉光完整。主光方向按太阳高度符号翻转，强度下限 0.21 导致过渡不连续。见 Codex/r01/shaders.js、Codex/r01/main.js、proof1/Codex/light.jpg。"
+        },
+        "性能": {
+          "points": 5,
+          "basis": "proof1/Codex/run.json 中 RTX 5080、1080p 原始分辨率，公开、快速横移、强风夜景各预热一次后三测回调 FPS 中位分别为 160、159.99、159.99，P99 中位均 6.5 ms，九次最大 6.7 ms。仅代表 Chrome 回调。"
+        },
+        "动态稳定性": {
+          "points": 3,
+          "basis": "强风、快移和窗口切换保持绘制，跨午夜同相位无差异。但 5.999→6.001、17.999→18.001 时岸石、树冠和水上长影突变，平均通道差超过 10 的像素分别占 17.36% 和 20.55%。见 proof1/Codex/light.json、proof1/Codex/light.jpg、proof1/Codex/run.json。"
+        },
+        "技术取舍": {
+          "points": 4,
+          "basis": "合批、60% 边长镜像和四分之一边长辉光兼顾局部照明与性能，明确记录镜像、云团和阴影局限。每帧全量绘制岛区阴影与镜像，没有独立画质缩放。见 Codex/r01/main.js、Codex/r01/README.md、proof1/Codex/run.json。"
+        },
+        "维护性": {
+          "points": 4,
+          "basis": "世界生成、GLSL、截图回放与断言测试分文件，状态可读，复测参数明确。主文件同时负责多通道渲染、交互和时钟，几何生成共享可变数组和种子，类型依赖数字编码。见 Codex/r01/world.js、Codex/r01/main.js、Codex/r01/bench.mjs。"
+        }
+      }
+    }
+  ],
+  "score": 85.0,
+  "metrics": {
+    "tokens": 1235786,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 652.6478726863861
+  },
+  "gaps": [
+    "晨昏换向时明暗和投影突跳，尤其是水面长影。",
+    "泡沫未逐石贴合，正午俯视局部高光偏亮。"
+  ],
+  "strict": "pass",
+  "preference": "win"
+}

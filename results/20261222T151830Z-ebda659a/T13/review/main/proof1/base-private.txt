@@ -1,0 +1,131 @@
+Node v22.24.0 | . | node copy/private/check.mjs copy/base | exit 1
+PASS P0 入口、接口和初始状态
+PASS P1 A 正常连招、叠层上限和整段推进
+PASS P1 B 单次打断、重复打断和空闲回放
+FAIL P1 C 起手中断后重施的蓄满帧 AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   armor: 1,
+-   armor: 0,
+    dealt: 0,
++   phase: 'charged',
+-   phase: 'windup',
+    stunned: false,
+    taken: 0,
+    tick: 2,
+    x: 0
+  }
+
+    at probe (private/check.mjs:38:10)
+    at private/check.mjs:86:3
+    at check (private/check.mjs:26:5)
+    at private/check.mjs:79:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+FAIL P1 D 蓄满中断后重施的命中帧 AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    armor: 1,
++   dealt: 120,
++   phase: 'idle',
+-   dealt: 0,
+-   phase: 'charged',
+    stunned: false,
+    taken: 350,
+    tick: 6,
+    x: 0
+  }
+
+    at probe (private/check.mjs:38:10)
+    at private/check.mjs:100:7
+    at check (private/check.mjs:26:5)
+    at private/check.mjs:91:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+FAIL P1 E 眩晕打断、重叠到期与解控重施 AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    armor: 1,
++   dealt: 120,
++   phase: 'idle',
+-   dealt: 0,
+-   phase: 'charged',
+    stunned: false,
+    taken: 100,
+    tick: 6,
+    x: 0
+  }
+
+    at probe (private/check.mjs:38:10)
+    at private/check.mjs:118:3
+    at check (private/check.mjs:26:5)
+    at private/check.mjs:106:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+FAIL P1 F 不同来源护甲的提前解除和独立到期 AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   armor: 0,
+-   armor: 1,
+    dealt: 0,
+    phase: 'idle',
+    stunned: false,
+    taken: 150,
+    tick: 6,
+
+    at probe (private/check.mjs:38:10)
+    at private/check.mjs:137:5
+    at check (private/check.mjs:26:5)
+    at private/check.mjs:123:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+FAIL P1 G 连续中断、同帧事件和多场隔离 AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   armor: 1,
+-   armor: 0,
+    dealt: 0,
++   phase: 'charged',
+-   phase: 'windup',
+    stunned: false,
+    taken: 75,
+    tick: 5,
+    x: 0
+  }
+
+    at probe (private/check.mjs:38:10)
+    at private/check.mjs:160:3
+    at check (private/check.mjs:26:5)
+    at private/check.mjs:143:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

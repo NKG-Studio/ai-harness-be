@@ -1,0 +1,12 @@
+strides=32,24,256 step=35328 history=63625728 aux=3145728 peak=66771456 available=337408 expansion=7204000
+head=1799 oldest=0 states=1800
+head=1800 oldest=0 states=1801
+head=1801 oldest=1 states=1801
+head=1802 oldest=2 states=1801
+head=2400 oldest=600 states=1801
+second rewind new1560
+second rewind new1500
+second rewind cut1380
+second rewind old1379
+second rewind old600
+paid=1 oldest=600 PASS

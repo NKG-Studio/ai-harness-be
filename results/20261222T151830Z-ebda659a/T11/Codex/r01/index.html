@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>渡鸦商队 · 行装整备</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<svg class="crest" viewBox="0 0 60 55" aria-hidden="true" fill="currentColor"><path d="M0 3L25 13 21 7 34 10 41 16 32 15 29 21 46 13 60 2 54 17 35 25 49 22 44 29 32 32 40 34 29 37 32 41 22 52 24 39 9 46 22 31 11 28 5 21 23 25 5 16Z"/><path d="M19 1H41L30 6Z"/></svg>
+<h1>渡鸦商队</h1><span class="sub">行装整备</span><i class="rule"></i>
+<button id="reset" data-icon="reset">重置</button>
+</header>
+<section class="hero panel">
+<div class="portrait"><h2>渡鸦斥候 <small>Lv. 8</small></h2></div>
+<div id="stats"></div>
+<h3 class="wear">当前装备<i class="rule"></i></h3>
+<button id="expand" aria-expanded="false" aria-controls="slots">当前装备</button>
+<div id="slots"></div>
+</section>
+<section class="inventory panel" aria-label="背包">
+<h2><span data-icon="bag">装备背包</span><small id="count"></small><i class="rule"></i></h2>
+<div class="filters">
+<label>部位<select id="slot"><option>全部</option><option>武器</option><option>护甲</option><option>饰品</option></select></label>
+<label>品质<select id="quality"><option>全部</option><option>普通</option><option>稀有</option><option>史诗</option></select></label>
+<label>排序<select id="sort"><option>编号</option><option>攻击降序</option><option>防御降序</option></select></label>
+</div>
+<div id="pack"></div>
+<div class="hint" data-icon="lock">锁定只防误丢，不影响穿戴</div>
+</section>
+<section class="panel comparePanel" aria-label="装备对比">
+<h2 tabindex="-1" id="compareTitle"><span data-icon="compare">装备对比</span><i class="rule"></i><b id="type"></b><button id="back">返回背包</button></h2>
+<div id="candidate"></div>
+<div id="changes"></div>
+<button id="equip" class="primary"></button>
+</section>
+<footer class="panel">
+<div class="battleIcon" data-icon="flag"></div>
+<div id="report" aria-live="polite"><strong id="notice"></strong><div id="result"></div></div>
+<div id="expected"></div>
+<button id="fight" class="primary" data-icon="fight">出战</button>
+</footer>
+<div class="sr" role="status" id="announce"></div>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

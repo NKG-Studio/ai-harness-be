@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>行囊 · 旅人物资簿</title>
+<link rel="stylesheet" href="style.css">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="bag" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.6"><path d="M17 13V9Q24 2 31 9V13M8 21V40H40V21M5 13H43L40 25H8Z"/><path d="M15 20V32M33 20V32" stroke-width="4"/></g>
+  </symbol>
+  <symbol id="potion" viewBox="0 0 48 48">
+    <path fill="#c38851" d="M18 3H30V11H18Z"/><path d="M18 10H30V17L40 28V37L32 44H16L8 37V28L18 17Z" stroke="#d8efe9" stroke-width="2" fill="#b5e1dc" fill-opacity=".18"/>
+    <path fill="currentColor" d="M11 29Q17 25 24 28T37 29V36L31 41H17L11 36Z"/><path stroke="#fff" stroke-width="3" d="M16 11H32M19 22L14 28M15 30V34"/>
+  </symbol>
+  <symbol id="sword" viewBox="0 0 48 48">
+    <path fill="#905b42" stroke="#301d24" d="M5 39L16 28L21 33L10 44Z"/><path fill="#e1f3f3" d="M14 28L34 7L45 3L42 15L22 35Z"/><path fill="#81a6c6" d="M18 32L45 3L42 15L22 35Z"/><path fill="#edbc69" d="M8 24L12 21L28 37L25 41L20 35L14 33L13 29ZM4 38L11 45L6 47L1 42Z"/><path fill="#65e2b2" d="M13 31L17 27L21 31L17 35Z"/>
+  </symbol>
+</svg>
+<body>
+  <header><div class="wrap top">
+    <h1><svg><use href="#bag"/></svg>行囊</h1>
+    <span id="hero"></span><strong id="gold"></strong>
+    <button id="save" class="primary" disabled>保存进度</button>
+  </div></header>
+  <div class="wrap" id="status" role="status">正在读取存档…</div>
+  <main class="wrap" hidden>
+    <aside>
+      <section>
+        <h2>当前武器</h2>
+        <div id="weapon"></div>
+        <hr>
+        <h2>补给任务 <small id="task"></small></h2>
+        <p>备齐 3 瓶当前角色可用的治疗药水</p>
+        <progress max="3" value="0"></progress>
+      </section>
+      <section>
+        <h2>商店 <small>单件 10 金</small></h2>
+        <div id="goods"></div>
+        <div class="options">
+          <label><input type="checkbox" id="bind">绑定本人</label>
+          <select id="term" aria-label="购买有效期">
+            <option value="0">永久有效</option><option value="60">限时 1 分钟</option><option value="3600">限时 1 小时</option>
+          </select>
+        </div>
+      </section>
+    </aside>
+    <section id="pack">
+      <h2>背包 <small id="summary"></small></h2>
+      <p>勾选后填写使用或出售数量。拆分取本行数量。合并时，从先勾选的堆取指定数量，转入第二堆。</p>
+      <div id="rows"></div>
+      <div class="actions">
+        <span id="selection"></span>
+        <button id="merge">合并两堆</button><button id="sell">出售所选</button><button class="primary" id="use">使用所选</button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>购买和背包操作需手动保存，刷新将丢失未保存的进度。</span><button id="backup" hidden>导出当前快照</button></footer>
+  <script type="module" src="ui.mjs"></script>
+</body>
+</html>

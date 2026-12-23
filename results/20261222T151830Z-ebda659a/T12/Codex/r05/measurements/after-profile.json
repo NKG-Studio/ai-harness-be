@@ -1,0 +1,24 @@
+{
+  "info": {
+    "side": "after",
+    "seed": 42,
+    "hashes": {
+      "game.mjs": "bb2a0a263b07fa14c8fd73838d643e517387d7f2af3db41e160cce724b3ba24e",
+      "draw.mjs": "e2199e440dcba0300127c87b5788e6fe3eb512523da66414c6bda96aad8eca38",
+      "main.mjs": "a33b89fdb2c4f4cede3fa4aa23b7a5e589d764661d527802171c762e2b2809eb",
+      "workload.mjs": "da65b7ee7652eeca860702174981ffeb5fde0e34089f65d3e5bf4b4ba980e6be",
+      "swarm.mjs": "90d524a73dbab172d42fffffbad3c20ee24cc507b56268f5fb280867509f044f",
+      "bench.mjs": "46df56682317e515b0f15d01f3b6b6cbad7a1e6465164e061f90daff45256cc4"
+    },
+    "os": "Windows 11 Pro 10.0.26300",
+    "arch": "x64",
+    "node": "v22.24.0",
+    "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+    "logical": 32,
+    "ramGiB": 95.65080642700195,
+    "at": "2026-12-22T17:40:41.814Z"
+  },
+  "calls": 77266,
+  "short": 74227,
+  "count": 3000
+}

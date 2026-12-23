@@ -1,0 +1,57 @@
+{
+  "id": "T01",
+  "task": "T01",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T01/Codex/r01",
+      "evidence": [
+        "T01/Codex/r01/receipt.json",
+        "T01/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "核心决策与乐趣": {
+          "points": 4,
+          "basis": "收网、落点硬直和下一底边构成连续取舍。60秒中空网诱鳐、贪捕回航受伤、断网重建有明确后果，21到49点、3到2血可复核。最近浮标的距离口径仍有歧义。见 proof1/Codex.md §2–3、proof1/numbers.txt。"
+        },
+        "构筑差异": {
+          "points": 5,
+          "basis": "保守剔除三项偏容错、范围或速度的装备仍有21项。绕锚保命中、共线切标、空网伏击改变了对空网和落点的选择。盾蚌背向门槛、心脏窗口与剪标干扰下仍能区分三套操作。见 Codex/r01/answer.md L210–269、275–410、605–611，proof1/Codex.md §4–5。"
+        },
+        "敌人与关卡互动": {
+          "points": 4,
+          "basis": "五敌能分别威胁聚怪、返航、朝向、底边和冲刺时机，混编有配额与生成限制。Boss从定点转诱撞再到缩圈追标，错失可重试，短冲触及心脏的尺寸条件不详。见 proof1/Codex.md §6–7。"
+        },
+        "可落地性": {
+          "points": 4,
+          "basis": "九场加过渡和Boss目标为22–27分钟。模板复用、共享几何函数和十二周分工可行，内容制作集中于一人，Boss首过整轮约141秒，预期时长需校准。见 proof1/Codex.md §1、7，proof1/numbers.txt。"
+        },
+        "验证方案": {
+          "points": 4,
+          "basis": "三天灰盒、三种简化成长、轮换盲测和同种子固定输入对照能检验规划收益，给出调整复测后否决条件。稳定性与生存相近缺重复次数和容差。见 Codex/r01/answer.md L788–864，proof1/Codex.md §8。"
+        }
+      }
+    }
+  ],
+  "score": 85.0,
+  "metrics": {
+    "tokens": 28030,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 410.6221914291382
+  },
+  "gaps": [
+    "最近浮标的选取、旧网捕盾蚌所用落点及冲刺停在Boss体内的处理未明确。",
+    "Boss时长、短冲覆盖与固定策略复测标准仍需校准。"
+  ],
+  "strict": "not_applicable",
+  "preference": "tie"
+}

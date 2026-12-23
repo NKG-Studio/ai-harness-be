@@ -1,0 +1,1 @@
+﻿本次单票选左（Codex），右为 OMP。按 public/tide.png 的原始格宽对照 proof1/Codex-pair.png 与 proof1/OMP-pair.png，并查看同为 1× 的 proof1/Codex-play0.webm、proof1/OMP-play0.webm。左侧 120 ms 粒子拖尾的长度、280 ms 双轨交叠时星核的过渡更接近原图，720 至 960 ms 星核周围的光晕更自然。右侧爆发利落，440 ms 白芯面积更接近原图，但回落时星核上方可见斜切的光晕边界。本票不代表交换次序后的汇总结果。

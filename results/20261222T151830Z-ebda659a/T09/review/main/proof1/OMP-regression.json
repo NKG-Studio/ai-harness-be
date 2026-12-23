@@ -1,0 +1,14 @@
+{
+  "id": "OMP",
+  "node": "v22.24.0",
+  "save.json": "identical to public",
+  "old.test.mjs": "identical to public",
+  "--test old.test.mjs inventory.test.mjs": {
+    "exit": 0,
+    "log": "TAP version 13\n# Subtest: v1 re-import and v2 round trips preserve counters, worn sword, metadata and rolls\nok 1 - v1 re-import and v2 round trips preserve counters, worn sword, metadata and rolls\n  ---\n  duration_ms: 3.0597\n  type: 'test'\n  ...\n# Subtest: two swords roll independently; equip, swap, remove and targeted sale preserve identity\nok 2 - two swords roll independently; equip, swap, remove and targeted sale preserve identity\n  ---\n  duration_ms: 0.7565\n  type: 'test'\n  ...\n# Subtest: different limits, auto-filling compatible stacks only, partial and whole moves\nok 3 - different limits, auto-filling compatible stacks only, partial and whole moves\n  ---\n  duration_ms: 0.6125\n  type: 'test'\n  ...\n# Subtest: ownership differs from task progress and eligible inventory; exact expiry is invalid\nok 4 - ownership differs from task progress and eligible inventory; exact expiry is invalid\n  ---\n  duration_ms: 0.4748\n  type: 'test'\n  ...\n# Subtest: expired or foreign weapon cannot replace a valid weapon; expired equipment can be removed\nok 5 - expired or foreign weapon cannot replace a valid weapon; expired equipment can be removed\n  ---\n  duration_ms: 0.3561\n  type: 'test'\n  ...\n# Subtest: invalid counts, duplicates, absent rows, overflow and late failures leave all state intact\nok 6 - invalid counts, duplicates, absent rows, overflow and late failures leave all state intact\n  ---\n  duration_ms: 0.9671\n  type: 'test'\n  ...\n# Subtest: mixed transactions commit all changes or none, including gold, UID sequence and equipment\nok 7 - mixed transactions commit all changes or none, including gold, UID sequence and equipment\n  ---\n  duration_ms: 0.5117\n  type: 'test'\n  ...\n# Subtest: unknown versions, damaged records, excessive expansion and UID collisions fail closed\nok 8 - unknown versions, damaged records, excessive expansion and UID collisions fail closed\n  ---\n  duration_ms: 0.6768\n  type: 'test'\n  ...\n# Subtest: browser slots: v1 stays intact, v2 wins, stale saves and corruption never overwrite progress\nok 9 - browser slots: v1 stays intact, v2 wins, stale saves and corruption never overwrite progress\n  ---\n  duration_ms: 0.9626\n  type: 'test'\n  ...\n# Subtest: old.test.mjs\nok 2 - old.test.mjs\n  ---\n  duration_ms: 85.0187\n  type: 'test'\n  ...\n1..10\n# tests 10\n# suites 0\n# pass 10\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 128.7429\n"
+  },
+  "browser-check.mjs --shots": {
+    "exit": 0,
+    "log": "Chrome: migration, split/merge, equip, batch use/sale, binding, expiry, persistence, mobile and remove passed\n"
+  }
+}

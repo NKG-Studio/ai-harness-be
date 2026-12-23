@@ -1,0 +1,52 @@
+{
+  "id": "T03",
+  "task": "T03",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T03/Codex/r01",
+      "evidence": [
+        "T03/Codex/r01/receipt.json",
+        "T03/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "规则自洽": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md L27–65、411–570 明确世界、免疫、永久字段的权威来源。复墙时按完整碰撞体、距离、玩家优先及 ID 排序，设全员安全落点。敌人复活不重发经验，钥匙消耗与门解锁绑定，倒弹无伤而重新正向命中可伤，免疫射手不退弹药。见 proof1/Codex.md 第2项。"
+        },
+        "恢复与分支": {
+          "points": 4,
+          "basis": "Codex/r01/answer.md L124–141、249–403、574–586 给出步末采样、命中比例、静默恢复、覆盖分支点、保留 oldest 和异步代号失效。proof1/Codex.txt 验证绕环后再次回退只读新段及共同前缀。反弹扩展只说凭上段与碰撞配置推算方向，未说明撞到已在步末销毁的表面后如何唯一恢复出射方向。"
+        },
+        "预算计算": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md L87–242、590–638 的定长字段逐项相加为 32、24、256 B。proof1/Codex.txt 复算 1801 帧及含索引、事件、永久状态和恢复区的 3 MiB 辅助池共 66,771,456 B，余 337,408 B。满变化不增量，明确限池、分批处理和超规格构建拒绝。"
+        },
+        "异常和验证": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md L600–644、663–747 覆盖池满不扣弹、损坏快照止退、同步生灭弹、逐域参考对照、长时满载分支和随机不变量。proof1/Codex.txt 复核环边界和领取次数。L764 明示实测边界。"
+        }
+      }
+    }
+  ],
+  "score": 95.0,
+  "metrics": {
+    "tokens": 25368,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 275.52210450172424
+  },
+  "gaps": [
+    "可选反弹规则缺乏碰撞面消失时出射方向的明确编码或重建约束。"
+  ],
+  "strict": "not_applicable",
+  "preference": null
+}

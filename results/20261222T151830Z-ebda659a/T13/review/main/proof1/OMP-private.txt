@@ -1,0 +1,9 @@
+Node v22.24.0 | . | node copy/private/check.mjs copy/OMP | exit 0
+PASS P0 入口、接口和初始状态
+PASS P1 A 正常连招、叠层上限和整段推进
+PASS P1 B 单次打断、重复打断和空闲回放
+PASS P1 C 起手中断后重施的蓄满帧
+PASS P1 D 蓄满中断后重施的命中帧
+PASS P1 E 眩晕打断、重叠到期与解控重施
+PASS P1 F 不同来源护甲的提前解除和独立到期
+PASS P1 G 连续中断、同帧事件和多场隔离

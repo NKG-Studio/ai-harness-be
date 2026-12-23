@@ -1,0 +1,15 @@
+payload=24 strides=56,56 step=70400 history=63430400 aux=3145728 peak=66576128 available=532736
+hitBitsBytes=28832 ledgerBytes=24576 staging=140800
+head=0 oldest=0
+head=899 oldest=0
+head=900 oldest=0
+head=901 oldest=1
+head=1800 oldest=900
+second rewind new705 hit=False
+second rewind new660 hit=False
+second rewind new630 hit=True
+second rewind cut615 hit=True
+second rewind old614 hit=True
+second rewind old600 hit=True
+second rewind old300 hit=
+paid=1 oldest=300 hp=60 PASS

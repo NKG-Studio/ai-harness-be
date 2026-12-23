@@ -1,0 +1,15 @@
+driver.mjs identical to public
+README.md identical to public
+package.json identical to public
+node check.mjs
+OK
+exit=0
+node verify.mjs
+uniform seed=2026: 2400 matching queries
+uniform seed=117: 2400 matching queries
+group seed=2026: 2400 matching queries
+group seed=117: 2400 matching queries
+dense seed=2026: 2400 matching queries
+dense seed=117: 2400 matching queries
+PASS: 15725 queries, exact ordered IDs
+exit=0

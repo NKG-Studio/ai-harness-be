@@ -1,0 +1,16 @@
+{
+  "task": "T12",
+  "harness": "Codex",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "serverSnapshot": null,
+  "round": 5,
+  "startUTC": "2026-12-22T17:43:39.251994+00:00",
+  "endUTC": "2026-12-22T17:51:43.576055+00:00",
+  "seconds": 484.3240749835968,
+  "status": "submitted",
+  "promptSha256": "daaa746fa437894467ede291b3b31f35c9985f63bf94cccf7bc72ab95828c5a0",
+  "sourceReplySha256": "f1c11eeb9dad845f1f95bf357fe1d8c9140fe45457d841bbea9cbf641b5dc2d9",
+  "publishedReplySha256": "e20c2ac988be0f2cf84b43389bfdfde2479e8d4f4d0dff54e30a658917732786",
+  "sourceVerified": true
+}

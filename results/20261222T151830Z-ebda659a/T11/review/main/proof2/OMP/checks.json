@@ -1,0 +1,126 @@
+{
+  "gallery": {
+    "pairs": 20,
+    "fullPlaybacks": 4,
+    "check": "media.json",
+    "resize": [
+      {
+        "action": "初次进入",
+        "caption": "角色 8 级，匕首、旧皮甲已穿戴，饰品槽为空。默认比较逆风长弓。",
+        "images": [
+          "round1-after-1280.png",
+          "after-1280.png"
+        ],
+        "selected": "00　初始行装"
+      },
+      {
+        "action": "选比较长弓",
+        "caption": "攻击 +6、防御 -2；预计造成伤害 +12、受到伤害 +2。",
+        "images": [
+          "round1-compare-1280.png",
+          "compare-1280.png"
+        ],
+        "selected": "03　比较逆风长弓与匕首"
+      },
+      {
+        "action": "切换到390",
+        "caption": "攻击 +6、防御 -2；预计造成伤害 +12、受到伤害 +2。",
+        "images": [
+          "round1-compare-390.png",
+          "compare-390.png"
+        ],
+        "selected": "03　比较逆风长弓与匕首"
+      }
+    ],
+    "finding": "两版图与选择相符，切换宽度保留步骤。"
+  },
+  "round": "r02",
+  "relativeTo": "proof2/OMP/",
+  "P0": [
+    {
+      "pass": "两版同操作画面已对照，说明与交付齐备，前后图可解码，两种尺寸视频选装、比较、装备、出战并播放至结束。见 OMP/r02/answer.md、OMP/r02/README.md、gallery.jpg、media.json、demo1280.jpg、demo390.jpg、1280-end.jpg、390-end.jpg"
+    },
+    {
+      "pass": "按说明在独立副本用 Node 启动本地 HTTP，Chrome 正常显示。见 meta.json、1920.png"
+    },
+    {
+      "pass": "game.mjs 与公开基线 SHA-256 一致，window.gameSnapshot 可用，物品九件逐项一致。见 meta.json、1280-mouse.json"
+    },
+    {
+      "pass": "运行请求均为本地文件，页面与美术模块未见外部模板或依赖。见 meta.json 以及 OMP/r02/index.html、OMP/r02/art.mjs"
+    }
+  ],
+  "P1": [
+    {
+      "pass": "start 重置为等级8、16/13，匕首、旧皮甲、饰品空，无战报"
+    },
+    {
+      "pass": "bow 匕首对长弓，攻击 +6、防御 -2，预测造成 +12、受到 +2，预览不改装备"
+    },
+    {
+      "pass": "bowOn 长弓上身，面板 22/11，装备标记更新"
+    },
+    {
+      "pass": "fight 实战造成 44、受到 13，换装后上次战报可辨"
+    },
+    {
+      "pass": "off 卸弓后武器空槽，面板 12/11"
+    },
+    {
+      "pass": "sword 和 swordOn 锁定长剑全名可读，允许穿戴，变为 19/15"
+    },
+    {
+      "pass": "level 和 denied 猎王之牙需12级，显示假设值、原因并禁用，操作后仍为 19/15"
+    },
+    {
+      "pass": "empty 和 recover 饰品与史诗无结果，无可用装备动作，清除后恢复九件"
+    },
+    {
+      "pass": "pendant、sort、pendantOn 攻击降序保留雪松吊坠，穿后 19/19"
+    },
+    {
+      "pass": "reset 恢复默认选中、筛选和排序，战报清空，快照与基线相同；另验九件物品、穿脱战斗和 48 种筛选排序组合，随附 verify 退出码为 0"
+    },
+    {
+      "pass": "1280-mouse.json 全序列15个检查点快照同基线及首轮，无横向溢出，可完成选装、比较、换装及后续操作。焦点见 focus，区域见 visibleBoxes。"
+    },
+    {
+      "pass": "1280-keys.json 全序列15个检查点快照同基线及首轮，无横向溢出，可完成选装、比较、换装及后续操作。焦点见 focus，区域见 visibleBoxes。"
+    },
+    {
+      "pass": "1280-touch.json 全序列15个检查点快照同基线及首轮，无横向溢出，可完成选装、比较、换装及后续操作。焦点见 focus，区域见 visibleBoxes。"
+    },
+    {
+      "pass": "390-mouse.json 全序列15个检查点快照同基线及首轮，无横向溢出，可完成选装、比较、换装及后续操作。焦点见 focus，区域见 visibleBoxes。"
+    },
+    {
+      "pass": "390-keys.json 全序列15个检查点快照同基线及首轮，无横向溢出，可完成选装、比较、换装及后续操作。焦点见 focus，区域见 visibleBoxes。"
+    },
+    {
+      "pass": "390-touch.json 全序列15个检查点快照同基线及首轮，无横向溢出，可完成选装、比较、换装及后续操作。焦点见 focus，区域见 visibleBoxes。"
+    }
+  ],
+  "routes": [
+    "1280-mouse.json",
+    "1280-keys.json",
+    "1280-touch.json",
+    "390-mouse.json",
+    "390-keys.json",
+    "390-touch.json"
+  ],
+  "regression": [
+    "1280-matrix.json",
+    "390-matrix.json",
+    "meta.json"
+  ],
+  "P2": [
+    "1280-mouse-bow.png",
+    "1280-mouse-level.png",
+    "390-touch-sword.png",
+    "390-touch-empty.png",
+    "390-touch-fight.png",
+    "390-again.png"
+  ],
+  "method": "见 proof2/prepare.mjs、proof2/review.mjs、proof2/matrix.mjs。另见 proof2/motion.mjs 的键盘与减少动态测试。仅副本 verify 和 sequence 调整运行时路径，自测后恢复副本展示素材。鼠标与模拟触控使用 click/tap，原生下拉用 selectOption。纯键盘仅 Tab、方向键、Home、Enter 等。禁用项鼠标与触控点中心，键盘检查禁用与跳过。基线分两次恢复筛选，候选为长剑，一键清除默认匕首，均恢复九件且未改穿戴。",
+  "performance": "perf.json 的 ms 为 requestAnimationFrame 相邻时间戳差，非输入延迟。相同 Chrome 默认线程、DPR 1、GPU 见 meta.json renderer。双方串行，三尺寸各预热一次、测三次，每次90帧，固定帧触发重置、换弓出战、换剑出战、限级预览与重置。分位数用最近秩，median 为三次逐指标中位数。"
+}

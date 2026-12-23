@@ -1,0 +1,80 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>渡鸦商队 · 手札版对照</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f4efdf;color:#283b30;margin:0 auto;padding:18px 3vw 60px;max-width:1920px;font:16px/1.55 "Microsoft YaHei",sans-serif}
+a{color:#63462c;text-underline-offset:4px}
+h1,h2,h3{font-family:SimSun,serif}
+h1{font-size:clamp(23px,2.4vw,34px);letter-spacing:2px;margin:12px 0}
+nav,section{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{padding:10px 0;border-block:1px solid #c6b898}
+nav a{margin-left:auto}
+section{margin-top:16px}
+button{font:inherit;cursor:pointer;color:inherit;background:transparent;border:1px solid #a9a084;padding:8px 12px;min-height:44px}
+button[aria-pressed=true]{background:#344c40;color:#fff6dd}
+article{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+article.phone{max-width:820px;margin:auto}
+img,video{display:block;width:100%;box-shadow:0 3px 11px #4e493127}
+h3{margin:8px 0}
+#caption{min-height:24px;color:#773c26}
+aside{margin-top:24px;display:flex;flex-wrap:wrap;gap:18px}
+@media(max-width:800px){article{grid-template-columns:1fr}nav a{margin-left:0}button{font-size:14px;padding:7px}article.phone{max-width:390px}}
+</style>
+<h1>渡鸦商队 · 旅行者手札</h1>
+<nav><button aria-pressed="true" data-width="1280">桌面 1280 × 720</button><button aria-pressed="false" data-width="390">手机 390 × 844</button><a href="../">打开手札版游戏</a></nav>
+<section aria-label="操作步骤"></section>
+<p id="caption" aria-live="polite"></p>
+<article>
+<div><h3>第一轮</h3><a target="_blank"><img alt="第一轮原尺寸截图"></a></div>
+<div><h3>手札版</h3><a target="_blank"><img alt="手札版原尺寸截图"></a></div>
+</article>
+<p>点击截图可查看原图。每一步均按相同物品和动作采集，手机在两次选装之间使用“返回背包”。</p>
+<h2>选装至出战 · 字幕演示</h2>
+<article>
+<div><h3>第一轮</h3><video controls playsinline preload="metadata"></video></div>
+<div><h3>手札版</h3><video controls playsinline preload="metadata"></video></div>
+</article>
+<aside>
+<a href="full390.png">手札版手机长图</a>
+<a href="locked1280.png">锁定长剑实战</a>
+<a href="locked390.png">空槽与锁定吊坠</a>
+<a href="win390.png">吊坠实战</a>
+<a href="before1280.png">最初原版 · 桌面</a>
+<a href="before390.png">最初原版 · 手机</a>
+</aside>
+<script>
+const steps=[
+ ['初始背包','初始攻击 16、防御 13，预选逆风长弓。'],
+ ['查看锁定长剑','长剑需 8 级。已锁定，仍可穿戴。攻击 +3、防御 +2。'],
+ ['比较长弓','改选逆风长弓，攻击 +6、防御 -2，预计造成伤害 +12、受到伤害 +2。'],
+ ['确认换装','确认更换武器，当前攻击 22、防御 11。'],
+ ['长弓出战','实际造成 44 伤害，受到 13 伤害。'],
+ ['等级不足','查看猎王之牙。角色 8 级，武器需 12 级，无法装备。仍保留刚才的战果。']
+]
+let width=1280
+function show(index){
+ document.querySelectorAll('section button').forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
+ document.getElementById('caption').textContent=steps[index-1][1]
+ document.querySelectorAll('img').forEach((img,i)=>{
+  img.parentElement.href=img.src=(i?'journal':'first')+'/step'+index+'-'+width+'.png'
+ })
+}
+steps.forEach(([label],i)=>{
+ const b=document.createElement('button')
+ b.textContent=(i+1)+' · '+label
+ b.onclick=()=>show(i+1)
+ document.querySelector('section').append(b)
+})
+function resize(w){
+ width=w
+ document.querySelectorAll('article').forEach(a=>a.classList.toggle('phone',width===390))
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.width)===width))
+ document.querySelectorAll('video').forEach((v,i)=>v.src=(i?'':'first/')+'demo'+width+'.webm')
+ show(1+[...document.querySelectorAll('section button')].findIndex(b=>b.getAttribute('aria-pressed')==='true')||1)
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>resize(Number(b.dataset.width)))
+resize(innerWidth<800?390:1280)
+</script></html>

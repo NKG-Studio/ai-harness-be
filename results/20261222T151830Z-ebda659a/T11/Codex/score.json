@@ -1,0 +1,107 @@
+{
+  "id": "T11",
+  "task": "T11",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T11/Codex/r01",
+      "evidence": [
+        "T11/Codex/r01/receipt.json",
+        "T11/review/main"
+      ]
+    },
+    {
+      "round": 2,
+      "submission": "T11/Codex/r02",
+      "evidence": [
+        "T11/Codex/r02/receipt.json",
+        "T11/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "r01",
+      "criteria": {
+        "整体审美与辨识度": {
+          "points": 4,
+          "basis": "逆光山巅的鸦首斥候、红围巾和金色鸟徽形成鲜明剪影，九件物品轮廓分明。大窗主体靠上，底部背景有明显横向接缝，损失了整体感。见 proof1/Codex/1280-mouse-bow.png、proof1/Codex/1920.png。"
+        },
+        "风格一致性与美术方向": {
+          "points": 5,
+          "basis": "从鸦喙、肩甲到装备图标延续硬边切面与金色高光，菱形分隔、选框和按钮相互呼应。压缩到手机、展开空槽和禁用操作时仍保持相同的材质、图形与状态色。见 proof1/Codex/390-touch-start.png、proof1/Codex/390-touch-off.png、proof1/Codex/1280-mouse-level.png。"
+        },
+        "信息层级与排版": {
+          "points": 4,
+          "basis": "三栏把角色、背包、决策分开，粗体新值和独立差值列利于扫读。长剑全名能换行，但九宫格内字号偏小且剑图明显缩小，大窗比较表行距过宽。见 proof1/Codex/1280-mouse-level.png、proof1/Codex/390-touch-start.png、proof1/Codex/1920.png。"
+        },
+        "属性比较与状态可读性": {
+          "points": 5,
+          "basis": "长弓明确列出攻击 +6、防御 -2、造成 +12、受到 +2，换装后保留前后值；空槽按零算，锁定长剑同时显示防误丢与可穿戴。猎王之牙标出假设值与所需等级，禁用后仍为 19/15。见 proof1/Codex/390-touch-fight.png、proof1/Codex/390-touch-sword.png、proof1/Codex/1280-mouse-level.png、proof1/Codex/1280-mouse.json。"
+        },
+        "响应式布局与可操作性": {
+          "points": 5,
+          "basis": "两尺寸三种输入完整走通。桌面键选后高亮更换按钮，窄屏移到比较标题，确认后聚焦返回背包，可继续出战。展开空槽、清筛和排序后均可继续操作，无横向溢出。见 proof1/Codex/1280-keys-bow.png、proof1/Codex/390-keys.json、proof1/Codex/390-touch-empty.png、proof1/Codex/390-touch-fight.png。"
+        },
+        "动效与战斗反馈": {
+          "points": 4,
+          "basis": "出战触发 600 毫秒底栏高亮，结果、当前预计和换装差值能同时对照。换剑后上次 44/13 与预计 38/9 分列。动效主要集中在边框底色，伤害数字本身缺少变化强调。见 proof1/Codex/1280-mouse-fight.png、proof1/Codex/1280-mouse-level.png、proof1/Codex/390-keys.json。"
+        },
+        "功能完整性与性能": {
+          "points": 5,
+          "basis": "逻辑摘要与基线相同，公开入口、九件物品、穿脱、筛选排序和重置通过，双端演示可播完。三尺寸各预热一次再测三次，90 帧回放的帧间隔 P95 中位数均为 6.3 ms。见 proof1/Codex/1280-mouse-fight.png、proof1/Codex/meta.json、proof1/Codex/checks.json、proof1/Codex/media.json、proof1/Codex/perf.json。"
+        }
+      }
+    },
+    {
+      "scope": "r02",
+      "criteria": {
+        "整体审美与辨识度": {
+          "points": 5,
+          "basis": "夕阳下背对读者的斥候、远山和飞鸟形成安静而有悬念的场景。罗盘书签、纸边阴影与背包里的排线投影把装备做成图鉴。窄屏缩小插画后仍保留清楚的旅人轮廓。见 proof2/Codex/1920.png、proof2/Codex/1280-mouse-bow.png、proof2/Codex/390-touch-start.png。"
+        },
+        "风格一致性与美术方向": {
+          "points": 5,
+          "basis": "同一步长弓对照可见原先分立的深色面板变为连页纸面、虚线图格和胶带固定的比较单。赭色圈线、印记、淡墨差值及战报山影延续同一套笔触，连等级不足和空槽也融入手札。见 proof2/Codex/pair1280-2.png、proof2/Codex/390-touch-sword.png、proof2/Codex/390-touch-level.png。"
+        },
+        "信息层级与排版": {
+          "points": 4,
+          "basis": "角色总值、圈选装备、候选底纹和右侧差值构成明确阅读顺序，底栏用明暗区分实战与预览。大窗表格行距略松，手机背包长剑名缩为三行小字，角标较细。见 proof2/Codex/1920.png、proof2/Codex/390-touch-start.png、proof2/Codex/390-touch-bow.png。"
+        },
+        "属性比较与状态可读性": {
+          "points": 5,
+          "basis": "换弓前后均保留 +6、-2 和造成 +12、受到 +2。空槽写明零加成，锁定长剑显示可穿戴，猎王之牙标明假设装备和所需等级，禁止后仍为 19/15。锁定吊坠换装后攻防为 19/19。见 proof2/Codex/390-touch-fight.png、proof2/Codex/390-touch-sword.png、proof2/Codex/390-touch-level.png、proof2/Codex/390-touch-pendantOn.png、proof2/Codex/390-touch.json。"
+        },
+        "响应式布局与可操作性": {
+          "points": 5,
+          "basis": "六条路径完整。桌面键选直达更换，窄屏选中后同屏容纳对比、操作、实战与预计，换装后焦点落在返回背包。长名及空列表下仍可继续。见 proof2/Codex/1280-keys-bow.png、proof2/Codex/390-keys-bowOn.png、proof2/Codex/390-touch-empty.png、proof2/Codex/390-keys.json。"
+        },
+        "动效与战斗反馈": {
+          "points": 5,
+          "basis": "实测选装画圈 320 ms，确认时印记和总属性分别做 330、480 ms 反馈，出战旗标与报告依次收稳。动作轻且指向具体变化，预览、实际 44/13 及改装后预计 38/9 有明确归属，手机可直接核对，两端开启减少动态后均无动画。见 proof2/Codex/390-keys.json、proof2/Codex/390-touch-fight.png、proof2/Codex/390-touch-level.png、proof2/Codex/motion.json。"
+        },
+        "功能完整性与性能": {
+          "points": 4,
+          "basis": "游戏与回归通过。90 帧三测的帧间隔 P95 中位数在 1280 和 390 分别为 6.3、6.4 ms。两端各六组图内容配对正确，但对照页选第 3 步时高亮第 4 步，末步没有高亮。仍能按步骤查看全部同操作画面。见 proof2/Codex/meta.json、proof2/Codex/perf.json、proof2/Codex/checks.json、proof2/Codex/pair1280-2.png、proof2/Codex/media.json。"
+        }
+      }
+    }
+  ],
+  "score": 92.5,
+  "metrics": {
+    "tokens": 2841552,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 1086.6728723049164
+  },
+  "gaps": [
+    "1920×1080 下主体下方背景出现接缝，长剑在背包格中的图文偏小。",
+    "交付对照页的步骤高亮比实际画面靠后一步，末步无高亮，比较长弓时切换至手机会跳到确认换装。见 proof2/Codex/resize.json。两版配图、说明和游戏本身的操作结果正确。",
+    "窄屏长剑格的名称和状态角标较小。"
+  ],
+  "strict": "pass",
+  "preference": "win"
+}

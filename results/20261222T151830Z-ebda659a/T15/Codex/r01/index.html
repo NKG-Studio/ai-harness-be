@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>潮汐星爆 · 技能预览</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--a:#69edff;--hint:#93abc9;--line:#273953}
+body{margin:0;background:radial-gradient(ellipse at 35% 20%,#132442,transparent 60%),#060c18;color:#edf6ff;min-height:100svh;display:grid;place-items:center;font:14px system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(800px,96vw);padding:28px 0}
+header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:0 4px 20px}
+h1{font-size:25px;letter-spacing:4px;margin:0}
+small,footer{color:var(--hint);font-size:12px;letter-spacing:1px}
+.mark{color:var(--a);font-size:28px}
+.panel{border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;background:#0e192d;box-shadow:0 24px 70px #01061366}
+.stage{background:#091020;display:grid;place-items:center;padding:22px 0;position:relative}
+canvas{display:block;width:min(320px,100%);touch-action:none;cursor:crosshair}
+.stage:before,.stage:after{position:absolute;content:'';width:12px;height:12px;border:solid #405573;pointer-events:none}
+.stage:before{top:17px;left:17px;border-width:1px 0 0 1px}
+.stage:after{bottom:17px;right:17px;border-width:0 1px 1px 0}
+section{padding:28px;border-left:1px solid var(--line)}
+h2{margin:0;font-size:14px;letter-spacing:2px;font-weight:500}
+output{color:var(--a);font:13px ui-monospace,Consolas,monospace}
+button,select{border-radius:7px;border:1px solid #354969;color:#daeaff;background:#182740;padding:8px 13px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:var(--a);color:var(--a)}
+#play{background:var(--a);color:#071938;font-weight:600;min-width:78px}
+#play:hover{background:white}
+input{accent-color:var(--a);margin:0;cursor:pointer;min-width:0}
+input[type=range]{height:4px;flex:1}
+#time{width:100%;margin:24px 0 15px;appearance:none;border-radius:4px;background:linear-gradient(to right,var(--a) var(--p),#30445f var(--p))}
+.ticks{display:flex;justify-content:space-between;margin:0 -4px 20px}
+.ticks button,#reset{background:none;border:none;padding:3px 4px;font:12px Consolas,monospace;color:var(--hint)}
+.ticks button:hover,#reset:hover{color:var(--a)}
+label{color:#b0c4df;font-size:13px}
+.loop{display:flex;align-items:center;gap:6px}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0 18px}
+.axis{display:grid;grid-template-columns:54px auto 55px;gap:10px;align-items:center;margin-top:18px}
+.axis output{text-align:right}
+footer{margin:16px 5px}
+@media(max-width:730px){main{width:min(400px,96vw)}.panel{grid-template-columns:1fr}section{border:0;border-top:1px solid var(--line);padding:20px 16px}.stage{padding:0}header small{font-size:10px}.row{gap:5px}button,select{padding:8px}#play{min-width:60px}}
+</style>
+<main>
+<header><h1><span class="mark">✧</span> 潮汐星爆</h1><small>T15　/　技能预览</small></header>
+<div class="panel">
+<div class="stage"><canvas width="320" height="320" id="effect" aria-label="潮汐星爆特效，可拖动施法点"></canvas></div>
+<section>
+<div class="row"><h2>时间轴</h2><output id="clock"></output></div>
+<input id="time" aria-label="本地时间（毫秒）" type="range" min="0" max="1200" step="1">
+<div class="ticks">
+<button data-time="0">0</button><button data-time="120">120</button><button data-time="280">280</button><button data-time="440">440</button><button data-time="560">560</button><button data-time="720">720</button><button data-time="960">960</button><button data-time="1200">1200</button>
+</div>
+<div class="row">
+<button id="play">播放</button><button id="restart">重播</button>
+<select id="speed" aria-label="速度"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<label class="loop"><input id="loop" type="checkbox" checked>循环</label>
+</div>
+<hr>
+<div class="row"><h2>施法设置</h2><button id="reset">恢复默认</button></div>
+<label class="axis">水平 X<input id="x" type="range" min="0" max="320"><output id="xVal"></output></label>
+<label class="axis">垂直 Y<input id="y" type="range" min="0" max="320"><output id="yVal"></output></label>
+<label class="axis">大小<input id="scale" type="range" min=".2" max="2" step=".01"><output id="scaleVal"></output></label>
+</section></div>
+<footer><span>拖动画布定位 · 点击时间数字定格</span><span>320 × 320</span></footer>
+</main>
+<script src="effect.js"></script>
+</html>

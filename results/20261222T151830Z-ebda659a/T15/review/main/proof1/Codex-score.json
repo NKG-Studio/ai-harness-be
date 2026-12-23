@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "轮廓与空间位置": {
+      "points": 5,
+      "basis": "proof1/Codex-pair.png、proof1/Codex-visual.json 中，120 ms 交错双轨、280 ms 收束、440 ms 非对称星尖与下偏潮环位置吻合。440 ms 亮区 IoU 0.9746，上下边界各差 1 px，560、720、960 ms 亮区包围框均与参考一致。"
+    },
+    "配色与发光层次": {
+      "points": 4,
+      "basis": "proof1/Codex-pair.png、proof1/Codex-visual.json 显示青色前弧、细蓝后弧与金色刻度分明，六个非空帧总增亮偏差均在 2% 内。440 ms 近白像素 4133 对参考 3470，白芯略宽，560 ms 金色弧线偏浓，960 ms 部分细拖尾偏弱。"
+    },
+    "运动连续性与节奏": {
+      "points": 5,
+      "basis": "proof1/Codex-play0.webm、proof1/Codex-samples.png 可见顺时针分段环扩张，200 ms 内聚，360 ms 水环展开，510 ms 星芒回缩与粒子外射并行，830、1080 ms 逐步淡出。proof1/Codex-motion.json 每 5 ms 采样，总增亮在 450 ms 达峰，末帧清空。"
+    },
+    "实时生成与变参": {
+      "points": 5,
+      "basis": "Codex/r01/effect.js 按本地时间计算弧线、粒子和多层模糊。proof1/Codex-checks.json 证实无参考图启动、暂停定格、拖动和乱序重绘一致，含小数与边缘裁切。proof1/Codex-visual.json 两组变参中心均纯白，亮区包围框与几何变换预期完全相同，未见旧轨迹。"
+    },
+    "性能与可复现性": {
+      "points": 5,
+      "basis": "proof1/Codex-perf.json 记录软件渲染一次预热后三次 1× 播放，每次 72 个帧间隔，P95 分别为 16.8、16.7、16.8 ms，最大 16.8 ms。同步绘制含回读每轮 120 次，三轮均值的中位数 3.622 ms。proof1/Codex-public.txt 复验通过，交付 PNG 逐字节重现。"
+    }
+  },
+  "strict": "pass",
+  "checks": "P0 4/4，P1 20/20，未测项无。逐项记录见 proof1/Codex-audit.md。",
+  "gaps": [
+    "峰值白芯略宽，部分金色线条和余辉粒子亮度与参考有差异。"
+  ],
+  "summary": "环段位置、双轨收束和爆发后的空间层次准确，播放与变参稳定。峰值白光略多，细粒子淡出时偏弱。"
+}

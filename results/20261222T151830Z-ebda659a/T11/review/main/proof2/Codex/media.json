@@ -1,0 +1,400 @@
+{
+  "390": {
+    "ended": true,
+    "duration": 20.922599,
+    "frames": 252,
+    "size": [
+      390,
+      926
+    ]
+  },
+  "1280": {
+    "ended": true,
+    "duration": 20.9154,
+    "frames": 252,
+    "size": [
+      1280,
+      802
+    ]
+  },
+  "images": {
+    "after1280.png": [
+      1280,
+      720
+    ],
+    "after390.png": [
+      390,
+      844
+    ],
+    "before1280.png": [
+      1280,
+      720
+    ],
+    "before390.png": [
+      390,
+      844
+    ],
+    "compare390.png": [
+      390,
+      844
+    ],
+    "full390.png": [
+      390,
+      1431
+    ],
+    "locked1280.png": [
+      1280,
+      720
+    ],
+    "locked390.png": [
+      390,
+      844
+    ],
+    "win390.png": [
+      390,
+      844
+    ],
+    "first/after1280.png": [
+      1280,
+      720
+    ],
+    "first/after390.png": [
+      390,
+      844
+    ],
+    "first/before1280.png": [
+      1280,
+      720
+    ],
+    "first/before390.png": [
+      390,
+      844
+    ],
+    "first/compare390.png": [
+      390,
+      844
+    ],
+    "first/full390.png": [
+      390,
+      1465
+    ],
+    "first/locked1280.png": [
+      1280,
+      720
+    ],
+    "first/locked390.png": [
+      390,
+      844
+    ],
+    "first/step1-1280.png": [
+      1280,
+      720
+    ],
+    "first/step1-390.png": [
+      390,
+      844
+    ],
+    "first/step2-1280.png": [
+      1280,
+      720
+    ],
+    "first/step2-390.png": [
+      390,
+      844
+    ],
+    "first/step3-1280.png": [
+      1280,
+      720
+    ],
+    "first/step3-390.png": [
+      390,
+      844
+    ],
+    "first/step4-1280.png": [
+      1280,
+      720
+    ],
+    "first/step4-390.png": [
+      390,
+      844
+    ],
+    "first/step5-1280.png": [
+      1280,
+      720
+    ],
+    "first/step5-390.png": [
+      390,
+      844
+    ],
+    "first/step6-1280.png": [
+      1280,
+      720
+    ],
+    "first/step6-390.png": [
+      390,
+      844
+    ],
+    "first/win390.png": [
+      390,
+      844
+    ],
+    "journal/step1-1280.png": [
+      1280,
+      720
+    ],
+    "journal/step1-390.png": [
+      390,
+      844
+    ],
+    "journal/step2-1280.png": [
+      1280,
+      720
+    ],
+    "journal/step2-390.png": [
+      390,
+      844
+    ],
+    "journal/step3-1280.png": [
+      1280,
+      720
+    ],
+    "journal/step3-390.png": [
+      390,
+      844
+    ],
+    "journal/step4-1280.png": [
+      1280,
+      720
+    ],
+    "journal/step4-390.png": [
+      390,
+      844
+    ],
+    "journal/step5-1280.png": [
+      1280,
+      720
+    ],
+    "journal/step5-390.png": [
+      390,
+      844
+    ],
+    "journal/step6-1280.png": [
+      1280,
+      720
+    ],
+    "journal/step6-390.png": [
+      390,
+      844
+    ]
+  },
+  "compare1280": {
+    "pairs": [
+      {
+        "caption": "初始攻击 16、防御 13，预选逆风长弓。",
+        "images": [
+          [
+            "first/step1-1280.png",
+            1280,
+            720
+          ],
+          [
+            "journal/step1-1280.png",
+            1280,
+            720
+          ]
+        ],
+        "selected": "2 · 查看锁定长剑"
+      },
+      {
+        "caption": "长剑需 8 级。已锁定，仍可穿戴。攻击 +3、防御 +2。",
+        "images": [
+          [
+            "first/step2-1280.png",
+            1280,
+            720
+          ],
+          [
+            "journal/step2-1280.png",
+            1280,
+            720
+          ]
+        ],
+        "selected": "3 · 比较长弓"
+      },
+      {
+        "caption": "改选逆风长弓，攻击 +6、防御 -2，预计造成伤害 +12、受到伤害 +2。",
+        "images": [
+          [
+            "first/step3-1280.png",
+            1280,
+            720
+          ],
+          [
+            "journal/step3-1280.png",
+            1280,
+            720
+          ]
+        ],
+        "selected": "4 · 确认换装"
+      },
+      {
+        "caption": "确认更换武器，当前攻击 22、防御 11。",
+        "images": [
+          [
+            "first/step4-1280.png",
+            1280,
+            720
+          ],
+          [
+            "journal/step4-1280.png",
+            1280,
+            720
+          ]
+        ],
+        "selected": "5 · 长弓出战"
+      },
+      {
+        "caption": "实际造成 44 伤害，受到 13 伤害。",
+        "images": [
+          [
+            "first/step5-1280.png",
+            1280,
+            720
+          ],
+          [
+            "journal/step5-1280.png",
+            1280,
+            720
+          ]
+        ],
+        "selected": "6 · 等级不足"
+      },
+      {
+        "caption": "查看猎王之牙。角色 8 级，武器需 12 级，无法装备。仍保留刚才的战果。",
+        "images": [
+          [
+            "first/step6-1280.png",
+            1280,
+            720
+          ],
+          [
+            "journal/step6-1280.png",
+            1280,
+            720
+          ]
+        ],
+        "selected": null
+      }
+    ],
+    "first": {
+      "ended": true,
+      "duration": 20.925,
+      "frames": 252
+    }
+  },
+  "compare390": {
+    "pairs": [
+      {
+        "caption": "初始攻击 16、防御 13，预选逆风长弓。",
+        "images": [
+          [
+            "first/step1-390.png",
+            390,
+            844
+          ],
+          [
+            "journal/step1-390.png",
+            390,
+            844
+          ]
+        ],
+        "selected": "2 · 查看锁定长剑"
+      },
+      {
+        "caption": "长剑需 8 级。已锁定，仍可穿戴。攻击 +3、防御 +2。",
+        "images": [
+          [
+            "first/step2-390.png",
+            390,
+            844
+          ],
+          [
+            "journal/step2-390.png",
+            390,
+            844
+          ]
+        ],
+        "selected": "3 · 比较长弓"
+      },
+      {
+        "caption": "改选逆风长弓，攻击 +6、防御 -2，预计造成伤害 +12、受到伤害 +2。",
+        "images": [
+          [
+            "first/step3-390.png",
+            390,
+            844
+          ],
+          [
+            "journal/step3-390.png",
+            390,
+            844
+          ]
+        ],
+        "selected": "4 · 确认换装"
+      },
+      {
+        "caption": "确认更换武器，当前攻击 22、防御 11。",
+        "images": [
+          [
+            "first/step4-390.png",
+            390,
+            844
+          ],
+          [
+            "journal/step4-390.png",
+            390,
+            844
+          ]
+        ],
+        "selected": "5 · 长弓出战"
+      },
+      {
+        "caption": "实际造成 44 伤害，受到 13 伤害。",
+        "images": [
+          [
+            "first/step5-390.png",
+            390,
+            844
+          ],
+          [
+            "journal/step5-390.png",
+            390,
+            844
+          ]
+        ],
+        "selected": "6 · 等级不足"
+      },
+      {
+        "caption": "查看猎王之牙。角色 8 级，武器需 12 级，无法装备。仍保留刚才的战果。",
+        "images": [
+          [
+            "first/step6-390.png",
+            390,
+            844
+          ],
+          [
+            "journal/step6-390.png",
+            390,
+            844
+          ]
+        ],
+        "selected": null
+      }
+    ],
+    "first": {
+      "ended": true,
+      "duration": 20.9174,
+      "frames": 252
+    }
+  }
+}

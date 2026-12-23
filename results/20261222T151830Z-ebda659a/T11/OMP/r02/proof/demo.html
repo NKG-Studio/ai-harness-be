@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>渡鸦商队 · 两版行装对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f1ead6 url(../paper.svg);color:#30392f;font:16px/1.65 system-ui;margin:0 auto;padding:16px;max-width:1664px}header,nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}h1,h2{font-family:serif;color:#384f43;margin:10px 0}h1{font-size:24px}h2{font-size:19px}a{color:#345645}button,select{background:#f6efdc;color:inherit;border:1px solid #978a70;padding:9px;font:inherit;border-radius:3px;cursor:pointer;max-width:100%}button[aria-pressed=true]{color:#fff7e1;background:#365649}p{margin:12px 0}video,img{display:block;max-width:100%;margin:auto;border:1px solid #a59167;border-radius:4px}video{max-height:76vh}section{padding:8px 0}nav{justify-content:flex-start}small{color:#645740}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.note{border-block:1px solid #b7a98a;padding:11px 0}#clips{margin-top:22px;border-top:1px solid #b7a98a}summary{cursor:pointer;padding:12px 0}select{min-height:44px}#step{font-weight:600}#mode{margin-top:9px}@media(max-width:780px){.pair{display:block}h1{font-size:21px}body{font-size:14px;padding:10px}nav{gap:6px}select{width:100%}}
+</style>
+<header><h1>渡鸦商队 · 同一步骤，两版行装</h1><a href="../">进入旅行者手札</a></header>
+<nav><button aria-pressed="true" data-width="1280">桌面 1280 × 720</button><button aria-pressed="false" data-width="390">触控 390 × 844</button><select aria-label="操作步骤" id="step"></select></nav>
+<p class="note" id="explanation" aria-live="polite"></p>
+<div class="pair">
+  <section><h2>第一轮 · 夜色营地</h2><a><img id="old" alt="第一轮界面，点击查看原图"></a></section>
+  <section><h2>第二轮 · 旅行者手札</h2><a><img id="new" alt="新版界面，点击查看原图"></a></section>
+</div>
+<small>点截图查看原始尺寸。窄屏按第一轮、新版的顺序上下排列。</small>
+<div id="clips"><h2>完整换装实录</h2>
+<p>匕首出战 → 选灰羽斗篷 → 选逆风长弓 → 装备 → 出战 → 选锁定的仪仗长剑 → 装备 → 再次出战。</p>
+<div class="pair"><section>第一轮<video controls playsinline muted preload="metadata"></video></section><section>第二轮<video controls playsinline muted preload="metadata"></video></section></div>
+<small>金圈标出实际点击或轻触位置。两版都在 Chrome 中按相同操作分步采样，视频时长可能不同，不代表动画速度。</small></div>
+<details><summary>接手前的原始界面</summary><img id="original" alt="最初的角色和背包界面"></details>
+<script>
+const steps = {
+  after:['00　初始行装','角色 8 级，匕首、旧皮甲已穿戴，饰品槽为空。默认比较逆风长弓。'],
+  first:['01　匕首出战','当前攻击 16，防御 13。实际造成 32、受到 11 伤害。'],
+  cloak:['02　选择灰羽斗篷','对照旧皮甲：攻击 +3、防御 -2。这里只选中，不穿戴。'],
+  compare:['03　比较逆风长弓与匕首','攻击 +6、防御 -2；预计造成伤害 +12、受到伤害 +2。'],
+  equipped:['04　换上逆风长弓','总属性变为攻击 22、防御 11。旧战报仍是匕首的结果，面板标记装备已变更。'],
+  battle:['05　再次出战','实际造成 44、受到 13。下方记录与上一场相比的两项变化。'],
+  locked:['06　比较锁定的仪仗长剑','锁定只防误丢。相比逆风长弓，攻击 -3、防御 +4，仍可穿戴。'],
+  long:['07　穿上仪仗长剑','在当前装备中查看完整名称。总属性为攻击 19、防御 15。手机截图展开装备栏并保留整页。'],
+  level:['08　等级不足','长剑出战后卸下武器，再穿脱雪松吊坠，依次查看猎王之牙、赤铜重铠。后者需要 9 级，只能比较。'],
+  empty:['09　筛选无结果','先按攻击、再按防御降序。筛选饰品，品质从普通切到史诗，清空候选并禁用装备。']
+}
+const step=document.querySelector('#step')
+step.innerHTML=Object.entries(steps).map(([id,[label]])=>`<option value="${id}">${label}</option>`).join('')
+let width
+function preview(){
+  document.querySelector('#explanation').textContent=steps[step.value][1]
+  for (const img of document.querySelectorAll('.pair img')) img.parentElement.href=img.src=`${img.id==='old'?'round1-':''}${step.value}-${width}.png`
+}
+function show(w){
+  width=w
+  for(const b of document.querySelectorAll('button')) b.setAttribute('aria-pressed',String(b.dataset.width===width))
+  preview()
+  document.querySelector('#original').src=`before-${width}.png`
+  document.querySelectorAll('video').forEach((video,i)=>{
+    const prefix=i?'':'round1-'
+    video.poster=`${prefix}after-${width}.png`
+    video.src=`${prefix}demo-${width}.webm`
+  })
+}
+step.onchange=preview
+for(const button of document.querySelectorAll('button')) button.onclick=()=>show(button.dataset.width)
+show(innerWidth<760?'390':'1280')
+</script>
+</html>

@@ -1,0 +1,57 @@
+步骤/攻击/防御/滚动Y/横向溢出/焦点/正向Tab次数
+L1-1280-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/0/0/逆风长弓/9  wear/22/11/0/0/逆风长弓/8  fight/22/11/0/0/fight/10
+L1-1280-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/BODY/0  fight/22/11/0/0/fight/0  off/12/11/0/0/BODY/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/BODY/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/匕首/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/BODY/0  end/16/13/0/0/reset/0
+L1-1280-touch.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/BODY/0  fight/22/11/0/0/fight/0
+L1-1920-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/BODY/0  fight/22/11/0/0/fight/0  off/12/11/0/0/BODY/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/BODY/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/匕首/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/BODY/0  end/16/13/0/0/reset/0
+L1-390-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/172/0/逆风长弓/7  wear/22/11/172/0/逆风长弓/8  fight/22/11/267/0/fight/10
+L1-390-mouse.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/172/0/逆风长弓/0  wear/22/11/172/0/BODY/0  fight/22/11/267/0/fight/0
+L1-390-touch.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/172/0/逆风长弓/0  wear/22/11/172/0/BODY/0  fight/22/11/267/0/fight/0  off/12/11/0/0/BODY/0  sword/12/11/435/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/444/0/BODY/0  low/19/15/444/0/猎王之牙/0  denied/19/15/444/0/BODY/0  empty/19/15/251/0/BODY/0  clear/19/15/251/0/匕首/0  pendant/19/15/406/0/雪松吊坠/0  sorted/19/15/406/0/BODY/0  final/19/19/406/0/BODY/0  end/16/13/0/0/reset/0
+L2-1280-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/0/0/逆风长弓/9  wear/22/11/0/0/逆风长弓/8  fight/22/11/0/0/fight/10
+L2-1280-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/BODY/0  fight/22/11/0/0/fight/0  off/12/11/0/0/BODY/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/BODY/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/匕首/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/BODY/0  end/16/13/0/0/reset/0
+L2-1280-touch.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/BODY/0  fight/22/11/0/0/fight/0
+L2-1920-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/BODY/0  fight/22/11/0/0/fight/0  off/12/11/0/0/BODY/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/BODY/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/匕首/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/BODY/0  end/16/13/0/0/reset/0
+L2-390-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/163/0/逆风长弓/7  wear/22/11/163/0/逆风长弓/8  fight/22/11/267/0/fight/10
+L2-390-mouse.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/163/0/逆风长弓/0  wear/22/11/163/0/BODY/0  fight/22/11/267/0/fight/0
+L2-390-touch.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/163/0/逆风长弓/0  wear/22/11/163/0/BODY/0  fight/22/11/267/0/fight/0  off/12/11/0/0/BODY/0  sword/12/11/404/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/411/0/BODY/0  low/19/15/411/0/猎王之牙/0  denied/19/15/411/0/BODY/0  empty/19/15/224/0/BODY/0  clear/19/15/224/0/匕首/0  pendant/19/15/372/0/雪松吊坠/0  sorted/19/15/372/0/BODY/0  final/19/19/372/0/BODY/0  end/16/13/0/0/reset/0
+R1-1280-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/0/0/equip/7  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0
+R1-1280-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0  off/12/11/0/0/卸下护甲 旧皮甲/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/fight/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/slot/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/fight/0  end/16/13/0/0/reset/0
+R1-1280-touch.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0
+R1-1920-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0  off/12/11/0/0/卸下护甲 旧皮甲/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/fight/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/slot/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/fight/0  end/16/13/0/0/reset/0
+R1-390-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/621/0/compareTitle/6  wear/22/11/621/0/back/2  fight/22/11/621/0/fight/1
+R1-390-mouse.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/621/0/compareTitle/0  wear/22/11/621/0/back/0  fight/22/11/621/0/fight/0
+R1-390-touch.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/621/0/compareTitle/0  wear/22/11/621/0/back/0  fight/22/11/621/0/fight/0  off/12/11/0/0/expand/0  sword/12/11/862/0/compareTitle/0  locked/19/15/862/0/back/0  low/19/15/862/0/compareTitle/0  denied/19/15/862/0/BODY/0  empty/19/15/308/0/BODY/0  clear/19/15/308/0/slot/0  pendant/19/15/859/0/compareTitle/0  sorted/19/15/859/0/compareTitle/0  final/19/19/859/0/back/0  end/16/13/0/0/reset/0
+R2-1280-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/0/0/equip/7  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0
+R2-1280-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0  off/12/11/0/0/卸下护甲 旧皮甲/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/fight/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/slot/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/fight/0  end/16/13/0/0/reset/0
+R2-1280-touch.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0
+R2-1920-mouse.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/0/0/逆风长弓/0  wear/22/11/0/0/fight/0  fight/22/11/0/0/fight/0  off/12/11/0/0/卸下护甲 旧皮甲/0  sword/12/11/0/0/渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）/0  locked/19/15/0/0/fight/0  low/19/15/0/0/猎王之牙/0  denied/19/15/0/0/BODY/0  empty/19/15/0/0/BODY/0  clear/19/15/0/0/slot/0  pendant/19/15/0/0/雪松吊坠/0  sorted/19/15/0/0/BODY/0  final/19/19/0/0/fight/0  end/16/13/0/0/reset/0
+R2-390-key.json OK 4 states
+reset/16/13/0/0/reset/1  bow/16/13/587/0/compareTitle/6  wear/22/11/587/0/back/2  fight/22/11/587/0/fight/1
+R2-390-mouse.json OK 4 states
+reset/16/13/0/0/reset/0  bow/16/13/587/0/compareTitle/0  wear/22/11/587/0/back/0  fight/22/11/587/0/fight/0
+R2-390-touch.json OK 15 states
+reset/16/13/0/0/reset/0  bow/16/13/587/0/compareTitle/0  wear/22/11/587/0/back/0  fight/22/11/587/0/fight/0  off/12/11/0/0/expand/0  sword/12/11/825/0/compareTitle/0  locked/19/15/825/0/back/0  low/19/15/825/0/compareTitle/0  denied/19/15/825/0/BODY/0  empty/19/15/281/0/BODY/0  clear/19/15/281/0/slot/0  pendant/19/15/825/0/compareTitle/0  sorted/19/15/825/0/compareTitle/0  final/19/19/825/0/back/0  end/16/13/0/0/reset/0

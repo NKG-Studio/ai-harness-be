@@ -1,0 +1,73 @@
+:root { color-scheme: dark; font: 15px/1.6 system-ui, 'Microsoft YaHei', sans-serif; color: #ebeee6; background: #101719; --line: #354448; --dim: #a4b4b4; --mint: #8ae4c2; --gold: #f0c889; }
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 25% 10%, #1e3432, transparent 60%); }
+.wrap { width: min(1120px, 94%); margin: auto }
+header { background: #121c1ed9; border-bottom: 1px solid var(--line) }
+.top, h1, h2, .actions, .row, .options, .goods, footer { display: flex; align-items: center; gap: 12px }
+.top { padding: 18px 0; gap: 22px }
+h1, h2 { margin: 0; line-height: 1.3 }
+h1 { font-size: 25px; letter-spacing: .13em; color: #f8deb2 }
+h1 svg { width: 40px; height: 40px }
+h2 { font-size: 18px; margin-bottom: 16px; justify-content: space-between }
+#hero { color: var(--dim); overflow-wrap: anywhere }
+#gold { margin-left: auto; color: var(--gold); font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap }
+#gold:before { content: ''; display: inline-block; width: 10px; height: 10px; border: 3px double #b07d3c; background: var(--gold); margin-right: 7px; border-radius: 50%; vertical-align: -1px }
+button, input, select { font: inherit; color: inherit; accent-color: var(--mint) }
+button, select, input[type=number] { padding: 7px 13px; border-radius: 7px; border: 1px solid #465b60; background: #253337; font-size: 14px }
+button { cursor: pointer; white-space: nowrap }
+button:enabled:hover { border-color: var(--mint); filter: brightness(1.14) }
+button:disabled { opacity: .44; cursor: not-allowed }
+.primary { background: var(--mint); color: #102820; border-color: transparent; font-weight: bold }
+#status { padding: 16px 2px; color: var(--mint); min-height: 56px }
+#status.error, .expired { color: #ffab92 }
+main:not([hidden]) { display: grid; grid-template-columns: 308px 1fr; gap: 20px; align-items: start }
+aside { display: grid; gap: 18px }
+section { padding: 22px; background: #192426; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 26px #0002 }
+#pack { min-width: 0 }
+p, small, footer, .options, .meta, #selection { color: var(--dim); font-size: 13px; font-weight: normal; margin: 0 }
+small { color: var(--mint) }
+hr { border: none; border-top: 1px solid var(--line); margin: 20px 0 }
+progress { display: block; margin-top: 10px; width: 100%; height: 9px }
+.goods { margin-top: 13px }
+.goods button, .actions span { margin-right: 0; margin-left: auto }
+.options { justify-content: space-between; margin-top: 16px }
+input[type=checkbox] { width: 17px; height: 17px; margin: 0 6px 0 0; vertical-align: middle; cursor: pointer }
+#rows { margin: 20px 0; display: grid; gap: 10px }
+.row { padding: 14px; background: #101b1e94; border-radius: 9px; border: 1px solid var(--line) }
+.row:has(:checked) { background: #223a35; border-color: #60b499 }
+.icon { flex: none; width: 46px; height: 46px; padding: 5px; border-radius: 8px; border: 1px solid #764d4c; background: #402e33; color: #fa7975 }
+.i102 { color: #83eabd; border-color: #446957; background: #203934 }
+.i201 { color: var(--gold); border-color: #74613e; background: #40382a }
+.goods svg { width: 36px; height: 36px }
+.detail { flex: 1; overflow-wrap: anywhere; min-width: 100px }
+.detail b { font-weight: 600 }
+.detail small { margin-left: 9px; color: var(--dim); font: 12px monospace }
+.affix { color: var(--gold); font-size: 14px }
+.bound { color: #c7b1ff }
+.qty { width: 60px; padding: 6px !important }
+.stack { color: var(--dim); min-width: 46px; font-variant-numeric: tabular-nums; font-size: 13px }
+#weapon .row { flex-wrap: wrap; border-color: #69583e }
+#weapon button { width: 100% }
+.actions { padding-top: 16px; border-top: 1px solid var(--line); flex-wrap: wrap }
+.actions span { margin: 0 auto 0 0 }
+footer { padding: 20px 0; justify-content: space-between }
+@media (max-width: 930px) {
+  main:not([hidden]) { grid-template-columns: 1fr }
+  aside { grid-template-columns: repeat(2, 1fr) }
+}
+@media (max-width: 630px) {
+  .top, .actions, .row { gap: 8px; flex-wrap: wrap }
+  #hero { font-size: 13px }
+  #gold { font-size: 14px }
+  h1 { font-size: 20px; gap: 4px }
+  h1 svg { width: 29px }
+  section, .row { padding: 12px }
+  button { padding: 7px 10px }
+  .row .detail { min-width: calc(100% - 105px) }
+  .stack { margin-left: auto }
+  .actions span { width: 100% }
+  aside { grid-template-columns: 1fr }
+  main:not([hidden]) { gap: 14px }
+  #pack { grid-row: 1 }
+  h2 { flex-wrap: wrap; margin-bottom: 10px }
+}

@@ -1,0 +1,1252 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>环线猎手 · LOOP HUNTER</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--cyan:#4fffe2;--red:#ff536d;--border:#283750;--font:"Microsoft YaHei","PingFang SC",sans-serif}
+body{margin:0;min-height:100svh;display:grid;place-items:center;color:#eef6ff;background:radial-gradient(ellipse at 28% 40%,#0f2231,transparent 55%),radial-gradient(ellipse at 86% 78%,#141a30,transparent 55%),#070d18;font-family:var(--font)}
+main{width:min(94vw,190svh,1380px);container-type:inline-size}
+header,nav,.brand,button,.label,.health,#hearts,.keys,.count,.clock,#status{display:flex;align-items:center}
+header,.health,.keys{justify-content:space-between}
+header{margin-bottom:1.65cqw}
+.brand svg{width:3.85cqw;color:var(--cyan);filter:drop-shadow(0 0 9px #36ffcc30)}
+h1{font-size:2.65cqw;margin:0 0 0 .72cqw;letter-spacing:.09em;font-weight:1000;transform:skewX(-9deg);-webkit-text-stroke:.035em}
+h1 span,.label svg,.guide b{color:var(--cyan)}
+.brand b{margin-left:1.44cqw;border-left:1px solid #394863;padding-left:1.36cqw;font:700 1.12cqw/1.5 Consolas,monospace;letter-spacing:.18em;color:#8da3bf}
+nav{gap:.8cqw}
+button{border:1px solid var(--border);background:#131e30;color:#dce6f7;justify-content:center;gap:.62cqw;cursor:pointer;border-radius:.68cqw;font:600 1.14cqw var(--font);padding:0 1.06cqw;height:3.26cqw;transition:background .16s,border-color .16s}
+button:hover{border-color:#4e7089;background:#1e3046}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:2px solid var(--cyan)}
+button svg,.label svg,.clock svg{width:1.52cqw;height:1.52cqw;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#size{font-size:1.04cqw}
+#mode{color:var(--cyan);font-size:1.04cqw}
+#population{margin-left:auto;color:#ff8197;letter-spacing:0;font:600 1.03cqw var(--font)}
+.swarm .clock,.swarm #status{padding:.2em .55em;background:#071322ed;border-radius:.5em}
+.swarm #tip{background:#092635;border-color:var(--cyan)}
+#audio{width:3.26cqw;padding:0}
+[aria-pressed=true] #mute,[aria-pressed=false] #waves,[hidden]{display:none!important}
+kbd{font:700 1.07cqw/1 Consolas,monospace;display:inline-grid;place-items:center;width:1.7cqw;height:1.76cqw;color:#d3e0f4;background:#223249;border:1px solid #394d67;border-bottom-width:2px;border-radius:.32cqw}
+nav kbd{background:#1a273a;border-color:#32435c;color:#9db0cc;font-size:.97cqw;width:1.55cqw;height:1.55cqw;border-bottom-width:1px}
+.layout{display:grid;grid-template-columns:77fr 21.4fr;gap:1.6cqw}
+.arena{position:relative;aspect-ratio:16/9;align-self:center;border-radius:1.15cqw;overflow:hidden;box-shadow:0 1.2cqw 4cqw #0004,0 0 2cqw #19dacc0a;user-select:none}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.clock,#status{position:absolute;top:1.65cqw;pointer-events:none;gap:.52cqw;font:bold 1.28cqw Consolas,monospace;letter-spacing:.05em;color:#a6bad5}
+.clock{left:1.75cqw}
+#status{right:1.85cqw;color:var(--cyan);font:600 1.02cqw var(--font);letter-spacing:.09em}
+#shield{position:absolute;right:1.4cqw;top:1.25cqw;background:#0b293ee8;color:#a8eeff;border:1px solid #3b819f;pointer-events:none;font:700 1.14cqw var(--font);padding:.28cqw .85cqw;border-radius:3cqw}
+#status:before{content:"";width:.56cqw;height:.56cqw;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+#tip{position:absolute;left:50%;translate:-50% -50%;top:80%;color:#cffff6;border-color:#288b88;background:#0d2a35f5;box-shadow:0 0 2.4cqw #16ffe51a;border-radius:3cqw;font-size:1.22cqw;height:3.9cqw;letter-spacing:.045em;gap:.82cqw;padding:0 1.56cqw 0 1.04cqw;touch-action:none}
+#tip kbd{width:2.14cqw;height:2.14cqw;background:var(--cyan);color:#092936;font:bold 1.55cqw Arial;border-color:#36d1c2}
+aside{display:grid;grid-template-rows:18.7cqw 1fr;gap:1.35cqw}
+.panel{background:linear-gradient(120deg,#142136,#101929 90%);border:1px solid var(--border);border-radius:1.15cqw;padding:1.74cqw;display:flex;flex-direction:column;justify-content:space-between}
+.label{font-size:1.27cqw;letter-spacing:.075em;gap:.66cqw;font-weight:bold}
+.label svg{width:1.64cqw;height:1.64cqw}
+.count{font:bold 2cqw/1 Consolas,monospace;gap:.9cqw;align-items:baseline;color:#aebfd6}
+.count strong{color:var(--cyan);font-size:4.18cqw;text-shadow:0 0 1.6cqw #44ffdf22}
+.count span{color:#556983;font-size:1.8cqw}
+#bar{display:flex;gap:.23cqw;height:.84cqw}
+#bar i{flex:1;background:#2b3c54;border-radius:.11cqw}
+#bar .on{background:var(--cyan);box-shadow:0 0 .62cqw #4fffe255}
+#rule{display:block;color:#a6bad5;font-size:.88cqw;font-weight:500;margin-top:.25cqw}
+.health{border-top:1px solid var(--border);padding-top:1cqw;font-size:1.2cqw;color:#c7d6ea;font-weight:600}
+#hearts{gap:.44cqw}
+#hearts svg{width:1.88cqw;fill:var(--red);filter:drop-shadow(0 0 .42cqw #ff486333)}
+#hearts .off{fill:#324158;filter:none}
+.keys span{color:#8ba0bb;font-size:1cqw}
+.guide p{margin:0;text-wrap:pretty;font-size:1.18cqw;color:#bdcce2;line-height:1.68}
+.guide p span{color:#ff7288;font-weight:bold}
+#track{position:absolute;left:50%;top:1cqw;translate:-50% 0;pointer-events:none;display:flex;gap:.75em;align-items:center;color:var(--cyan);background:#081527e8;padding:.4em .9em;border-radius:2em;border:1px solid #34465c;font:600 1.03cqw var(--font)}
+#track i{width:8em;height:.48em;border-radius:.24em;background:linear-gradient(to right,currentColor var(--left),#33445a var(--left))}
+#track b{font:700 1.08em Consolas,monospace;width:2.6em;text-align:right}
+#track.low{color:#ff956e}
+#cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#050c1cdc;backdrop-filter:blur(4px)}
+#result{font:bold 1.25cqw monospace;color:var(--cyan);letter-spacing:.25em}
+h2{font-size:3.4cqw;letter-spacing:.12em;margin:1cqw 0 0}
+#cover p{font-size:1.35cqw;color:#bdd0e9;margin:1cqw 0 2cqw}
+#advice{font-size:1.19cqw;color:#b6cde3;margin:-.65cqw 0 1.85cqw}
+#again{background:var(--cyan);color:#082535;height:3.8cqw;font-size:1.35cqw;padding:0 2cqw}
+button:disabled{opacity:.4;cursor:default}
+.ending{animation:appear .43s .28s both}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@media(max-aspect-ratio: 11/10){
+main{width:96vw}
+.swarm nav button{padding:0 .65cqw}
+.swarm nav #pause svg,.swarm nav #restart svg{display:none}
+.brand b,nav kbd{display:none}
+h1{font-size:4cqw}.brand svg{width:6cqw}
+nav button,#audio{height:8cqw;font-size:2.8cqw}#audio{width:8cqw}button svg,.label svg{width:3cqw;height:3cqw}
+.layout{display:flex;flex-direction:column}.arena{width:100%}
+aside{grid-template-columns:37fr 61fr;grid-template-rows:auto}
+.panel{padding:2.6cqw;gap:1.5cqw}.label,.health{font-size:2.7cqw}
+.keys{width:42cqw}.keys span,kbd{font-size:2cqw}kbd{width:4cqw;height:4cqw}
+.count{font-size:4cqw}.count strong{font-size:8cqw}#bar{height:1.8cqw}
+#shield,#advice{font-size:2.2cqw}
+#track{font-size:1.95cqw}#status,.clock,#cover p,#result{font-size:2.35cqw}
+}
+</style><style>
+.guide small,#tactics small{font:500 1cqw/1.5 var(--font);color:#9eb3cf}
+.guide small{color:var(--cyan)}
+#tactics{padding:1.42cqw}
+#offers,#chosen{display:flex;flex-direction:column;justify-content:space-between;height:100%;gap:.6cqw}
+#offers button{min-height:4.55cqw;justify-content:flex-start;text-align:left;gap:1cqw;padding:.6cqw .9cqw}
+#tactics button{border-color:#364b67;background:#192a41;touch-action:manipulation}
+#tactics button:enabled:hover{border-color:var(--tone);background:#22334a}
+[data-style=lure]{--tone:#ffb96e}
+[data-style=anchor]{--tone:#68e4ff}
+[data-style=mirror]{--tone:#c2a1ff}
+#offers button span,#chosen .label{color:var(--tone)}
+#offers small{display:block}
+#tactics kbd{color:var(--tone);border-color:var(--tone);background:#0d192e}
+#chosen p{font-size:1.16cqw;line-height:1.65;color:#d6e6ff;margin:0}
+#use{height:3.8cqw;justify-content:flex-start}
+#use kbd{font:600 1cqw var(--font);width:3cqw}
+#use:disabled{opacity:.82}
+.swarm .count strong{font-size:3.28cqw}
+@media(max-aspect-ratio:11/10){
+aside{min-height:56cqw}
+#rule{font-size:2.4cqw;white-space:nowrap}
+.health{flex-direction:column;align-items:flex-start;gap:1.7cqw}
+#hearts{gap:1cqw}
+#hearts svg{width:5cqw}
+#mode,#size,#population{font-size:2.35cqw}
+#tip{height:7cqw;font-size:2.6cqw}
+#tip kbd{height:4.6cqw;width:4.6cqw}
+.guide p{font-size:2.95cqw}
+#again{height:8cqw;font-size:2.9cqw}
+h2{font-size:5cqw}
+#tactics{padding:2cqw}
+#chosen p,.guide small,#tactics small{font-size:2.35cqw}
+#offers button{min-height:9cqw;padding:1cqw 2cqw;gap:2cqw;font-size:2.7cqw}
+#offers button span{display:flex;align-items:center;gap:2cqw}
+#use{height:9cqw;font-size:2.8cqw}
+#use kbd{width:8cqw;font-size:2.2cqw}
+.swarm .count strong{font-size:6cqw}
+}
+</style></head>
+<body><main>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 50 50" fill="none">
+      <path d="M37 14 26 7 8 17 8 35 25 44 42 34 42 23" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M45 20 29 16 40 6Z" fill="currentColor"/>
+      <path d="M25 17 33 25 25 33 17 25Z" fill="#ff536e"/>
+    </svg>
+    <h1>环线<span>猎手</span></h1><b>LOOP HUNTER</b>
+  </div>
+  <nav>
+    <button id="size" hidden></button>
+    <button id="mode"></button>
+    <button id="audio" aria-label="开关音效" title="开关音效" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path id="mute" d="m16 10 5 5m0-5-5 5"/></svg>
+    </button>
+    <button id="pause"><svg viewBox="0 0 24 24"><path id="pauseIcon" stroke-width="3.5" d="M8 5v14m8-14v14"/></svg><span>暂停</span><kbd>P</kbd></button>
+    <button id="restart"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8.5 8.5 0 1 1 2 7"/></svg>重开<kbd>R</kbd></button>
+  </nav>
+</header>
+<section class="layout">
+  <div class="arena">
+    <canvas width="960" height="540" aria-label="环线猎手游戏区。方向键或 WASD 移动，也可按住场地拖动。"></canvas>
+    <div class="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M10 2h4m-2 7v4l3 2"/></svg><span id="timer">00:00</span></div>
+    <div id="status">等待出击</div>
+    <div id="shield" hidden></div>
+    <div id="track" hidden><span>光轨余量</span><i></i><b></b></div>
+    <button id="tip"><kbd>↓</kbd>按住向下键或点此闭环</button>
+    <div id="cover" hidden>
+      <div id="result"></div><h2></h2><p></p><small id="advice"></small><button id="again"></button>
+    </div>
+  </div>
+  <aside>
+    <section class="panel stats">
+      <div class="label"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="1.5"/></svg>清除目标<small id="population"></small></div>
+      <div class="count"><strong id="score">00</strong><span>/</span><output id="goal">18</output></div>
+      <div id="bar"></div>
+      <div class="health"><div>生命值<small id="rule"></small></div><div id="hearts"></div></div>
+    </section>
+    <section class="panel guide">
+      <div class="label"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>作战指南</div>
+      <div class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>或</span><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></div>
+      <p>按键或拖动飞船。<b>穿过自己的光轨</b>，消灭圈内敌人。</p>
+      <p>原路折返会收线。光轨用尽时，起点会向前移动。</p>
+      <p>撞敌<span>扣一颗心</span>，耗尽即失败。<br>蓝色护盾可暂时挡住碰撞。</p>
+      <small>首次清敌后可选一种战术</small>
+    </section>
+    <section id="tactics" class="panel" hidden>
+      <div id="offers">
+        <div class="label">本局战术 · 三选一</div>
+        <button data-style="lure"><kbd>1</kbd><span>诱敌<small>放置信标，聚拢敌人</small></span></button>
+        <button data-style="anchor"><kbd>2</kbd><span>返航<small>设下锚点，直线飞回</small></span></button>
+        <button data-style="mirror"><kbd>3</kbd><span>镜像<small>画小圈，同时围两处</small></span></button>
+        <small>按 P 暂停再选，也可只靠移动。</small>
+      </div>
+      <div id="chosen" hidden>
+        <div class="label"></div>
+        <p></p>
+        <button id="use"><kbd>空格</kbd><span></span></button>
+        <small id="reminder"></small>
+      </div>
+    </section>
+  </aside>
+</section>
+</main><script type="module">
+const modules={}
+modules["input.mjs"]=(()=>{
+let seed=42
+const random=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)
+function resetSeed(s){seed=s>>>0}
+
+// Consume events once, including references to the caller's key arrays.
+// A simulated pause does not stop the input clock (replays can unpause).
+let events=[], tick=0, cursor=0
+function cancelReplay(){
+  events=[]
+  tick=cursor=0
+}
+function replayTick(dt){
+  if(!events.length)return
+  const due=tick++*dt*1000+1e-8
+  while(cursor<events.length && events[cursor][0]<=due){
+    const [,code,down]=events[cursor]
+    events[cursor++]=null
+    window.dispatchEvent(new KeyboardEvent(down?'keydown':'keyup',{code,key:code}))
+  }
+  if(cursor===events.length)cancelReplay()
+}
+window.replay=(s,keys)=>{
+  resetSeed(s)
+  events=keys.slice().sort((a,b)=>a[0]-b[0])
+  tick=cursor=0
+  window.dispatchEvent(new CustomEvent('replaystart',{detail:s}))
+}
+return {random,resetSeed,cancelReplay,replayTick}
+})();
+modules["game.mjs"]=(()=>{
+// A bit per enemy in each possible query cell keeps iteration in array order.
+// A cell covers 12 units. If two centers are less than 36 units apart, their
+// cell indices differ by at most 3 on either axis. Pad for updates at edges.
+const SIZE=12, PAD=3, COLS=80+2*PAD, ROWS=45+2*PAD
+const offsets=[]
+for(let y=-PAD;y<=PAD;y++)for(let x=-PAD;x<=PAD;x++)offsets.push(y*COLS+x)
+
+function cell(x,y){
+  const col=Math.max(0,Math.min(79,(x/SIZE)|0))
+  const row=Math.max(0,Math.min(44,(y/SIZE)|0))
+  return col+PAD+(row+PAD)*COLS
+}
+
+class Neighborhood{
+  constructor(){
+    this.words=0
+    this.bits=new Uint32Array(0)
+  }
+  toggle(key,index){
+    const {words,bits}=this
+    const bit=1<<(index&31), base=key*words+(index>>>5)
+    for(let k=0;k<offsets.length;k++)bits[base+offsets[k]*words]^=bit
+  }
+  build(enemies){
+    this.words=Math.ceil(enemies.length/32)
+    const size=this.words*COLS*ROWS
+    if(this.bits.length<size)this.bits=new Uint32Array(size)
+    else this.bits.fill(0,0,size)
+    for(let i=0;i<enemies.length;i++){
+      const e=enemies[i]
+      this.toggle(cell(e.x,e.y),i)
+    }
+  }
+  move(i,oldX,oldY,e){
+    const prev=cell(oldX,oldY), next=cell(e.x,e.y)
+    if(prev!==next){
+      this.toggle(prev,i)
+      this.toggle(next,i)
+    }
+  }
+  separate(e,enemies){
+    const {bits,words}=this
+    let x=e.x,y=e.y,base=cell(x,y)*words
+    for(let word=0;word<words;word++){
+      let mask=bits[base+word]
+      while(mask){
+        const low=mask&-mask
+        mask^=low
+        const other=enemies[word*32+31-Math.clz32(low)]
+        if(other===e || other.age<0)continue
+        const dx=x-other.x,dy=y-other.y
+        if(dx*dx+dy*dy>1296)continue
+        const gap=Math.hypot(dx,dy)||.01
+        if(gap<36){
+          x+=dx/gap*(36-gap)*.09
+          y+=dy/gap*(36-gap)*.09
+          // Each push changes the query. Pick up newly reachable indices in
+          // this very word, without revisiting lower indices already swept.
+          const next=cell(x,y)*words
+          if(next!==base){
+            base=next
+            mask=bits[base+word]&(-low-low)
+          }
+        }
+      }
+    }
+    e.x=x
+    e.y=y
+  }
+}
+const grid=new Neighborhood()
+const W=960, H=540, GOAL=18, LIFE=4, SPEED=235, DT=1/120
+const TRACK=2000, SIGNAL=315, MIRROR=1100, LURE_TIME=5
+const EPS=1e-7
+const point=(x,y)=>({x,y})
+const minus=(a,b)=>point(a.x-b.x,a.y-b.y)
+const cross=(a,b)=>a.x*b.y-a.y*b.x
+const dot=(a,b)=>a.x*b.x+a.y*b.y
+const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)
+const mix=(a,b,t)=>point(a.x+(b.x-a.x)*t,a.y+(b.y-a.y)*t)
+const nearAnchor=g=>distance(g.ship,g.anchor)<35
+function returnHint(g){
+  if(!g.anchor)return '设置锚点'
+  if(g.returning)return '取消返航'
+  if(nearAnchor(g))return '撤销锚点'
+  return '飞回锚点'
+}
+const clamp=(x,a,b)=>Math.max(a,Math.min(x,b))
+
+// Even-odd rule, with a hit on the boundary counted as enclosed.
+function inside(p,poly){
+  let hit=false
+  for(let i=0,j=poly.length-1;i<poly.length;j=i++){
+    const a=poly[j], b=poly[i]
+    if(Math.abs(cross(minus(p,a),minus(b,a)))<EPS && dot(minus(p,a),minus(p,b))<=EPS) return true
+    if((a.y>p.y)!=(b.y>p.y) && p.x<a.x+(p.y-a.y)*(b.x-a.x)/(b.y-a.y)) hit=!hit
+  }
+  return hit
+}
+
+function trackLength(path){
+  let length=0
+  for(let i=1;i<path.length;i++)length+=distance(path[i-1],path[i])
+  return length
+}
+function trim(path,left){
+  for(let i=path.length-1;i>0;i--){
+    const d=distance(path[i-1],path[i])
+    if(d>=left){
+      path[i-1]=mix(path[i],path[i-1],left/d)
+      path.splice(0,i-1)
+      break
+    }
+    left-=d
+  }
+}
+
+// Path includes the ship at its head. Reversing directly unwinds the last edge.
+function extend(path,end,limit=TRACK){
+  const a=path.at(-1), b=path.at(-2)
+  const v=minus(end,a)
+  if(distance(a,end)<EPS) return
+  const straight=b && Math.abs(cross(v,minus(a,b)))<EPS
+  if(straight && dot(v,minus(a,b))<0){
+    if(distance(a,end)<distance(a,b)-EPS) path[path.length-1]=end
+    else {
+      path.pop()
+      return extend(path,end,limit)
+    }
+    return
+  }
+  // Find the first crossing along this movement, excluding its adjacent edge.
+  let first=Infinity,index
+  for(let i=path.length-3;i>=0;i--){
+    const w=minus(path[i+1],path[i]), delta=minus(path[i],a)
+    const den=cross(v,w)
+    if(Math.abs(den)<EPS){
+      // A head-on meeting with the tail has no transverse edge to hit.
+      if(i===0 && dot(v,w)>0 && Math.abs(cross(delta,v))<EPS){
+        const t=dot(delta,v)/dot(v,v)
+        if(t>EPS && t<=1+EPS && t<first){
+          first=t
+          index=i
+        }
+      }
+      continue
+    }
+    const t=cross(delta,w)/den, u=cross(delta,v)/den
+    if(t>EPS && t<=1+EPS && u>=-EPS && u<=1+EPS && t<first){
+      first=t
+      index=i
+    }
+  }
+  if(index!==undefined){
+    const q=mix(a,end,Math.min(1,first))
+    const poly=[q,...path.slice(index+1)]
+    // The oldest part may have expired during the last fraction of this step.
+    if(trackLength(poly)+distance(a,q)>limit+EPS){
+      if(straight) path.pop()
+      path.push(end)
+      trim(path,limit)
+      return
+    }
+    // Consume the old track. Keep any movement after the exact crossing.
+    path.length=0
+    path.push(q)
+    if(distance(end,q)>EPS) path.push(end)
+    return poly
+  }
+  if(straight) path.pop()
+  path.push(end)
+  trim(path,limit)
+}
+
+// One optional choice after the first kill. Pausing gives time to read.
+function choose(g,style){
+  if(!['running','paused'].includes(g.phase) || !g.score || g.style ||
+      !['lure','anchor','mirror'].includes(style))return false
+  g.style=style
+  return true
+}
+function reflect(p,axis){
+  return axis===0?point(W-p.x,p.y):point(p.x,H-p.y)
+}
+
+// The anchor must still be on the live track after trimming or backtracking.
+function onTrack(p,path){
+  for(let i=1;i<path.length;i++){
+    const a=path[i-1], b=path[i], v=minus(b,a)
+    const t=clamp(dot(minus(p,a),v)/(dot(v,v)||1),0,1)
+    if(distance(p,mix(a,b,t))<EPS)return true
+  }
+  return distance(p,path.at(-1))<EPS
+}
+
+function activate(g){
+  if(g.phase!=='running'||!g.style)return false
+  if(g.style==='lure'){
+    if(g.lureSpent)return false
+    g.lureSpent=true
+    g.beacon={...g.ship,until:g.time+LURE_TIME}
+  }else if(g.style==='anchor'){
+    if(!g.anchor)g.anchor={...g.ship}
+    else if(g.returning || nearAnchor(g)){
+      g.anchor=null
+      g.returning=false
+    }else g.returning=true
+  }else{
+    g.axis=1-g.axis
+  }
+  return true
+}
+
+function enemy(x,y,speed){
+  return {x,y,speed,age:0}
+}
+
+function initial(){
+  const path=[[703,344],[388,344],[304,260],[304,207],[382,129],[545,129],[615,199],[615,247]].map(([x,y])=>point(x,y))
+  return {
+    phase:'ready', ticks:0, time:0, hp:LIFE, score:0, shield:0, spawn:2.1, angle:Math.PI/2, moving:false,
+    path, ship:path.at(-1), effects:[],
+    goal:GOAL, protection:1.8, healAt:4, best:0, style:null, lureSpent:false, beacon:null, anchor:null, returning:false, axis:0,
+    enemies:[enemy(453,234,39),enemy(138,157,43),enemy(198,403,45),enemy(762,106,42),enemy(825,368,44)]
+  }
+}
+
+function spawn(g,random){
+  let pos
+  for(let i=0;i<16;i++){
+    const edge=Math.floor(random()*4), t=random()
+    pos=edge<2?point(24+t*(W-48),edge===0?24:H-24):point(edge===2?24:W-24,24+t*(H-48))
+    if(distance(pos,g.ship)>255 && g.enemies.every(e=>distance(e,pos)>65)) break
+  }
+  if(distance(pos,g.ship)>220){
+    const e=enemy(pos.x,pos.y,41+random()*15+Math.min(18,g.score))
+    e.age=-0.55
+    g.enemies.push(e)
+  }
+}
+
+function close(g,poly){
+  g.anchor=null
+  g.returning=false
+  g.beacon=null
+  g.lureSpent=false
+  const echo=g.style==='mirror' && trackLength(poly)+distance(poly.at(-1),poly[0])<=MIRROR+EPS
+    ? poly.map(p=>reflect(p,g.axis)) : null
+  // A single union avoids double credit where the two loops overlap.
+  const caught=[],survivors=[]
+  for(const e of g.enemies){
+    if(e.age>=0 && (inside(e,poly)||(echo && inside(e,echo))))caught.push(e)
+    else survivors.push(e)
+  }
+  g.enemies=survivors
+  g.score+=caught.length
+  g.best=Math.max(g.best,caught.length)
+  const heal=caught.length>=g.healAt && g.hp<LIFE
+  if(heal) g.hp++
+  g.effects.push({type:'loop',poly,echo,caught,heal,age:0,life:.85})
+  if(g.score>=g.goal) g.phase='won'
+}
+
+function step(g,dx,dy,random){
+  const len=Math.hypot(dx,dy)
+  if(g.phase==='ready' && len>EPS) g.phase='running'
+  if(g.phase!=='running') return
+  g.time=++g.ticks*DT
+  g.shield=Math.max(0,g.shield-DT)
+  if(g.effects.length)g.effects=g.effects.filter(f=>(f.age+=DT)<f.life)
+  if(g.beacon && g.time>=g.beacon.until)g.beacon=null
+  const p=g.ship
+  if(g.returning){
+    // Fly every intermediate step with the same speed, collisions and budget.
+    dx=(g.anchor.x-p.x)/(SPEED*DT)
+    dy=(g.anchor.y-p.y)/(SPEED*DT)
+  }
+  const speed=SPEED*DT/Math.max(1,Math.hypot(dx,dy))
+  const next=point(clamp(p.x+dx*speed,20,W-20),clamp(p.y+dy*speed,20,H-20))
+  g.moving=distance(p,next)>EPS
+  if(g.moving){
+    g.angle=Math.atan2(next.y-p.y,next.x-p.x)
+    const poly=extend(g.path,next)
+    g.ship=g.path.at(-1)
+    if(poly) close(g,poly)
+    else if(g.anchor && (!onTrack(g.anchor,g.path) || (g.returning && distance(g.ship,g.anchor)<EPS))){
+      g.anchor=null
+      g.returning=false
+    }
+    if(g.phase==='won') return
+  }
+  g.spawn-=DT
+  if(g.spawn<=0 && g.enemies.length<12){
+    spawn(g,random)
+    g.spawn=Math.max(1.12,2.08-g.score*.055)
+  }
+  const indexed=g.enemies.length>=64
+  if(indexed)grid.build(g.enemies)
+  for(let i=0;i<g.enemies.length;i++){
+    const e=g.enemies[i]
+    const oldX=e.x,oldY=e.y
+    e.age+=DT
+    if(e.age<0) continue
+    const target=g.beacon && distance(e,g.beacon)<=SIGNAL?g.beacon:g.ship
+    const d=distance(e,target)||1
+    e.x+=(target.x-e.x)*e.speed*DT/d
+    e.y+=(target.y-e.y)*e.speed*DT/d
+    // Preserve the original sequential push order. Tiny groups skip the grid.
+    if(indexed)grid.separate(e,g.enemies)
+    else for(const other of g.enemies){
+      if(other===e || other.age<0) continue
+      const gap=distance(e,other)||.01
+      if(gap<36){
+        e.x+=(e.x-other.x)/gap*(36-gap)*.09
+        e.y+=(e.y-other.y)/gap*(36-gap)*.09
+      }
+    }
+    e.x=clamp(e.x,18,W-18)
+    e.y=clamp(e.y,18,H-18)
+    if(indexed)grid.move(i,oldX,oldY,e)
+    if(!g.shield && distance(e,g.ship)<22){
+      g.hp--
+      g.shield=g.protection
+      g.effects.push({type:'hurt',at:g.ship,age:0,life:.65})
+      if(!g.hp) g.phase='lost'
+    }
+  }
+}
+return {W,H,GOAL,LIFE,SPEED,DT,TRACK,SIGNAL,MIRROR,LURE_TIME,returnHint,inside,trackLength,extend,choose,reflect,activate,initial,step}
+})();
+modules["tactics.mjs"]=(()=>{
+const {returnHint,MIRROR,LURE_TIME}=modules["game.mjs"]
+const $=s=>document.querySelector(s)
+const styles={
+  lure:['诱敌信标','每圈可放一次信标。趁敌人聚拢，绕到外侧闭环。'],
+  anchor:['设锚返航','设锚后绕到敌人身后，再按直线飞回。返航仍会撞敌，途中可取消。'],
+  mirror:['镜像围击','紫色虚线会同步围击。只有周长不超过 '+MIRROR+' 的小圈生效，重叠只算一次。']
+}
+
+const action=$('#use'),label=$('#use span')
+function refreshAction(g){
+  if(!g.style)return
+  let text
+  if(g.style==='lure'){
+    text=g.beacon?'诱敌中 '+(g.beacon.until-g.time).toFixed(1)+' s':g.lureSpent?'闭环后可用':'放置信标'
+  }else if(g.style==='anchor')text=returnHint(g)
+  else text=g.axis?'切成左右镜像':'切成上下镜像'
+  if(label.textContent!==text)label.textContent=text
+}
+function showTactics(g){
+  const available=g.score>0 && !['won','lost'].includes(g.phase)
+  $('.guide').hidden=available
+  $('#tactics').hidden=!available
+  $('#offers').hidden=!!g.style
+  const chosen=$('#chosen')
+  chosen.hidden=!g.style
+  $('#rule').textContent='单圈 '+g.healAt+' 个回 1 心'
+  if(!available || !g.style)return
+  chosen.dataset.style=g.style
+  const [title,desc]=styles[g.style]
+  $('#chosen .label').textContent=title
+  $('#chosen p').textContent=desc
+  $('#reminder').textContent={
+    lure:'信标持续 '+LURE_TIME+' 秒，闭环时提前收回。',
+    anchor:'离锚点太近会撤锚。光轨回收经过锚点时也会撤锚。',
+    mirror:'只有飞船本体会受伤。按空格切换对称方向。'
+  }[g.style]
+  action.disabled=g.phase!=='running' || g.lureSpent
+  refreshAction(g)
+}
+return {refreshAction,showTactics}
+})();
+modules["draw.mjs"]=(()=>{
+const {W,H,TRACK,trackLength,reflect,MIRROR,SIGNAL,LURE_TIME}=modules["game.mjs"]
+const canvas=document.querySelector('canvas')
+let c=canvas.getContext('2d')
+const tau=Math.PI*2, aqua='#48ffe2', pink='#ff4665'
+const bg=document.createElement('canvas')
+const b=bg.getContext('2d')
+function line(color,width,ctx=c){
+  ctx.strokeStyle=color
+  ctx.lineWidth=width
+  ctx.stroke()
+}
+function disk(x,y,r,color,ctx=c){
+  ctx.fillStyle=color
+  ctx.beginPath()
+  ctx.arc(x,y,r,0,tau)
+  ctx.fill()
+}
+function halo(x,y,r,color,ctx=c){
+  const h=ctx.createRadialGradient(x,y,0,x,y,r)
+  h.addColorStop(0,color)
+  h.addColorStop(1,color.slice(0,7)+'00')
+  disk(x,y,r,h,ctx)
+}
+function shape(color,...ps){
+  c.fillStyle=color
+  c.beginPath()
+  for(let i=0;i<ps.length;i+=2)c.lineTo(ps[i],ps[i+1])
+  c.closePath()
+  c.fill()
+}
+function trace(ps){
+  c.beginPath()
+  for(const p of ps)c.lineTo(p.x,p.y)
+}
+let invalid=true
+const needsDraw=()=>invalid
+function background(){
+  invalid=true
+  const scale=Math.min(2,Math.max(1,canvas.clientWidth*devicePixelRatio/W))
+  bg.width=canvas.width=Math.round(W*scale)
+  bg.height=canvas.height=Math.round(H*scale)
+  b.scale(bg.width/W,bg.height/H)
+  b.fillStyle='#081323'
+  b.fillRect(0,0,W,H)
+  halo(480,245,550,'#113458a6',b)
+  halo(95,416,360,'#04515b40',b)
+  halo(807,180,300,'#39357830',b)
+  b.beginPath()
+  for(let x=0;x<W;x+=40){b.moveTo(x,0);b.lineTo(x,H)}
+  for(let y=30;y<H;y+=40){b.moveTo(0,y);b.lineTo(W,y)}
+  line('#529bcd21',1,b)
+  b.beginPath()
+  for(let x=80;x<W;x+=80)for(let y=30;y<H;y+=80){
+    b.moveTo(x-3,y);b.lineTo(x+3,y)
+    b.moveTo(x,y-3);b.lineTo(x,y+3)
+  }
+  line('#6cc3f83a',1.3,b)
+  for(let i=0;i<230;i++){
+    const x=(Math.sin(i*81.78)*.5+.5)*W, y=(i*157.37)%H
+    disk(x,y,i%6===0?1.25:.7,i%3?'#89d4ff59':'#60b7ff97',b)
+  }
+  // Recessed border, navigation ticks and illuminated corner brackets.
+  b.beginPath()
+  b.roundRect(1,1,W-2,H-2,15)
+  line('#385875',2,b)
+  for(let i=0;i<4;i++){
+    b.save()
+    b.translate(i&1?W:0,i&2?H:0)
+    b.scale(i&1?-1:1,i&2?-1:1)
+    b.beginPath()
+    b.moveTo(4,44);b.lineTo(4,16);b.quadraticCurveTo(4,4,16,4);b.lineTo(44,4)
+    b.shadowColor=aqua;b.shadowBlur=10
+    line('#56e2e7',3,b)
+    b.shadowBlur=0
+    b.fillStyle='#44617d'
+    for(let x=128;x<480;x+=16)b.fillRect(x,6,1.2,x%80?4:8)
+    for(let y=80;y<270;y+=16)b.fillRect(6,y,y%80?4:8,1.2)
+    b.restore()
+  }
+}
+new ResizeObserver(background).observe(canvas)
+background()
+
+function trail(g,t){
+  const path=g.path
+  if(path.length<2)return
+  c.save()
+  trace(path)
+  c.lineJoin=c.lineCap='round'
+  if(g.enemies.length>=64)line('#021826df',10)
+  line('#10ffdf12',19)
+  line('#10ffdf22',10)
+  c.shadowBlur=13;c.shadowColor='#0ff'
+  line('#00edcd',5)
+  c.shadowBlur=0
+  line('#b6fff5',2.1)
+  c.setLineDash([20,85])
+  c.lineDashOffset=-t*75
+  line('#ffffffbd',3.4)
+  c.setLineDash([])
+  for(let i=0;i<path.length-1;i++){
+    const p=path[i]
+    if(i && Math.hypot(path[i+1].x-p.x,path[i+1].y-p.y)<9)continue
+    halo(p.x,p.y,15,'#25ffe2aa')
+    disk(p.x,p.y,i?3.2:5,'#edffff')
+  }
+  const p=path[0]
+  c.beginPath();c.arc(p.x,p.y,9+Math.sin(t*4),0,tau);line('#4fffe299',1.6)
+  if(trackLength(path)>=TRACK*.8){
+    const u=t*2%1
+    c.globalAlpha=1-u
+    c.beginPath();c.arc(p.x,p.y,7+16*u,0,tau);line('#ff956e',3.5)
+    c.globalAlpha=1
+    disk(p.x,p.y,6,'#ff956e')
+  }
+  c.restore()
+}
+function ship(g,t){
+  c.save()
+  c.translate(g.ship.x,g.ship.y)
+  halo(0,0,47,'#00ffe054')
+  if(g.shield>0){
+    disk(0,0,27,'#133551ad')
+    line('#82e7ff55',2)
+    c.beginPath()
+    c.arc(0,0,27,-tau/4,tau*(g.shield/g.protection-.25))
+    line(g.shield<.55?'#ffbc66':'#9cefff',3.8)
+  }
+  c.rotate(g.angle)
+  const flame=(g.moving?33:23)+Math.sin(t*36)*3
+  shape('#12ffdfa3',-7,-6,-flame,0,-7,6)
+  shape('#efffff',-8,-3,-flame*.82,0,-8,3)
+  c.shadowColor='#12ffd9';c.shadowBlur=12
+  shape('#18f9da',22,0,-15,-17,-10,0,-15,17)
+  c.shadowBlur=0
+  line('#032232',2)
+  shape('#eeffff',21,0,-14,-15,-6,-3,-6,3,-14,15)
+  shape('#13cfc7',18,0,-10,12,-4,3)
+  shape('#083547',10,0,-9,-6,-6,0,-9,6)
+  shape('#6bffed',5,0,-4,-2,-4,2)
+  c.restore()
+}
+function alien(e,t){
+  c.save()
+  c.translate(e.x,e.y)
+  if(e.age<0){
+    c.setLineDash([5,4])
+    c.beginPath();c.arc(0,0,19-e.age*20,0,tau);line(pink,2)
+    c.setLineDash([])
+    c.globalAlpha=.4
+  }
+  const beat=t*3+e.x*.03+e.y*.02
+  halo(0,0,41+3*Math.sin(beat),'#ff264542')
+  c.rotate(.11*Math.sin(beat))
+  for(let side of [1,-1]){
+    c.save();c.scale(side,1)
+    shape('#ff345b',9,-6,19,-10,17,4,10,10)
+    shape('#ff9188',11,-6,19,-10,16,-5)
+    shape('#ef2151',6,8,12,6,14,15)
+    c.restore()
+  }
+  c.shadowColor='#ff2459';c.shadowBlur=9
+  shape('#ff405e',0,-17,13,-7,12,6,0,16,-12,6,-13,-7)
+  c.shadowBlur=0
+  shape('#ff7979',0,-17,13,-7,0,-10,-13,-7)
+  shape('#ba163e',-12,6,0,11,12,6,0,16)
+  shape('#330e2c',-11,-5,0,-2,11,-5,9,4,0,9,-9,4)
+  c.shadowColor='#ff7d63';c.shadowBlur=4
+  shape('#fff2ad',-8,-2,-2,0,-2,4,-7,2)
+  shape('#fff2ad',8,-2,2,0,2,4,7,2)
+  c.restore()
+}
+// The original vector sprite varies only with sin(beat). Bake 33 poses,
+// including shadows and the pulsing halo, at the current backing resolution.
+const sheet=document.createElement('canvas'), tile=92, poses=33
+let tilePixels=0
+function prepareSprites(){
+  const pixels=Math.ceil(tile*canvas.width/W)
+  if(tilePixels===pixels)return
+  tilePixels=pixels
+  sheet.width=6*pixels
+  sheet.height=6*pixels
+  const screen=c
+  try{
+    c=sheet.getContext('2d')
+    for(let i=0;i<poses;i++){
+      c.setTransform(pixels/tile,0,0,pixels/tile,(i%6+.5)*pixels,(Math.floor(i/6)+.5)*pixels)
+      alien({x:0,y:0,age:0},Math.asin(i/16-1)/3)
+    }
+  }finally{c=screen}
+}
+let compact=false
+function compactView(value){compact=value}
+function sprite(e,t){
+  const i=Math.round(16+16*Math.sin(t*3+e.x*.03+e.y*.02))
+  const size=compact?29:tile
+  c.drawImage(sheet,i%6*tilePixels,Math.floor(i/6)*tilePixels,tilePixels,tilePixels,
+    e.x-size/2,e.y-size/2,size,size)
+}
+function effect(f){
+  const u=f.age/f.life, hurt=f.type==='hurt'
+  c.save()
+  if(!hurt){
+    if(f.echo){
+      trace(f.echo);c.closePath()
+      c.globalAlpha=Math.max(0,1-u*2)
+      c.fillStyle='#bc8cff50'
+      c.fill();line('#d4afff',3)
+    }
+    trace(f.poly);c.closePath()
+    c.globalAlpha=Math.max(0,1-u*2)
+    c.fillStyle=f.caught.length?'#25ffda55':'#83b9dc30'
+    c.fill()
+    line(f.caught.length?aqua:'#90afd1',3)
+  }else{
+    c.globalAlpha=Math.max(0,1-u*3)
+    c.fillStyle='#ff224435';c.fillRect(0,0,W,H)
+    c.strokeStyle=pink;c.lineWidth=14;c.strokeRect(0,0,W,H)
+  }
+  // Only decorative sparks are sampled. All enclosed entities were hit.
+  const targets=hurt?[f.at]:f.caught
+  const stride=Math.max(1,Math.ceil(targets.length/10))
+  for(let j=0;j<targets.length;j+=stride){
+    const p=targets[j]
+    c.save()
+    c.translate(p.x,p.y)
+    c.globalAlpha=1-u
+    c.beginPath();c.arc(0,0,15+40*u,0,tau);line(hurt?pink:aqua,3*(1-u))
+    for(let i=0;i<16;i++){
+      c.rotate(2.4)
+      c.fillStyle=i%2?pink:'#fff3ad'
+      c.fillRect(10+(1-(1-u)**3)*(18+(i*13)%41),0,9*(1-u),3)
+    }
+    c.restore()
+  }
+  c.globalAlpha=Math.min(1,2*(1-u))
+  const p=hurt?f.at:f.poly[0]
+  const msg=hurt?'−1 ♥':f.caught.length?'+'+f.caught.length+(f.heal?'  +1 ♥':''):'空圈'
+  c.font='bold 19px "Microsoft YaHei",sans-serif'
+  c.textAlign='center'
+  const ink=hurt?'#ff8796':f.caught.length?aqua:'#c2d4ef'
+  const w=c.measureText(msg).width+28
+  const x=Math.max(w/2+10,Math.min(W-w/2-10,p.x))
+  const y=p.y<125?p.y+49+28*u:p.y-45-30*u
+  c.beginPath()
+  c.roundRect(x-w/2,y-18,w,34,12)
+  c.fillStyle='#05162bea';c.fill()
+  line(ink,1.2)
+  c.fillStyle=ink
+  c.fillText(msg,x,y+6)
+  c.restore()
+}
+
+const violet='#c2a1ff', ice='#68e4ff', orange='#ffb96e'
+function circle(p,r,color,width=2){
+  c.beginPath();c.arc(p.x,p.y,r,0,tau);line(color,width)
+}
+function tacticalLayer(g,t){
+  c.save()
+  if(g.style==='mirror'){
+    // Only draw the mirrored suffix that can actually close.
+    let left=MIRROR
+    const ghost=reflect(g.ship,g.axis)
+    c.beginPath();c.moveTo(ghost.x,ghost.y)
+    for(let i=g.path.length-2;i>=0;i--){
+      const a=reflect(g.path[i+1],g.axis), b=reflect(g.path[i],g.axis)
+      const d=Math.hypot(b.x-a.x,b.y-a.y)
+      const k=Math.min(1,left/(d||1))
+      c.lineTo(a.x+(b.x-a.x)*k,a.y+(b.y-a.y)*k)
+      left-=d
+      if(left<=0)break
+    }
+    c.setLineDash([8,6])
+    line('#bfa0ffcc',3)
+    c.setLineDash([])
+    c.save()
+    c.translate(ghost.x,ghost.y)
+    c.scale(g.axis===1?1:-1,g.axis===0?1:-1)
+    c.rotate(g.angle)
+    halo(0,0,26,'#af6dff77')
+    shape('#c2a1ff40',16,0,-11,-11,-7,0,-11,11)
+    line(violet,1.8)
+    c.restore()
+  }
+  if(g.anchor){
+    const a=g.anchor
+    c.setLineDash([4,6])
+    trace([a,g.ship]);line(ice,2)
+    c.setLineDash([])
+    halo(a.x,a.y,25,'#56e3ff80')
+    circle(a,13,ice)
+    disk(a.x,a.y,5,ice)
+  }
+  if(g.beacon){
+    const a=g.beacon
+    halo(a.x,a.y,90,'#ffbb5036')
+    c.setLineDash([5,9])
+    circle(a,SIGNAL,'#ffb96e80',1.4)
+    c.setLineDash([])
+    if(g.enemies.length<64)for(const e of g.enemies){
+      if(e.age<0 || Math.hypot(e.x-a.x,e.y-a.y)>SIGNAL)continue
+      trace([e,a]);line('#ffbb6540',1.3)
+    }
+    const u=(t*1.5)%1
+    c.globalAlpha=1-u
+    circle(a,15+u*62,orange)
+    c.globalAlpha=1
+    disk(a.x,a.y,17,'#3d2d21')
+    c.beginPath()
+    c.arc(a.x,a.y,17,-tau/4,tau*((a.until-g.time)/LURE_TIME-.25))
+    line(orange,3)
+    shape(orange,a.x-8,a.y,a.x,a.y-10,a.x+8,a.y,a.x,a.y+10)
+  }
+  c.restore()
+}
+
+function draw(g,t){
+  invalid=false
+  c.resetTransform()
+  c.drawImage(bg,0,0)
+  c.scale(canvas.width/W,canvas.height/H)
+  for(let i=0;i<35;i++){
+    const x=(87.234*i+25)%W,y=(i*189.58+H-(t*6)%H)%H
+    c.globalAlpha=.46+.4*Math.sin(i+t*2)
+    disk(x,y,1.4,'#81d6ff')
+  }
+  c.globalAlpha=1
+  const cached=g.enemies.length>=64
+  if(cached){
+    prepareSprites()
+    drawEnemies(g,true,t)
+    // Keep all tactical cues in front of dense, overlapping sprites.
+    c.fillStyle=compact?'#060c2245':'#060c228a'
+    c.fillRect(0,0,W,H)
+    circle(g.ship,22,'#e7ffffab',1.5)
+  }
+  tacticalLayer(g,t)
+  trail(g,t)
+  if(g.phase==='ready'){
+    c.save();c.translate(g.ship.x,g.ship.y)
+    for(let i=0;i<3;i++){
+      const y=32+i*17
+      c.globalAlpha=.6+.4*Math.cos(t*5-i*1.55)
+      shape(aqua,-9,y,0,y+5,9,y,9,y+5,0,y+11,-9,y+5)
+    }
+    c.restore()
+  }
+  if(!cached)drawEnemies(g,false,t)
+  for(const f of g.effects)effect(f)
+  ship(g,t)
+}
+function drawEnemies(g,cached,t){
+  for(const e of g.enemies){
+    if(cached && e.age>=0)sprite(e,t)
+    else alien(e,t)
+  }
+}
+return {needsDraw,compactView,draw}
+})();
+modules["swarm.mjs"]=(()=>{
+// Shared by the playable #swarm entry and both sides of the benchmark.
+// Keep the five starting pursuers. All reinforcements are active on tick one.
+const COUNT=3000
+function populate(g,random,cluster=false){
+  while(g.enemies.length<COUNT){
+    const x=cluster?260+440*random():18+924*random()
+    const y=cluster?145+250*random():18+504*random()
+    g.enemies.push({x,y,speed:41+15*random(),age:0})
+  }
+  g.goal=1000
+  g.protection=2.5
+  g.shield=g.protection
+  g.healAt=120
+  return g
+}
+return {COUNT,populate}
+})();
+modules["main.mjs"]=(()=>{
+const {random,resetSeed,replayTick,cancelReplay}=modules["input.mjs"]
+const {initial,step,DT,W,H,SPEED,TRACK,LIFE,trackLength,choose,activate}=modules["game.mjs"]
+const {showTactics,refreshAction}=modules["tactics.mjs"]
+const {draw,compactView,needsDraw}=modules["draw.mjs"]
+const {populate,COUNT}=modules["swarm.mjs"]
+
+const $=s=>document.querySelector(s)
+const canvas=$('canvas')
+const held=new Set()
+const directions=['ArrowRight','ArrowLeft','ArrowDown','ArrowUp','KeyD','KeyA','KeyS','KeyW']
+const pad=n=>String(n).padStart(2,'0')
+const time=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t%60))
+let dirty=true
+const swarm=location.hash==='#swarm'
+document.body.classList.toggle('swarm',swarm)
+const sizeButton=$('#size')
+sizeButton.hidden=!swarm
+function setCompact(value){
+  compactView(value)
+  dirty=true
+  sizeButton.setAttribute('aria-pressed',String(value))
+  sizeButton.textContent=value?'切换原尺寸':'切换小图标'
+}
+setCompact(swarm)
+sizeButton.onclick=()=>setCompact(sizeButton.getAttribute('aria-pressed')!=='true')
+const startGame=()=>swarm?populate(initial(),random):initial()
+let game=startGame(), seed=42, target, pointer, guided=false
+$('#mode').textContent=swarm?'返回常规场':'挑战 '+COUNT+' 敌群'
+$('#mode').onclick=()=>{
+  location.hash=swarm?'':'swarm'
+}
+window.addEventListener('hashchange',()=>location.reload())
+let sound=true, audio
+let last=performance.now(), acc=0, visual=0
+
+$('#bar').innerHTML='<i></i>'.repeat(18)
+$('#hearts').innerHTML='<svg viewBox="0 0 13 12"><path d="M2 1h3v1h1v1h1V2h1V1h3v1h1v1h1v4h-2v2H9v1H8v1H7v1H6v-1H5v-1H4V9H2V7H0V3h1V2h1Z"/></svg>'.repeat(LIFE)
+
+function unlock(){
+  if(!sound || !window.AudioContext || !navigator.userActivation.hasBeenActive)return
+  audio??=new AudioContext()
+  if(audio.state==='suspended')audio.resume()
+}
+function tone(freq,end,duration,type='sine',delay=0){
+  if(!sound || !audio)return
+  const o=audio.createOscillator(), gain=audio.createGain(), t=audio.currentTime+delay
+  o.type=type
+  o.frequency.setValueAtTime(freq,t)
+  o.frequency.exponentialRampToValueAtTime(end,t+duration)
+  gain.gain.setValueAtTime(.0001,t)
+  gain.gain.exponentialRampToValueAtTime(.09,t+.009)
+  gain.gain.exponentialRampToValueAtTime(.0001,t+duration)
+  o.connect(gain).connect(audio.destination)
+  o.onended=()=>{o.disconnect();gain.disconnect()}
+  o.start(t);o.stop(t+duration)
+}
+function sync(){
+  dirty=true
+  updateMeter()
+  showTactics(game)
+  $('#goal').textContent=game.goal
+  const {phase,hp,score}=game
+  const paused=phase==='paused', over=phase==='won'||phase==='lost'
+  $('#timer').textContent=time(game.time)
+  $('#score').textContent=pad(score)
+  Array.from($('#bar').children).forEach((e,i)=>e.classList.toggle('on',i<Math.floor(18*score/game.goal)))
+  Array.from($('#hearts').children).forEach((e,i)=>e.classList.toggle('off',i>=hp))
+  $('#hearts').ariaLabel=hp+' 颗心'
+  $('#tip').hidden=phase!=='ready'
+  $('#mode').hidden=phase==='running'
+  $('#population').textContent=swarm?'场上 '+game.enemies.length:''
+  $('#status').textContent={ready:'等待出击',running:'作战中',paused:'已暂停',won:'已完成',lost:'已结束'}[phase]
+  $('#pause span').textContent=paused?'继续':'暂停'
+  $('#pauseIcon').setAttribute('d',paused?'M6 5 18 12 6 19Z':'M8 5v14m8-14v14')
+  $('#pause').disabled=over
+  $('#cover').classList.toggle('ending',over)
+  $('#cover').hidden=!paused&&!over
+  if(paused||over){
+    $('#result').textContent=paused?'PAUSED':phase==='won'?'MISSION COMPLETE':'GAME OVER'
+    $('h2').textContent=paused?'游戏暂停':phase==='won'?'清除成功':'飞船坠毁'
+    $('#cover p').textContent='清除 '+score+' / '+game.goal+'　·　单圈最佳 '+game.best+'　·　'+time(game.time)
+    $('#advice').textContent=paused?
+      (score && !game.style?'此时可选战术，按数字 1、2 或 3。':(swarm?'蓝色护盾消失前尽量绕开敌群，向内切回光轨。':'虚线圈是增援预警，敌人现身后才能围击。')):
+      phase==='lost'?'趁护盾亮起绕到敌人背后，一圈清除 '+game.healAt+' 个可回一颗心。':
+      (swarm?'敌群突破成功':'还可以试试 3000 敌群挑战')
+    $('#again').textContent=paused?'继续游戏  [P]':'再来一局  [R]'
+  }
+}
+function clear(){
+  held.clear()
+  if(pointer!=null && canvas.hasPointerCapture(pointer))canvas.releasePointerCapture(pointer)
+  target=pointer=null
+  guided=false
+}
+function restart(){
+  clear()
+  resetSeed(seed)
+  game=startGame()
+  visual=0
+  sync()
+}
+const options=[...document.querySelectorAll('#offers button')]
+function selectStyle(style){
+  if(choose(game,style)){
+    tone(660,990,.23)
+    if(game.phase==='paused')sync()
+    else showTactics(game)
+  }
+}
+for(const btn of options)btn.onclick=()=>selectStyle(btn.dataset.style)
+function use(){
+  if(activate(game)){
+    tone(560,830,.13)
+    showTactics(game)
+  }
+}
+$('#use').onclick=use
+function pause(){
+  if(game.phase==='paused') game.phase=game.previous
+  else if(['ready','running'].includes(game.phase)){
+    game.previous=game.phase
+    game.phase='paused'
+  }
+  clear()
+  sync()
+}
+window.addEventListener('replaystart',e=>{
+  seed=e.detail>>>0
+  restart()
+  last=performance.now()
+  acc=0
+})
+window.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||e.isComposing)return
+  if(e.code==='Space' && e.target instanceof HTMLButtonElement && game.phase!=='running')return
+  const choice=['Digit1','Digit2','Digit3'].indexOf(e.code)
+  if(choice<0 && !directions.includes(e.code)&&!['Space','KeyP','KeyR','Escape'].includes(e.code))return
+  e.preventDefault()
+  if(e.repeat)return
+  unlock()
+  if(e.isTrusted && directions.includes(e.code) && pointer!=null){
+    if(canvas.hasPointerCapture(pointer))canvas.releasePointerCapture(pointer)
+    target=pointer=null
+  }
+  if(choice>=0)selectStyle(options[choice].dataset.style)
+  else if(e.code==='Space')use()
+  else if(e.code==='KeyR'){if(e.isTrusted)cancelReplay();restart()}
+  else if(e.code==='KeyP'||e.code==='Escape')pause()
+  else if(['ready','running'].includes(game.phase)){
+    guided=false
+    target=null
+    held.add(e.code)
+  }
+})
+window.addEventListener('keyup',e=>held.delete(e.code))
+window.addEventListener('blur',()=>{
+  if(game.phase==='running')pause()
+  else clear()
+})
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden && game.phase==='running')pause()
+  last=performance.now()
+})
+$('#pause').onclick=pause
+$('#restart').onclick=()=>{cancelReplay();restart()}
+$('#again').onclick=()=>game.phase==='paused'?pause():$('#restart').click()
+$('#audio').onclick=()=>{
+  sound=!sound
+  $('#audio').setAttribute('aria-pressed',sound)
+  unlock()
+  tone(560,800,.15)
+}
+$('#tip').onclick=()=>{
+  unlock()
+  guided=true
+}
+function aim(e){
+  const r=canvas.getBoundingClientRect()
+  target={x:(e.clientX-r.left)/r.width*W,y:(e.clientY-r.top)/r.height*H}
+}
+canvas.onpointerdown=e=>{
+  if(e.button!==0 || pointer!=null || !['ready','running'].includes(game.phase))return
+  held.clear()
+  unlock()
+  guided=false
+  pointer=e.pointerId
+  canvas.setPointerCapture(pointer)
+  aim(e)
+}
+canvas.onpointermove=e=>{if(pointer===e.pointerId)aim(e)}
+function stopPointer(e){
+  if(pointer===e.pointerId)pointer=target=null
+}
+canvas.onlostpointercapture=canvas.onpointerup=canvas.onpointercancel=stopPointer
+
+function update(){
+  replayTick(DT)
+  if(game.phase!=='ready' && game.phase!=='running')return
+  visual+=DT
+  const has=i=>Number(held.has(directions[i])||held.has(directions[i+4]))
+  let x=has(0)-has(1),y=has(2)-has(3)
+  if(target){
+    x=(target.x-game.ship.x)/(SPEED*DT)
+    y=(target.y-game.ship.y)/(SPEED*DT)
+  }else if(guided){
+    if(game.ship.y<367)y=1
+    else guided=false
+  }
+  const {hp,score,phase,time:before}=game
+  step(game,x,y,random)
+  const loop=game.effects.at(-1)
+  const closed=loop?.age===0 && loop.type==='loop'
+  if(closed && score===game.score)showTactics(game)
+  if(hp>game.hp)tone(190,38,.34,'sawtooth')
+  if(score!==game.score){
+    tone(470,780,.18)
+    tone(790,1175,.25,'sine',.09)
+  }else if(closed)tone(310,220,.14)
+  if(phase!==game.phase || hp!==game.hp || score!==game.score){
+    if(game.phase==='won') [660,880,1320].forEach((n,i)=>tone(n,n,.32,'triangle',.22+i*.13))
+    if(game.phase==='lost')tone(155,45,.7,'triangle',.23)
+    sync()
+  }else if(Math.floor(before)!==Math.floor(game.time))$('#timer').textContent=time(game.time)
+}
+const meter=$('#track')
+function updateMeter(){
+  meter.hidden=game.phase!=='running'
+  if(meter.hidden)return
+  const left=Math.max(0,TRACK-trackLength(game.path))
+  const percent=left<1e-6?0:Math.ceil(left/TRACK*100)
+  const label=!percent?'起点回收中':'光轨余量'
+  if(meter.dataset.label!==label || Number(meter.dataset.percent)!==percent){
+    meter.dataset.label=label
+    meter.dataset.percent=percent
+    meter.firstElementChild.textContent=label
+    meter.lastElementChild.textContent=percent+'%'
+    meter.style.setProperty('--left',percent+'%')
+    meter.classList.toggle('low',percent<=20)
+  }
+  const near=p=>p.y<62 && Math.abs(p.x-W/2)<156
+  meter.style.opacity=near(game.ship)||(!swarm && game.enemies.some(near))?.22:1
+}
+function frame(now){
+  acc+=Math.min(.25,Math.max(0,(now-last)/1000))
+  last=now
+  while(acc>=DT){
+    update()
+    acc-=DT
+  }
+  if(!dirty && !needsDraw() && game.phase!=='ready' && game.phase!=='running'){
+    requestAnimationFrame(frame)
+    return
+  }
+  dirty=false
+  const shield=$('#shield')
+  const protectedNow=game.shield>0 && game.phase==='running'
+  if(shield.hidden===protectedNow)shield.hidden=!protectedNow
+  if(protectedNow){
+    const text='护盾 '+(Math.ceil(game.shield*10)/10).toFixed(1)+' s'
+    if(shield.textContent!==text)shield.textContent=text
+  }
+  if(game.phase==='running')refreshAction(game)
+  const near=x=>game.ship.y<62 && Math.abs(game.ship.x-x)<75 ||
+    (!swarm && game.enemies.some(p=>p.y<62 && Math.abs(p.x-x)<75))
+  $('.clock').style.opacity=near(54)?.18:1
+  if($('#status').hidden!==protectedNow)$('#status').hidden=protectedNow
+  $('#status').style.opacity=near(W-54)?.18:1
+  shield.style.opacity=near(W-54)?.18:1
+  updateMeter()
+  draw(game,visual)
+  requestAnimationFrame(frame)
+}
+sync()
+requestAnimationFrame(frame)
+return {}
+})();
+</script></body></html>

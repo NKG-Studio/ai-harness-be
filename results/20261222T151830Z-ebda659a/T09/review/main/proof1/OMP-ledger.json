@@ -1,0 +1,534 @@
+{
+  "id": "OMP",
+  "results": [
+    {
+      "name": "1a private/old.json: 117,5+1,47; deterministic v1 and 20 v2 cycles",
+      "pass": true,
+      "evidence": {
+        "potion": 117,
+        "bag": 5,
+        "worn": "i18",
+        "gold": 47,
+        "swords": [
+          {
+            "uid": "i13",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "破甲",
+                "value": 10
+              }
+            ]
+          },
+          {
+            "uid": "i14",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "破甲",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "uid": "i15",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "攻击",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "uid": "i16",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "攻击",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "uid": "i17",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "破甲",
+                "value": 4
+              }
+            ]
+          },
+          {
+            "uid": "i18",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "攻击",
+                "value": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "1b sell 201; 5 total,52; exact remaining records, 20 reloads",
+      "pass": true,
+      "evidence": {
+        "potion": 117,
+        "bag": 4,
+        "worn": "i18",
+        "gold": 52,
+        "swords": [
+          {
+            "uid": "i14",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "破甲",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "uid": "i15",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "攻击",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "uid": "i16",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "攻击",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "uid": "i17",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "破甲",
+                "value": 4
+              }
+            ]
+          },
+          {
+            "uid": "i18",
+            "id": 201,
+            "boundTo": null,
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "攻击",
+                "value": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "1c old calls, missing counts, quest threshold,跨堆、空槽与余额",
+      "pass": true,
+      "evidence": [
+        {
+          "reason": "符合条件的背包数量不足",
+          "unchanged": true
+        },
+        {
+          "reason": "gold",
+          "unchanged": true
+        },
+        {
+          "reason": "未知物品配置",
+          "unchanged": true
+        },
+        {
+          "reason": "符合条件的背包数量不足",
+          "unchanged": true
+        },
+        {
+          "reason": "背包中没有可穿戴的武器",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "name": "2a two new rolls; selected equip, remove and exact sale",
+      "pass": true,
+      "evidence": {
+        "a": {
+          "uid": "i1",
+          "id": 201,
+          "boundTo": null,
+          "expiresAt": null,
+          "qty": 1,
+          "affixes": [
+            {
+              "stat": "攻击",
+              "value": 2
+            }
+          ]
+        },
+        "b": {
+          "uid": "i2",
+          "id": 201,
+          "boundTo": null,
+          "expiresAt": null,
+          "qty": 1,
+          "affixes": [
+            {
+              "stat": "破甲",
+              "value": 10
+            }
+          ]
+        },
+        "calls": 4
+      }
+    },
+    {
+      "name": "2b 10/5 caps, auto-fill, split, partial/full merge, incompatible targets",
+      "pass": true,
+      "evidence": {
+        "items": [
+          {
+            "uid": "i1",
+            "id": 101,
+            "boundTo": "hero",
+            "expiresAt": 4000000000000,
+            "qty": 10
+          },
+          {
+            "uid": "i2",
+            "id": 101,
+            "boundTo": "hero",
+            "expiresAt": 4000000000000,
+            "qty": 3
+          },
+          {
+            "uid": "i3",
+            "id": 102,
+            "boundTo": "hero",
+            "expiresAt": 4000000000000,
+            "qty": 5
+          },
+          {
+            "uid": "i4",
+            "id": 102,
+            "boundTo": "hero",
+            "expiresAt": 4000000000000,
+            "qty": 1
+          },
+          {
+            "uid": "i5",
+            "id": 101,
+            "boundTo": "other",
+            "expiresAt": 4000000000000,
+            "qty": 1
+          },
+          {
+            "uid": "i6",
+            "id": 101,
+            "boundTo": "hero",
+            "expiresAt": 4000000000001,
+            "qty": 1
+          }
+        ],
+        "blocked": [
+          {
+            "reason": "来源不足或合并后超过堆叠上限",
+            "unchanged": true
+          },
+          {
+            "reason": "只能合并同款、同绑定、同期限的不同药水堆",
+            "unchanged": true
+          },
+          {
+            "reason": "只能合并同款、同绑定、同期限的不同药水堆",
+            "unchanged": true
+          },
+          {
+            "reason": "只能合并同款、同绑定、同期限的不同药水堆",
+            "unchanged": true
+          },
+          {
+            "reason": "只能合并同款、同绑定、同期限的不同药水堆",
+            "unchanged": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "2c private mixed sale and mixed use; late invalid lines with occupied slot",
+      "pass": true,
+      "evidence": {
+        "blocked": {
+          "bound": {
+            "reason": "所选物品不满足操作条件",
+            "unchanged": true
+          },
+          "expired": {
+            "reason": "所选物品不满足操作条件",
+            "unchanged": true
+          },
+          "foreign": {
+            "reason": "所选物品不满足操作条件",
+            "unchanged": true
+          },
+          "worn": {
+            "reason": "物品已移出背包",
+            "unchanged": true
+          },
+          "weapon": {
+            "reason": "所选物品不满足操作条件",
+            "unchanged": true
+          }
+        },
+        "additionalRejections": 18,
+        "after": {
+          "potion": 119,
+          "bag": 6,
+          "worn": "i18",
+          "gold": 47,
+          "swords": [
+            {
+              "uid": "i13",
+              "id": 201,
+              "boundTo": null,
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "破甲",
+                  "value": 10
+                }
+              ]
+            },
+            {
+              "uid": "i14",
+              "id": 201,
+              "boundTo": null,
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "破甲",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "uid": "i15",
+              "id": 201,
+              "boundTo": null,
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "攻击",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "uid": "i16",
+              "id": 201,
+              "boundTo": null,
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "攻击",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "uid": "i17",
+              "id": 201,
+              "boundTo": null,
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "破甲",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "uid": "i19",
+              "id": 201,
+              "boundTo": "hero",
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "暴击",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "uid": "i18",
+              "id": 201,
+              "boundTo": null,
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "攻击",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "2d exact expiry, foreign and self binding, successful multi-stack use and sale",
+      "pass": true,
+      "evidence": {
+        "denied": [
+          {
+            "reason": "武器已过期或绑定了其他角色",
+            "unchanged": true
+          },
+          {
+            "reason": "武器已过期或绑定了其他角色",
+            "unchanged": true
+          },
+          {
+            "reason": "所选物品不满足操作条件",
+            "unchanged": true
+          },
+          {
+            "reason": "所选物品不满足操作条件",
+            "unchanged": true
+          },
+          {
+            "reason": "拆分后原堆至少保留一件",
+            "unchanged": true
+          },
+          {
+            "reason": "只能合并同款、同绑定、同期限的不同药水堆",
+            "unchanged": true
+          }
+        ],
+        "s": {
+          "version": 2,
+          "gold": 120,
+          "characterId": "hero",
+          "nextUid": 7,
+          "items": [
+            {
+              "uid": "i2",
+              "id": 201,
+              "boundTo": "other",
+              "expiresAt": null,
+              "qty": 1,
+              "affixes": [
+                {
+                  "stat": "暴击",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "uid": "i5",
+              "id": 102,
+              "boundTo": "hero",
+              "expiresAt": null,
+              "qty": 1
+            },
+            {
+              "uid": "i6",
+              "id": 101,
+              "boundTo": null,
+              "expiresAt": null,
+              "qty": 2
+            }
+          ],
+          "weapon": {
+            "uid": "i3",
+            "id": 201,
+            "boundTo": "hero",
+            "expiresAt": null,
+            "qty": 1,
+            "affixes": [
+              {
+                "stat": "攻击",
+                "value": 2
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "2e eligible legacy selection, physical count vs documented task",
+      "pass": true,
+      "evidence": {
+        "ownedBeforeSale": 4,
+        "usable": 0,
+        "readyBeforeSale": false
+      }
+    },
+    {
+      "name": "3a corrupt v2 and overflow rejected",
+      "pass": true,
+      "evidence": {
+        "reason": "金币超出范围",
+        "unchanged": true
+      }
+    }
+  ],
+  "optionalProbe": {
+    "input": "v2 worn weapon.boundTo=other, characterId=hero",
+    "foreign": {
+      "rejected": "穿戴栏无效"
+    }
+  }
+}

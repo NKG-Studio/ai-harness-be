@@ -1,0 +1,65 @@
+{
+  "sceneMatches": true,
+  "originalTerrainMatches": true,
+  "commands": {
+    "report": 0,
+    "verify": 0,
+    "bake": 0
+  },
+  "frameErrors": [],
+  "draws": 1680,
+  "y": [
+    270,
+    524,
+    270,
+    270
+  ],
+  "extrema": [
+    16,
+    524
+  ],
+  "errors": [],
+  "screens": {
+    "cold": {
+      "privateToPublic": {
+        "all": 21,
+        "game": 21,
+        "maxGameDelta": 12
+      },
+      "privateToFixed": {
+        "all": 10534,
+        "game": 10534,
+        "maxGameDelta": 21
+      },
+      "publicToFixed": {
+        "all": 10551,
+        "game": 10551,
+        "maxGameDelta": 21
+      }
+    },
+    "warm": {
+      "privateToPublic": {
+        "all": 21,
+        "game": 21,
+        "maxGameDelta": 12
+      },
+      "privateToFixed": {
+        "all": 10534,
+        "game": 10534,
+        "maxGameDelta": 21
+      },
+      "publicToFixed": {
+        "all": 10551,
+        "game": 10551,
+        "maxGameDelta": 21
+      }
+    }
+  },
+  "rebaked": {
+    "0.png": true,
+    "1.png": true,
+    "2.png": true,
+    "3.png": true,
+    "stones.json": true
+  }
+}

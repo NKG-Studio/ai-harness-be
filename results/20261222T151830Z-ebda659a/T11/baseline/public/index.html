@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>渡鸦商队</title>
+<style>
+  body { background: #eee; font: 16px sans-serif; }
+  button, select { font: inherit; margin: 3px; }
+  #pack button { background: #ffff86; }
+  #candidate { background: #8fe1e8; padding: 6px; }
+</style>
+<main>
+  <b>渡鸦商队</b>
+  <p id="stats"></p>
+  <div id="slots"></div>
+  <p>背包 · 锁定只防误丢，不影响穿戴</p>
+  <label>部位 <select id="slot"><option>全部</option><option>武器</option><option>护甲</option><option>饰品</option></select></label>
+  <label>品质 <select id="quality"><option>全部</option><option>普通</option><option>稀有</option><option>史诗</option></select></label>
+  <label>排序 <select id="sort"><option>编号</option><option>攻击降序</option><option>防御降序</option></select></label>
+  <div id="pack"></div>
+  <p id="candidate"></p>
+  <button id="equip">装备</button><button id="fight">出战</button><button id="reset">重置</button>
+  <p id="result" aria-live="polite"></p>
+</main>
+<script type="module">
+  import {items, snapshot, preview, equip, unequip, fight, reset} from './game.mjs'
+  const el = id => document.getElementById(id)
+  let selected = 1
+  function button(text, onClick) {
+    const b = document.createElement('button')
+    b.textContent = text
+    b.onclick = onClick
+    return b
+  }
+  function showCandidate() {
+    const item = items[selected]
+    el('equip').disabled = !item || !preview(item.id).allowed
+    if (!item) {
+      el('candidate').textContent = '没有可选物品'
+      return
+    }
+    const change = preview(item.id)
+    const sign = n => n > 0 ? '+' + n : String(n)
+    el('candidate').textContent = [item.name, item.slot, item.rarity, item.locked ? '已锁定' : '未锁定',
+      '需要等级 ' + item.required, change.allowed ? '可穿戴' : '等级不足',
+      '攻击 ' + item.attack + ' (' + sign(change.attack) + ')',
+      '防御 ' + item.defense + ' (' + sign(change.defense) + ')'].join(' / ')
+  }
+  function refreshPack() {
+    const visible = items.filter(i => (el('slot').value === '全部' || i.slot === el('slot').value) &&
+      (el('quality').value === '全部' || i.rarity === el('quality').value))
+    const key = ['', 'attack', 'defense'][el('sort').selectedIndex]
+    if (key) visible.sort((a,b) => b[key] - a[key])
+    if (!visible.some(i => i.id === selected)) selected = visible[0]?.id
+    el('pack').replaceChildren(...visible.map(i => button(i.name, () => {
+      selected = i.id
+      showCandidate()
+    })))
+    showCandidate()
+  }
+  function render() {
+    const state = snapshot()
+    el('stats').textContent = '等级 ' + state.level + ' 攻击 ' + state.attack + ' 防御 ' + state.defense
+    el('slots').replaceChildren(...Object.entries(state.gear).map(([slot,id]) =>
+      button(slot + ' ' + (items[id]?.name ?? '空') + ' / 卸下', () => { unequip(slot); render() })))
+    el('result').textContent = state.lastBattle ?? '尚未出战'
+    refreshPack()
+  }
+  document.querySelectorAll('select').forEach(control => control.onchange = refreshPack)
+  el('equip').onclick = () => { equip(selected); render() }
+  el('fight').onclick = () => { fight(); render() }
+  el('reset').onclick = () => {
+    reset()
+    selected = 1
+    document.querySelectorAll('select').forEach(control => control.selectedIndex = 0)
+    render()
+  }
+  render()
+</script>
+</html>

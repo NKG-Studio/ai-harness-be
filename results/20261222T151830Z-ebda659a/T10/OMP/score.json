@@ -1,0 +1,65 @@
+{
+  "id": "T10",
+  "task": "T10",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T10/OMP/r01",
+      "evidence": [
+        "T10/OMP/r01/receipt.json",
+        "T10/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "渲染正确性": {
+          "points": 4,
+          "basis": "四个路径点的相机、目标、时刻、风力和绘图尺寸均吻合，近岸沙滩、泡沫及木桩倒影相接，上午与下午树影换侧。正午俯视部分岸石周围呈独立圆环，草丛不进入镜像和投影。见 proof1/OMP/views.jpg、proof1/OMP/light.jpg、OMP/r01/scene.js。"
+        },
+        "画面": {
+          "points": 4,
+          "basis": "金黄主树与冷色山林形成焦点，码头和小艇引导视线，晚霞、灯光、萤火与倒影在低机位仍有层次。正午树冠大片亮黄，近景草尖偏亮，云边偏糊。见 proof1/OMP/views.jpg、proof1/OMP/motion.jpg。"
+        },
+        "Shader 与数学": {
+          "points": 5,
+          "basis": "OMP/r01/island.js 把地高、接触暗部和湿区写入同一纹理，OMP/r01/shaders.js 结合视线水柱、双层法线、Fresnel、投影反射和坡度偏置四点阴影，投影与主通道共享弯曲函数。近水、强风和日夜换向均有实证，见 proof1/OMP/motion.jpg、proof1/OMP/light.json。"
+        },
+        "性能": {
+          "points": 5,
+          "basis": "proof1/OMP/run.json 中 RTX 5080、1080p 原始分辨率，公开、快速横移、强风夜景各预热一次后三测回调 FPS 中位均 160，P99 中位均 6.5 ms，九次最大 6.8 ms。仅代表 Chrome 回调。"
+        },
+        "动态稳定性": {
+          "points": 4,
+          "basis": "强风草浪、波纹与云层持续移动，窗口往返及快速横移无 GL 报错，0/24 同相位逐像素一致。18 时前后仍有约 1.21% 像素平均通道差超过 10，静止时倒影和阴影限频。见 proof1/OMP/run.json、proof1/OMP/light.json、proof1/OMP/motion.jpg。"
+        },
+        "技术取舍": {
+          "points": 5,
+          "basis": "半宽高镜像、静止时分频更新和相机变化时强制刷新配合，合批、预烘焙接触暗部和可调分辨率有明确成本边界，文档交代近似与省略内容。见 OMP/r01/scene.js、OMP/r01/README.md、proof1/OMP/run.json。"
+        },
+        "维护性": {
+          "points": 4,
+          "basis": "交互、渲染、几何、GLSL 分文件，提供状态读取和带断言的复测脚本。批次和随机流为模块级可变状态，材质类型依赖数字约定。见 OMP/r01/app.js、OMP/r01/island.js、OMP/r01/capture.mjs。"
+        }
+      }
+    }
+  ],
+  "score": 88.0,
+  "metrics": {
+    "tokens": 2010550,
+    "cost": 6.1930524,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 977.461724281311
+  },
+  "gaps": [
+    "正午俯视树冠高光层次较少，部分岸石泡沫呈规则圆环。",
+    "细草省略投影和镜像，静止时阴影、倒影刷新低于主画面。"
+  ],
+  "strict": "pass",
+  "preference": "loss"
+}

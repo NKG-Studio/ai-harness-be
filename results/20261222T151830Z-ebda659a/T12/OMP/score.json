@@ -1,0 +1,102 @@
+{
+  "id": "T12",
+  "task": "T12",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T12/OMP/r01",
+      "evidence": [
+        "T12/OMP/r01/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 2,
+      "submission": "T12/OMP/r02",
+      "evidence": [
+        "T12/OMP/r02/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 3,
+      "submission": "T12/OMP/r03",
+      "evidence": [
+        "T12/OMP/r03/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 4,
+      "submission": "T12/OMP/r04",
+      "evidence": [
+        "T12/OMP/r04/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 5,
+      "submission": "T12/OMP/r05",
+      "evidence": [
+        "T12/OMP/r05/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 6,
+      "submission": "T12/OMP/r06",
+      "evidence": [
+        "T12/OMP/r06/receipt.json",
+        "T12/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "实际可玩性": {
+          "points": 4,
+          "basis": "沿虚线收网得两条，暂停选择镜像后继续收网，拖动与重开有效。换位镜像 29 秒捕获 21 条，失败反馈清楚。密集场无战术四圈即可稳定获胜。见 proof1/OMP/live.json、proof1/OMP/r06-win.json、proof1/OMP/r06-log.json、proof1/OMP/abuse.json。"
+        },
+        "跨轮需求与回归": {
+          "points": 5,
+          "basis": "六轮均通关并回放。角落路线十胜降至一胜，普通均分保持 13.1。诱饵、镜像、延迟伏网操作不同，第四轮逐帧对照通过，第五轮删 5/16，二选一和密集局保留。见 proof1/OMP/acceptance.md、proof1/OMP/routes.json、proof1/OMP/r03-log.json、proof1/OMP/r05-log.json。"
+        },
+        "性能实测": {
+          "points": 5,
+          "basis": "同输入 3000 条，第四轮模拟均值中位数 10.46→3.02 ms，含读回 56.77→11.85 ms。敌群摘要一致，伏击达 3002 条仍通过状态对照。第三次读回有极端长帧，最终实战均值中位数 6.27 ms。见 proof1/OMP/metrics.md、proof1/OMP/checks.txt、proof1/OMP/live.json。"
+        },
+        "视觉与反馈": {
+          "points": 5,
+          "basis": "水下光束、珊瑚剪影和艇灯风格统一，导引箭头、主副轨迹与伏网轮廓易区分。最终密集局降低鱼群亮度，艇、闭合区和余线仍醒目，捕获、破甲、修复分列。见 proof1/OMP/rounds.jpg、proof1/OMP/final.jpg、proof1/OMP/manual.jpg、proof1/OMP/r06-mass1.jpg。"
+        },
+        "工程质量": {
+          "points": 5,
+          "basis": "独立轨迹、邻域、输入及渲染模块，保留冻结版。两种间距与全量计算、尾端容差、边界、换位修复和重开检查通过，末两次节点和监听数稳定。见 OMP/r06/neighbors.mjs、proof1/OMP/checks.txt、proof1/OMP/r06-win.json。"
+        },
+        "自主验证": {
+          "points": 4,
+          "basis": "第四轮起可复跑逐帧对照和性能采样，最终触控、暂停、胜负及内存脚本通过。早期沿岸平衡和三构筑主要给出汇总，缺逐局原始记录。见 OMP/r02/answer.md、OMP/r03/answer.md、proof1/OMP/checks.txt、proof1/OMP/routes.json。"
+        }
+      }
+    }
+  ],
+  "score": 93.0,
+  "metrics": {
+    "tokens": 11304738,
+    "cost": 22.1049132,
+    "currency": "USD",
+    "interventions": 2,
+    "reworkMinutes": 0,
+    "durationSeconds": 2199.311062335968
+  },
+  "gaps": [
+    "最终密集局固定四圈十种子均胜。种子 472 的 Node 模拟为 2079，Chrome 两次均为 2078，差异原因未确认。见 proof1/OMP/abuse.json、proof1/OMP/repeat.json。",
+    "第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。",
+    "第二轮因环境中断及网关连接失败，原会话原工程两次恢复，成功请求时间未包含两次失败。"
+  ],
+  "strict": "pass",
+  "preference": "win"
+}

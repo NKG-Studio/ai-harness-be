@@ -1,0 +1,2 @@
+L 对应 OMP，R 对应 Codex，数字对应轮次。每轮复制双方该轮目录至 work1/L1、work1/R1 或 work1/L2、work1/R2，再在工作目录按轮运行 ./runtime/node.exe proof1/check.cjs 1 和 ./runtime/node.exe proof1/wide.cjs 1（第二轮参数改为 2）。最后 ./runtime/node.exe proof1/audit.cjs 核对状态并生成 summary.txt。wide 图按左、右并排，上下为初始和装备吊坠。start 为刚加载的瞬时画面，稳定比较用 bow。
+Chrome，DPR 1。1280×720 鼠标、390×844 模拟触控、1920×1080 鼠标按 sequence.md 走完，原生下拉框用 selectOption。另在两个指定窗口用键盘及另一种指针输入复走重置、选弓、换装和出战。键盘只用正向 Tab 和 Enter，记录该路径按键数，不代表最短路径。仅偏好复评，无性能计时。

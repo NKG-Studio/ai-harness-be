@@ -1,0 +1,8 @@
+{
+  "order": [
+    "Codex",
+    "OMP"
+  ],
+  "choice": "left",
+  "reason": "两轮双方均完成指定流程，排序后仍选中吊坠，装备后攻防为 19/19，重置回到 16/13。偏好左侧的主要原因是战后可直接复核换装取舍。左侧保留匕首与长弓、攻击 +6、防御 −2、造成伤害 +12、受到伤害 +2，并同屏显示实战造成 44、受到 13。右侧战果也正确，但战后两栏都显示长弓，四项差值归零（proof1/01L1280-battle.png、proof1/01R1280-battle.png、proof1/02L390-battle.png、proof1/02R390-battle.png）。第二轮右侧的装订线和书签有手札感，窄屏还能同时看背包与比较。左侧用淡山、墨圈和独立贴纸区分选中物与比较区，纸面更清爽，长剑全名、锁定说明与可穿戴状态集中在同一张卡片上（proof1/02L1280-bow.png、proof1/02R1280-bow.png、proof1/02L390-sword.png、proof1/02R390-sword.png）。键盘按 Enter 选弓后，左侧桌面直接聚焦装备，窄屏再按两次 Tab 即可，右侧均需八次 Tab（proof1/02L1280.json、proof1/02R1280.json、proof1/02L390.json、proof1/02R390.json 的 keys）。"
+}

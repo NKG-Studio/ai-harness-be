@@ -1,0 +1,2798 @@
+{
+  "paths": {
+    "lap": [
+      [
+        "D",
+        1.5
+      ],
+      [
+        "L",
+        3.1
+      ],
+      [
+        "U",
+        2.5
+      ],
+      [
+        "R",
+        4.5
+      ],
+      [
+        "D",
+        2.5
+      ],
+      [
+        "L",
+        4.5
+      ],
+      [
+        "U",
+        2.5
+      ],
+      [
+        "R",
+        4.5
+      ],
+      [
+        "D",
+        2.5
+      ],
+      [
+        "L",
+        4.5
+      ]
+    ],
+    "corner": [
+      [
+        "D",
+        1.5
+      ],
+      [
+        "L",
+        3.1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ]
+    ],
+    "square": [
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ],
+      [
+        "R",
+        1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "L",
+        1
+      ],
+      [
+        "U",
+        1
+      ]
+    ],
+    "short": [
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ],
+      [
+        "R",
+        0.7
+      ],
+      [
+        "D",
+        0.7
+      ],
+      [
+        "L",
+        0.7
+      ],
+      [
+        "U",
+        0.7
+      ]
+    ]
+  },
+  "results": {
+    "L1": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "playing",
+          "score": 0,
+          "health": 2,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "playing",
+          "score": 0,
+          "health": 1,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "playing",
+          "score": 0,
+          "health": 1,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "playing",
+          "score": 0,
+          "health": 1,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "playing",
+          "score": 0,
+          "health": 1,
+          "warnings": 0
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 16,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "won",
+          "score": 20,
+          "health": 2,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 14,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "won",
+          "score": 25,
+          "health": 2,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 13,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "won",
+          "score": 20,
+          "health": 2,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 15,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "won",
+          "score": 20,
+          "health": 3,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "won",
+          "score": 20,
+          "health": 1,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        }
+      ]
+    },
+    "R1": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "won",
+          "score": 23,
+          "health": 3
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "won",
+          "score": 23,
+          "health": 2
+        },
+        {
+          "seed": 73,
+          "phase": "won",
+          "score": 23,
+          "health": 2
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "won",
+          "score": 23,
+          "health": 2
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "won",
+          "score": 23,
+          "health": 2
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 5,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 4,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 11,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 13,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 5,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        }
+      ]
+    },
+    "L2": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 4
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 11,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 8
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 101,
+          "phase": "won",
+          "score": 25,
+          "health": 2,
+          "warnings": 10
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 5
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "won",
+          "score": 20,
+          "health": 2,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 15,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "won",
+          "score": 20,
+          "health": 3,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "won",
+          "score": 20,
+          "health": 1,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        }
+      ]
+    },
+    "R2": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 42,
+          "phase": "running",
+          "score": 1,
+          "health": 3
+        },
+        {
+          "seed": 1,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        },
+        {
+          "seed": 7,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 1,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 101,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 256,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 999,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        },
+        {
+          "seed": 2026,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 5,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 4,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 11,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 13,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 5,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        }
+      ]
+    },
+    "L5": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 4
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 11,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 8
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 101,
+          "phase": "won",
+          "score": 25,
+          "health": 2,
+          "warnings": 10
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 5
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "won",
+          "score": 20,
+          "health": 2,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 15,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "won",
+          "score": 20,
+          "health": 3,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "won",
+          "score": 20,
+          "health": 1,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        }
+      ]
+    },
+    "R5": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 42,
+          "phase": "running",
+          "score": 1,
+          "health": 3
+        },
+        {
+          "seed": 1,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        },
+        {
+          "seed": 7,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 1,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 101,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 256,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 999,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        },
+        {
+          "seed": 2026,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 5,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 4,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 11,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 13,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 5,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        }
+      ]
+    },
+    "L6": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 4
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 0,
+          "health": 0,
+          "warnings": 5
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 7
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 11,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 6
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 5
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 5
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 13,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 13,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 12,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 10,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 9,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 5,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 8,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0,
+          "warnings": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0,
+          "warnings": 0
+        }
+      ]
+    },
+    "R6": {
+      "lap": [
+        {
+          "seed": 472,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 42,
+          "phase": "running",
+          "score": 1,
+          "health": 3
+        },
+        {
+          "seed": 1,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        },
+        {
+          "seed": 7,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 1,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 101,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 256,
+          "phase": "running",
+          "score": 1,
+          "health": 1
+        },
+        {
+          "seed": 999,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        },
+        {
+          "seed": 2026,
+          "phase": "running",
+          "score": 1,
+          "health": 2
+        }
+      ],
+      "corner": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 5,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 4,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "square": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "lost",
+          "score": 11,
+          "health": 0
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 13,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 13,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 15,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 10,
+          "health": 0
+        }
+      ],
+      "short": [
+        {
+          "seed": 472,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 42,
+          "phase": "lost",
+          "score": 7,
+          "health": 0
+        },
+        {
+          "seed": 1,
+          "phase": "won",
+          "score": 18,
+          "health": 1
+        },
+        {
+          "seed": 7,
+          "phase": "lost",
+          "score": 8,
+          "health": 0
+        },
+        {
+          "seed": 19,
+          "phase": "lost",
+          "score": 12,
+          "health": 0
+        },
+        {
+          "seed": 73,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 101,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 256,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 999,
+          "phase": "lost",
+          "score": 9,
+          "health": 0
+        },
+        {
+          "seed": 2026,
+          "phase": "lost",
+          "score": 6,
+          "health": 0
+        }
+      ]
+    }
+  }
+}

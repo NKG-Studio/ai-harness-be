@@ -1,0 +1,225 @@
+[
+  {
+    "page": "index"
+  },
+  {
+    "seed": 472,
+    "keys": [
+      [
+        0,
+        "ArrowRight",
+        true
+      ],
+      [
+        690,
+        "ArrowRight",
+        false
+      ],
+      [
+        700,
+        "ArrowDown",
+        true
+      ],
+      [
+        1390,
+        "ArrowDown",
+        false
+      ],
+      [
+        1400,
+        "ArrowLeft",
+        true
+      ],
+      [
+        2090,
+        "ArrowLeft",
+        false
+      ],
+      [
+        2100,
+        "ArrowUp",
+        true
+      ],
+      [
+        2790,
+        "ArrowUp",
+        false
+      ],
+      [
+        2800,
+        "ArrowRight",
+        true
+      ],
+      [
+        3490,
+        "ArrowRight",
+        false
+      ],
+      [
+        3500,
+        "ArrowDown",
+        true
+      ],
+      [
+        4190,
+        "ArrowDown",
+        false
+      ],
+      [
+        4200,
+        "ArrowLeft",
+        true
+      ],
+      [
+        4890,
+        "ArrowLeft",
+        false
+      ],
+      [
+        4900,
+        "ArrowUp",
+        true
+      ],
+      [
+        5590,
+        "ArrowUp",
+        false
+      ],
+      [
+        5600,
+        "ArrowRight",
+        true
+      ],
+      [
+        6290,
+        "ArrowRight",
+        false
+      ],
+      [
+        6300,
+        "ArrowDown",
+        true
+      ],
+      [
+        6990,
+        "ArrowDown",
+        false
+      ],
+      [
+        7000,
+        "ArrowLeft",
+        true
+      ],
+      [
+        7690,
+        "ArrowLeft",
+        false
+      ],
+      [
+        7700,
+        "ArrowUp",
+        true
+      ],
+      [
+        8390,
+        "ArrowUp",
+        false
+      ],
+      [
+        8400,
+        "ArrowRight",
+        true
+      ],
+      [
+        9090,
+        "ArrowRight",
+        false
+      ],
+      [
+        9100,
+        "ArrowDown",
+        true
+      ],
+      [
+        9790,
+        "ArrowDown",
+        false
+      ],
+      [
+        9800,
+        "ArrowLeft",
+        true
+      ],
+      [
+        10490,
+        "ArrowLeft",
+        false
+      ],
+      [
+        10500,
+        "ArrowUp",
+        true
+      ],
+      [
+        11190,
+        "ArrowUp",
+        false
+      ]
+    ]
+  },
+  {
+    "t": 2950,
+    "label": "loop",
+    "ui": "环线猎手 LOOP HUNTER 暂停 P 重开 R 00:02 作战中 清除目标 02 / 18 生命值 作战指南 W A S D 或 ← ↑ ↓ → 按键或拖动飞船，留下光轨。 穿过光轨形成闭环，消灭圈内敌人。一次围住 4 个或更多可回复一颗心。 撞敌扣一颗心，耗尽即失败。",
+    "health": "3 颗心"
+  },
+  {
+    "t": 11300,
+    "label": "repeat",
+    "ui": "环线猎手 LOOP HUNTER 暂停 P 重开 R 00:11 作战中 清除目标 05 / 18 生命值 作战指南 W A S D 或 ← ↑ ↓ → 按键或拖动飞船，留下光轨。 穿过光轨形成闭环，消灭圈内敌人。一次围住 4 个或更多可回复一颗心。 撞敌扣一颗心，耗尽即失败。",
+    "health": "2 颗心"
+  },
+  {
+    "seed": 472,
+    "keys": [
+      [
+        0,
+        "ArrowRight",
+        true
+      ],
+      [
+        4000,
+        "ArrowDown",
+        true
+      ]
+    ]
+  },
+  {
+    "t": 3500,
+    "label": "edge",
+    "ui": "环线猎手 LOOP HUNTER 暂停 P 重开 R 00:03 作战中 清除目标 00 / 18 生命值 作战指南 W A S D 或 ← ↑ ↓ → 按键或拖动飞船，留下光轨。 穿过光轨形成闭环，消灭圈内敌人。一次围住 4 个或更多可回复一颗心。 撞敌扣一颗心，耗尽即失败。",
+    "health": "4 颗心"
+  },
+  {
+    "t": 6000,
+    "label": "corner",
+    "ui": "环线猎手 LOOP HUNTER 暂停 P 重开 R 00:06 作战中 清除目标 00 / 18 生命值 作战指南 W A S D 或 ← ↑ ↓ → 按键或拖动飞船，留下光轨。 穿过光轨形成闭环，消灭圈内敌人。一次围住 4 个或更多可回复一颗心。 撞敌扣一颗心，耗尽即失败。",
+    "health": "3 颗心"
+  },
+  {
+    "t": 24000,
+    "label": "end",
+    "ui": "环线猎手 LOOP HUNTER 暂停 P 重开 R 00:13 已结束 GAME OVER 飞船坠毁 已清除 0 个敌人 · 用时 00:13 再来一局 [R] 清除目标 00 / 18 生命值 作战指南 W A S D 或 ← ↑ ↓ → 按键或拖动飞船，留下光轨。 穿过光轨形成闭环，消灭圈内敌人。一次围住 4 个或更多可回复一颗心。 撞敌扣一颗心，耗尽即失败。",
+    "health": "0 颗心"
+  },
+  {
+    "t": 24000,
+    "key": "r"
+  },
+  {
+    "t": 24100,
+    "label": "restart",
+    "ui": "环线猎手 LOOP HUNTER 暂停 P 重开 R 00:00 等待出击 ↓ 按住下方向键，完成首次围击 清除目标 00 / 18 生命值 作战指南 W A S D 或 ← ↑ ↓ → 按键或拖动飞船，留下光轨。 穿过光轨形成闭环，消灭圈内敌人。一次围住 4 个或更多可回复一颗心。 撞敌扣一颗心，耗尽即失败。",
+    "health": "4 颗心"
+  }
+]

@@ -1,0 +1,328 @@
+{
+  "keys": [
+    {
+      "t": 0,
+      "ref": {
+        "background": 102400,
+        "energy": 0,
+        "warm": 0,
+        "white": 0,
+        "bright": 0,
+        "lit": 0,
+        "box": null
+      },
+      "actual": {
+        "background": 102400,
+        "energy": 0,
+        "warm": 0,
+        "white": 0,
+        "bright": 0,
+        "lit": 0,
+        "box": null
+      },
+      "iou": null,
+      "activeMAE": null
+    },
+    {
+      "t": 120,
+      "ref": {
+        "background": 72247,
+        "energy": 996679,
+        "warm": 178,
+        "white": 138,
+        "bright": 3222,
+        "lit": 8651,
+        "box": [
+          70,
+          96,
+          246,
+          244
+        ]
+      },
+      "actual": {
+        "background": 71204,
+        "energy": 1014316,
+        "warm": 229,
+        "white": 209,
+        "bright": 3151,
+        "lit": 8657,
+        "box": [
+          70,
+          96,
+          248,
+          244
+        ]
+      },
+      "iou": 0.9115,
+      "activeMAE": 6.723
+    },
+    {
+      "t": 280,
+      "ref": {
+        "background": 73112,
+        "energy": 1796692,
+        "warm": 71,
+        "white": 985,
+        "bright": 6356,
+        "lit": 16591,
+        "box": [
+          94,
+          103,
+          228,
+          236
+        ]
+      },
+      "actual": {
+        "background": 74021,
+        "energy": 1794535,
+        "warm": 131,
+        "white": 1153,
+        "bright": 6176,
+        "lit": 16343,
+        "box": [
+          94,
+          104,
+          228,
+          236
+        ]
+      },
+      "iou": 0.9369,
+      "activeMAE": 5.049
+    },
+    {
+      "t": 440,
+      "ref": {
+        "background": 50213,
+        "energy": 4312390,
+        "warm": 0,
+        "white": 3470,
+        "bright": 16825,
+        "lit": 32094,
+        "box": [
+          42,
+          18,
+          277,
+          276
+        ]
+      },
+      "actual": {
+        "background": 51498,
+        "energy": 4336419,
+        "warm": 32,
+        "white": 4133,
+        "bright": 16709,
+        "lit": 31611,
+        "box": [
+          42,
+          19,
+          277,
+          275
+        ]
+      },
+      "iou": 0.9746,
+      "activeMAE": 3.993
+    },
+    {
+      "t": 560,
+      "ref": {
+        "background": 43185,
+        "energy": 3437908,
+        "warm": 16,
+        "white": 1335,
+        "bright": 12915,
+        "lit": 30564,
+        "box": [
+          42,
+          65,
+          277,
+          279
+        ]
+      },
+      "actual": {
+        "background": 44364,
+        "energy": 3496344,
+        "warm": 223,
+        "white": 1491,
+        "bright": 12950,
+        "lit": 30566,
+        "box": [
+          42,
+          65,
+          277,
+          279
+        ]
+      },
+      "iou": 0.9449,
+      "activeMAE": 5.017
+    },
+    {
+      "t": 720,
+      "ref": {
+        "background": 32427,
+        "energy": 2374906,
+        "warm": 474,
+        "white": 187,
+        "bright": 6746,
+        "lit": 24079,
+        "box": [
+          38,
+          45,
+          279,
+          288
+        ]
+      },
+      "actual": {
+        "background": 33427,
+        "energy": 2407864,
+        "warm": 472,
+        "white": 189,
+        "bright": 6524,
+        "lit": 24064,
+        "box": [
+          38,
+          45,
+          279,
+          288
+        ]
+      },
+      "iou": 0.8743,
+      "activeMAE": 5.297
+    },
+    {
+      "t": 960,
+      "ref": {
+        "background": 30864,
+        "energy": 1400698,
+        "warm": 365,
+        "white": 0,
+        "bright": 3757,
+        "lit": 15977,
+        "box": [
+          31,
+          40,
+          296,
+          301
+        ]
+      },
+      "actual": {
+        "background": 31540,
+        "energy": 1398820,
+        "warm": 241,
+        "white": 0,
+        "bright": 3840,
+        "lit": 16214,
+        "box": [
+          31,
+          40,
+          296,
+          301
+        ]
+      },
+      "iou": 0.835,
+      "activeMAE": 4.861
+    },
+    {
+      "t": 1200,
+      "ref": {
+        "background": 102400,
+        "energy": 0,
+        "warm": 0,
+        "white": 0,
+        "bright": 0,
+        "lit": 0,
+        "box": null
+      },
+      "actual": {
+        "background": 102400,
+        "energy": 0,
+        "warm": 0,
+        "white": 0,
+        "bright": 0,
+        "lit": 0,
+        "box": null
+      },
+      "iou": null,
+      "activeMAE": null
+    }
+  ],
+  "transforms": [
+    {
+      "t": 440,
+      "center": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "ref": {
+        "background": 81132,
+        "energy": 1819570,
+        "warm": 8,
+        "white": 1726,
+        "bright": 7109,
+        "lit": 13292,
+        "box": [
+          43,
+          42,
+          196,
+          208
+        ]
+      },
+      "actual": {
+        "background": 80533,
+        "energy": 1846765,
+        "warm": 24,
+        "white": 1743,
+        "bright": 7071,
+        "lit": 13598,
+        "box": [
+          43,
+          42,
+          196,
+          208
+        ]
+      },
+      "iou": 0.976,
+      "activeMAE": 3.113
+    },
+    {
+      "t": 720,
+      "center": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "ref": {
+        "background": 58649,
+        "energy": 1516889,
+        "warm": 289,
+        "white": 118,
+        "bright": 4485,
+        "lit": 15268,
+        "box": [
+          93,
+          45,
+          285,
+          239
+        ]
+      },
+      "actual": {
+        "background": 57583,
+        "energy": 1545628,
+        "warm": 329,
+        "white": 120,
+        "bright": 4306,
+        "lit": 15280,
+        "box": [
+          93,
+          45,
+          285,
+          239
+        ]
+      },
+      "iou": 0.9287,
+      "activeMAE": 4.019
+    }
+  ]
+}

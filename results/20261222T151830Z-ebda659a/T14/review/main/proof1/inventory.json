@@ -1,0 +1,47 @@
+{
+  "version": "v22.24.0",
+  "work": "check14-wvRWze",
+  "initial": [
+    {
+      "path": "public/after.mjs",
+      "bytes": 1319,
+      "sha256": "2db13dc47d5679024c1f4aef16997490169c957eddd77c845a0c9e75693823a7"
+    },
+    {
+      "path": "public/before.mjs",
+      "bytes": 879,
+      "sha256": "c6409dece7c1660dd98db57a1ad67e83d99e16d77cea7e7b4dea26be8241fa6f"
+    },
+    {
+      "path": "public/demo.mjs",
+      "bytes": 1152,
+      "sha256": "fe6486f6e5e17b0629538ac1afb951b4ed83142d9746b1342a35ede0f8f169c4"
+    },
+    {
+      "path": "private/checks.md",
+      "bytes": 4680,
+      "sha256": "fead9cc35a4df7cd3649f4548d5a3a208cd02ab5376cb32f613a57f8c3a69f6d"
+    },
+    {
+      "path": "private/replay.mjs",
+      "bytes": 2949,
+      "sha256": "145de551bf18ad106c41efdfeee24592f148f00ebeff21fcfb86e23c76434100"
+    },
+    {
+      "path": "OMP/r01/answer.md",
+      "bytes": 12413,
+      "sha256": "dece0432c1bd4452c2dba7f303d4149cf169db9816042d0e6556d17f5932af8c"
+    },
+    {
+      "path": "Codex/r01/answer.md",
+      "bytes": 8970,
+      "sha256": "6ff7d0d0978e84da947554de3154c6563665e21dcc3ba80ee350da52a9e869ff"
+    }
+  ],
+  "results": {
+    "public/demo.mjs": 0,
+    "private/replay.mjs": 0
+  },
+  "copyMatches": true,
+  "originalsUnchanged": true
+}

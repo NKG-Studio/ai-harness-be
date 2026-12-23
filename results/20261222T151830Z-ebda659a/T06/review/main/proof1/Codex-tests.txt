@@ -1,0 +1,48 @@
+driver.mjs identical to public
+README.md identical to public
+package.json identical to public
+node check.mjs
+OK
+exit=0
+node verify.mjs --full
+edge cases OK
+resize OK
+stress OK 3750
+uniform/2401/2026 { queries: 4797, sum: 766589 }
+uniform/2401/357 { queries: 4797, sum: 681565 }
+group/2401/2026 { queries: 4797, sum: 27060959 }
+group/2401/357 { queries: 4797, sum: 27740943 }
+dense/2401/2026 { queries: 4797, sum: 955478 }
+dense/2401/357 { queries: 4797, sum: 902319 }
+uniform/100000/2026 { queries: 199966, sum: 31288157676 }
+group/100000/2026 { queries: 199966, sum: 50030995609 }
+dense/100000/2026 { queries: 199966, sum: 30331511009 }
+exit=0
+node bench.mjs --report
+{
+  node: 'v22.24.0',
+  v8: '12.4.254.21-node.57',
+  platform: 'win32',
+  arch: 'x64',
+  os: '10.0.26300',
+  cpu: 'AMD Ryzen 9 9950X 16-Core Processor            ',
+  threads: 32,
+  ram: 102704271360
+}
+kind metric n p50 p95 p99 max (ms)
+uniform build 20 5.721 5.955 6.604 6.604
+uniform update 480 0.370 2.325 2.435 2.721
+uniform query 480 3.535 7.393 9.659 10.476
+uniform frame 480 4.015 8.418 11.988 12.782
+sum 31288157676 peak KiB 186916 frames > 1000/60 ms 0
+group build 20 7.399 9.232 10.288 10.288
+group update 480 0.646 1.526 3.082 4.896
+group query 480 5.172 6.689 10.568 11.190
+group frame 480 5.832 7.773 14.055 15.408
+sum 50030995609 peak KiB 253136 frames > 1000/60 ms 0
+dense build 20 8.785 10.168 10.729 10.729
+dense update 480 0.374 2.722 4.589 4.866
+dense query 480 3.404 5.161 8.494 8.952
+dense frame 480 3.776 8.027 11.478 12.909
+sum 30331511009 peak KiB 304104 frames > 1000/60 ms 0
+exit=0

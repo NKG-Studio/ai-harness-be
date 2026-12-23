@@ -1,0 +1,78 @@
+{
+  "Codex": {
+    "criteria": {
+      "整体审美与辨识度": {
+        "points": 4,
+        "basis": "逆光山巅的鸦首斥候、红围巾和金色鸟徽形成鲜明剪影，九件物品轮廓分明。大窗主体靠上，底部背景有明显横向接缝，损失了整体感。见 proof1/Codex/1280-mouse-bow.png、proof1/Codex/1920.png。"
+      },
+      "风格一致性与美术方向": {
+        "points": 5,
+        "basis": "从鸦喙、肩甲到装备图标延续硬边切面与金色高光，菱形分隔、选框和按钮相互呼应。压缩到手机、展开空槽和禁用操作时仍保持相同的材质、图形与状态色。见 proof1/Codex/390-touch-start.png、proof1/Codex/390-touch-off.png、proof1/Codex/1280-mouse-level.png。"
+      },
+      "信息层级与排版": {
+        "points": 4,
+        "basis": "三栏把角色、背包、决策分开，粗体新值和独立差值列利于扫读。长剑全名能换行，但九宫格内字号偏小且剑图明显缩小，大窗比较表行距过宽。见 proof1/Codex/1280-mouse-level.png、proof1/Codex/390-touch-start.png、proof1/Codex/1920.png。"
+      },
+      "属性比较与状态可读性": {
+        "points": 5,
+        "basis": "长弓明确列出攻击 +6、防御 -2、造成 +12、受到 +2，换装后保留前后值；空槽按零算，锁定长剑同时显示防误丢与可穿戴。猎王之牙标出假设值与所需等级，禁用后仍为 19/15。见 proof1/Codex/390-touch-fight.png、proof1/Codex/390-touch-sword.png、proof1/Codex/1280-mouse-level.png、proof1/Codex/1280-mouse.json。"
+      },
+      "响应式布局与可操作性": {
+        "points": 5,
+        "basis": "两尺寸三种输入完整走通。桌面键选后高亮更换按钮，窄屏移到比较标题，确认后聚焦返回背包，可继续出战。展开空槽、清筛和排序后均可继续操作，无横向溢出。见 proof1/Codex/1280-keys-bow.png、proof1/Codex/390-keys.json、proof1/Codex/390-touch-empty.png、proof1/Codex/390-touch-fight.png。"
+      },
+      "动效与战斗反馈": {
+        "points": 4,
+        "basis": "出战触发 600 毫秒底栏高亮，结果、当前预计和换装差值能同时对照。换剑后上次 44/13 与预计 38/9 分列。动效主要集中在边框底色，伤害数字本身缺少变化强调。见 proof1/Codex/1280-mouse-fight.png、proof1/Codex/1280-mouse-level.png、proof1/Codex/390-keys.json。"
+      },
+      "功能完整性与性能": {
+        "points": 5,
+        "basis": "逻辑摘要与基线相同，公开入口、九件物品、穿脱、筛选排序和重置通过，双端演示可播完。三尺寸各预热一次再测三次，90 帧回放的帧间隔 P95 中位数均为 6.3 ms。见 proof1/Codex/1280-mouse-fight.png、proof1/Codex/meta.json、proof1/Codex/checks.json、proof1/Codex/media.json、proof1/Codex/perf.json。"
+      }
+    },
+    "strict": "pass",
+    "checks": "P0 4/4，P1 16/16，r01 必需项无未测。逐项结果见 proof1/Codex/checks.json。两窗口各测鼠标、纯键盘及 Chrome 模拟触控，非真机。",
+    "gaps": [
+      "1920×1080 下主体下方背景出现接缝，长剑在背包格中的图文偏小。"
+    ],
+    "summary": "换装后仍可对照损益，窄屏键盘路径清晰，锁定与限级有明确文字。大窗留白及战斗数字强调仍可改进。"
+  },
+  "OMP": {
+    "criteria": {
+      "整体审美与辨识度": {
+        "points": 5,
+        "basis": "游侠的金边兜帽、发光双眼和肩鸦构成醒目的角色轮廓，远山与星空延伸至面板外。装备剪影和宝石高光在三列小格里依然能分辨，缩窄后保留角色特征。见 proof1/OMP/1920.png、proof1/OMP/1280-mouse-bow.png、proof1/OMP/390-touch-off.png。"
+      },
+      "风格一致性与美术方向": {
+        "points": 5,
+        "basis": "从鸟首盾徽、月色和山林到金色分隔线、物品镶边都沿用暗青与暖金。槽位和背包复用同一套图形，空列表也有对应的背包和比较符号，禁用状态视觉一致。见 proof1/OMP/1920.png、proof1/OMP/390-touch-empty.png、proof1/OMP/1280-mouse-level.png。"
+      },
+      "信息层级与排版": {
+        "points": 4,
+        "basis": "并排卡片、加深的换装后列及右对齐差值便于逐行读，战报独立成区。大窗卡片与表格间距过大，窄屏长剑格内等级、锁、缩小的剑图和三行名称较拥挤。见 proof1/OMP/1920.png、proof1/OMP/390-touch-sword.png、proof1/OMP/1280-mouse-bow.png。"
+      },
+      "属性比较与状态可读性": {
+        "points": 5,
+        "basis": "攻防及两项伤害都有箭头和符号，受伤增加以不利色标记。空槽无加成，锁定可穿、可卸写在操作旁，限级同时报当前与所需等级。旧战报标出装备变更。见 proof1/OMP/1280-mouse-bow.png、proof1/OMP/390-touch-sword.png、proof1/OMP/390-touch-pendantOn.png、proof1/OMP/1280-mouse-level.png。"
+      },
+      "响应式布局与可操作性": {
+        "points": 4,
+        "basis": "六条输入路径均通，窄屏顶部可直接出战，选择后比较区和装备键同时可见。键选长弓后焦点仍在第二格，需继续穿过其余物品才能 Tab 到装备键。浮层会暂时遮住部分背包，操作未被阻断。见 proof1/OMP/390-keys.json、proof1/OMP/390-keys-bowOn.png、proof1/OMP/390-touch-fight.png、proof1/OMP/1280-keys.json。"
+      },
+      "动效与战斗反馈": {
+        "points": 4,
+        "basis": "浮动提示与持久战报同步，连续出战清楚标出较上场造成 +12、受到 +2；更换装备后显示上场属性。过渡主要是提示滑入淡出，战报数值直接切换，窄屏较上场一行贴近视口底边。见 proof1/OMP/390-again.png、proof1/OMP/1280-mouse-level.png、proof1/OMP/390-keys.json。"
+      },
+      "功能完整性与性能": {
+        "points": 5,
+        "basis": "逻辑与基线一致，逐件试装、三排序与筛选组合、战斗和重置通过，两段演示均播完。三尺寸各预热一次测三次，90 帧回放的帧间隔 P95 中位数均为 6.3 ms，1280 最大单帧 13.5 ms。见 proof1/OMP/1280-mouse-fight.png、proof1/OMP/checks.json、proof1/OMP/meta.json、proof1/OMP/media.json、proof1/OMP/perf.json。"
+      }
+    },
+    "strict": "pass",
+    "checks": "P0 4/4，P1 16/16，r01 必需项无未测。逐项结果见 proof1/OMP/checks.json。两窗口各测鼠标、纯键盘及 Chrome 模拟触控，非真机。",
+    "gaps": [
+      "窄屏战斗提示短时覆盖首排物品，键选靠前物品后需多次 Tab 到装备按钮。"
+    ],
+    "summary": "并排比较和等级、锁定提示清楚，连续出战能核对实际损益。手机长名格偏挤，键盘确认路径较长。"
+  }
+}

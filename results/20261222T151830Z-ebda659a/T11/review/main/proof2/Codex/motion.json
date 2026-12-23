@@ -1,0 +1,1002 @@
+[
+  {
+    "width": 1280,
+    "reducedMotion": "no-preference",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            18,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          18,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 7,
+        "path": [
+          [
+            "reset",
+            18,
+            true
+          ],
+          [
+            "卸下武器 匕首",
+            406,
+            true
+          ],
+          [
+            "卸下护甲 旧皮甲",
+            484,
+            true
+          ],
+          [
+            "slot",
+            136,
+            true
+          ],
+          [
+            "quality",
+            136,
+            true
+          ],
+          [
+            "sort",
+            136,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，未锁定，已装备，攻击 4，防御 2",
+            187,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+            187,
+            true
+          ]
+        ],
+        "after": [
+          "equip",
+          553,
+          true
+        ],
+        "animations": [
+          {
+            "element": "specimen",
+            "name": "circle",
+            "duration": 320,
+            "frames": [
+              [
+                null,
+                null,
+                "inset(0px 100% 0px 0px)",
+                null
+              ],
+              [
+                null,
+                null,
+                "inset(0px)",
+                null
+              ]
+            ]
+          },
+          {
+            "element": "itemRow q1  new",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.5",
+                "translateY(-4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "changes",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.45",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 0,
+        "path": [
+          [
+            "equip",
+            553,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          646,
+          true
+        ],
+        "animations": [
+          {
+            "element": "equip",
+            "name": "background-color",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                "rgb(48, 78, 65)"
+              ],
+              [
+                null,
+                null,
+                null,
+                "rgb(222, 219, 204)"
+              ]
+            ]
+          },
+          {
+            "element": "equip",
+            "name": "color",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "tag",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.4",
+                "rotate(-9deg) scale(1.4)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "rotate(-2deg) scale(1)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "stats",
+            "name": "WAAPI",
+            "duration": 480,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                "rgb(185, 199, 174)"
+              ],
+              [
+                null,
+                null,
+                null,
+                "transparent"
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 0,
+        "path": [
+          [
+            "fight",
+            646,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          646,
+          true
+        ],
+        "animations": [
+          {
+            "element": "battleIcon",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.4",
+                "scale(1.24) rotate(-10deg)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "report",
+            "name": "WAAPI",
+            "duration": 450,
+            "frames": [
+              [
+                "0.4",
+                "translateX(-5px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "reducedMotion": "reduce",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            18,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          18,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 7,
+        "path": [
+          [
+            "reset",
+            18,
+            true
+          ],
+          [
+            "卸下武器 匕首",
+            406,
+            true
+          ],
+          [
+            "卸下护甲 旧皮甲",
+            484,
+            true
+          ],
+          [
+            "slot",
+            136,
+            true
+          ],
+          [
+            "quality",
+            136,
+            true
+          ],
+          [
+            "sort",
+            136,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，未锁定，已装备，攻击 4，防御 2",
+            187,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+            187,
+            true
+          ]
+        ],
+        "after": [
+          "equip",
+          553,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 0,
+        "path": [
+          [
+            "equip",
+            553,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          646,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 0,
+        "path": [
+          [
+            "fight",
+            646,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          646,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "reducedMotion": "no-preference",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            8,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          8,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 6,
+        "path": [
+          [
+            "reset",
+            8,
+            true
+          ],
+          [
+            "expand",
+            137,
+            true
+          ],
+          [
+            "slot",
+            248,
+            true
+          ],
+          [
+            "quality",
+            248,
+            true
+          ],
+          [
+            "sort",
+            248,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，未锁定，已装备，攻击 4，防御 2",
+            303,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+            303,
+            true
+          ]
+        ],
+        "after": [
+          "compareTitle",
+          143,
+          false
+        ],
+        "animations": [
+          {
+            "element": "specimen",
+            "name": "circle",
+            "duration": 320,
+            "frames": [
+              [
+                null,
+                null,
+                "inset(0px 100% 0px 0px)",
+                null
+              ],
+              [
+                null,
+                null,
+                "inset(0px)",
+                null
+              ]
+            ]
+          },
+          {
+            "element": "itemRow q1  new",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.5",
+                "translateY(-4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "changes",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.45",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 2,
+        "path": [
+          [
+            "compareTitle",
+            143,
+            false
+          ],
+          [
+            "back",
+            143,
+            true
+          ],
+          [
+            "equip",
+            618,
+            true
+          ]
+        ],
+        "after": [
+          "back",
+          143,
+          true
+        ],
+        "animations": [
+          {
+            "element": "equip",
+            "name": "background-color",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                "rgb(48, 78, 65)"
+              ],
+              [
+                null,
+                null,
+                null,
+                "rgb(222, 219, 204)"
+              ]
+            ]
+          },
+          {
+            "element": "equip",
+            "name": "color",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "tag",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.4",
+                "rotate(-9deg) scale(1.4)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "rotate(-2deg) scale(1)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "stats",
+            "name": "WAAPI",
+            "duration": 480,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                "rgb(185, 199, 174)"
+              ],
+              [
+                null,
+                null,
+                null,
+                "transparent"
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 1,
+        "path": [
+          [
+            "back",
+            143,
+            true
+          ],
+          [
+            "fight",
+            771,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          771,
+          true
+        ],
+        "animations": [
+          {
+            "element": "battleIcon",
+            "name": "WAAPI",
+            "duration": 330,
+            "frames": [
+              [
+                "0.4",
+                "scale(1.24) rotate(-10deg)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "report",
+            "name": "WAAPI",
+            "duration": 450,
+            "frames": [
+              [
+                "0.4",
+                "translateX(-5px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "reducedMotion": "reduce",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            8,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          8,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 6,
+        "path": [
+          [
+            "reset",
+            8,
+            true
+          ],
+          [
+            "expand",
+            137,
+            true
+          ],
+          [
+            "slot",
+            248,
+            true
+          ],
+          [
+            "quality",
+            248,
+            true
+          ],
+          [
+            "sort",
+            248,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，未锁定，已装备，攻击 4，防御 2",
+            303,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+            303,
+            true
+          ]
+        ],
+        "after": [
+          "compareTitle",
+          143,
+          false
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 2,
+        "path": [
+          [
+            "compareTitle",
+            143,
+            false
+          ],
+          [
+            "back",
+            143,
+            true
+          ],
+          [
+            "equip",
+            618,
+            true
+          ]
+        ],
+        "after": [
+          "back",
+          143,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 1,
+        "path": [
+          [
+            "back",
+            143,
+            true
+          ],
+          [
+            "fight",
+            771,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          771,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  }
+]

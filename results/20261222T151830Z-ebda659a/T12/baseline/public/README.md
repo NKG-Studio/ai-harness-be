@@ -1,0 +1,1 @@
+node serve.mjs，127.0.0.1:8071。支持方向键，通过 window 监听，刷新后 replay(seed,[[毫秒,"ArrowRight",true],...])，true 按下 false 松开，随机用 random()。

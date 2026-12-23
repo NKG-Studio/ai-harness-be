@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>雾岭行记 · 旅行背包</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header><div class="wrap nav">
+    <div class="brand"><svg viewBox="0 0 44 44" width="40" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="22" cy="22" r="16"/><path d="M1 22h42M22 1v42M7 37 37 7"/>
+        <path fill="#183232" d="M22 2 27 17 42 22 27 27 22 42 17 27 2 22 17 17Z"/>
+        <path fill="currentColor" d="m22 14 4 8-4 8-4-8Z"/>
+      </g></svg>雾岭行记</div>
+    <div class="spacer"></div>
+    <span class="money"><i></i><b id="gold">—</b> 金币</span>
+    <button id="save" class="primary" disabled>保存进度</button>
+  </div></header>
+  <main class="wrap">
+    <div class="heading"><h1>旅行背包</h1><span id="role"></span>
+      <div class="spacer"></div><span id="status" role="status">正在读取存档…</span>
+    </div>
+    <div class="layout" hidden>
+      <div>
+        <section>
+          <div class="title"><h2>随身物品</h2><span id="summary"></span></div>
+          <div id="bag"></div>
+          <div class="actions">
+            <div class="line"><b id="selection"></b><button id="clear" class="link">取消选择</button></div>
+            <div class="buttons">
+              <button id="use" class="primary">使用</button>
+              <button id="equip">穿戴</button>
+              <button id="split">拆分</button>
+              <button id="merge">合并</button>
+              <button id="sell">出售</button>
+            </div>
+            <small id="hint"></small>
+          </div>
+        </section>
+        <p class="note">可多选使用或出售。拆分时填写移出的数量，合并时先选来源，再选目标。每件回收 5 金币。</p>
+      </div>
+      <aside>
+        <section>
+          <div class="title"><h2>武器栏</h2><button id="remove" class="link">卸下</button></div>
+          <div id="weapon"></div>
+        </section>
+        <section>
+          <div class="title"><h2>采集委托</h2><b id="task"></b></div>
+          <div class="quest">持有 3 瓶生命药水 <span id="progress"></span></div>
+          <div class="track"><div></div></div>
+        </section>
+        <section>
+          <div class="title"><h2>驿站商店</h2><span>每件 10 金币</span></div>
+          <div id="goods"></div>
+          <details><summary>购买选项 · 数量、绑定与期限</summary>
+            <label>每次购买<input id="qty" type="number" min="1" step="1" value="1"></label>
+            <label>绑定角色<input id="binding" placeholder="留空则不绑定"></label>
+            <label>到期时间<input type="datetime-local" step="1" id="expiry"></label>
+            <small>按本机时间填写，留空则永久有效。选项对本页后续购买生效。</small>
+          </details>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <script type="module" src="./ui.mjs"></script>
+</body>
+</html>
+

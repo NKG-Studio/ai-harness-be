@@ -1,0 +1,1259 @@
+{
+  "tests": [
+    {
+      "name": "匕首",
+      "table": [
+        [
+          "16",
+          "16",
+          "0"
+        ],
+        [
+          "13",
+          "13",
+          "0"
+        ],
+        [
+          "32",
+          "32",
+          "0"
+        ],
+        [
+          "11",
+          "11",
+          "0"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "16",
+          "0"
+        ],
+        [
+          "13",
+          "13",
+          "0"
+        ],
+        [
+          "32",
+          "32",
+          "0"
+        ],
+        [
+          "11",
+          "11",
+          "0"
+        ]
+      ],
+      "disabled": true,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": "造成 32 伤害，受到 11 伤害"
+      },
+      "removed": {
+        "level": 8,
+        "gear": {
+          "武器": null,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 12,
+        "defense": 11,
+        "lastBattle": "造成 32 伤害，受到 11 伤害"
+      }
+    },
+    {
+      "name": "逆风长弓",
+      "table": [
+        [
+          "16",
+          "22",
+          "+6"
+        ],
+        [
+          "13",
+          "11",
+          "-2"
+        ],
+        [
+          "32",
+          "44",
+          "+12"
+        ],
+        [
+          "11",
+          "13",
+          "+2"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "22",
+          "+6"
+        ],
+        [
+          "13",
+          "11",
+          "-2"
+        ],
+        [
+          "32",
+          "44",
+          "+12"
+        ],
+        [
+          "11",
+          "13",
+          "+2"
+        ]
+      ],
+      "disabled": false,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 1,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 22,
+        "defense": 11,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "removed": {
+        "level": 8,
+        "gear": {
+          "武器": null,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 12,
+        "defense": 11,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      }
+    },
+    {
+      "name": "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）",
+      "table": [
+        [
+          "16",
+          "19",
+          "+3"
+        ],
+        [
+          "13",
+          "15",
+          "+2"
+        ],
+        [
+          "32",
+          "38",
+          "+6"
+        ],
+        [
+          "11",
+          "9",
+          "-2"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "19",
+          "+3"
+        ],
+        [
+          "13",
+          "15",
+          "+2"
+        ],
+        [
+          "32",
+          "38",
+          "+6"
+        ],
+        [
+          "11",
+          "9",
+          "-2"
+        ]
+      ],
+      "disabled": false,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 38 伤害，受到 9 伤害"
+      },
+      "removed": {
+        "level": 8,
+        "gear": {
+          "武器": null,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 12,
+        "defense": 11,
+        "lastBattle": "造成 38 伤害，受到 9 伤害"
+      }
+    },
+    {
+      "name": "猎王之牙",
+      "table": [
+        [
+          "16",
+          "27",
+          "+11"
+        ],
+        [
+          "13",
+          "14",
+          "+1"
+        ],
+        [
+          "32",
+          "54",
+          "+22"
+        ],
+        [
+          "11",
+          "10",
+          "-1"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "27",
+          "+11"
+        ],
+        [
+          "13",
+          "14",
+          "+1"
+        ],
+        [
+          "32",
+          "54",
+          "+22"
+        ],
+        [
+          "11",
+          "10",
+          "-1"
+        ]
+      ],
+      "disabled": true,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": "造成 32 伤害，受到 11 伤害"
+      },
+      "removed": null
+    },
+    {
+      "name": "旧皮甲",
+      "table": [
+        [
+          "16",
+          "16",
+          "0"
+        ],
+        [
+          "13",
+          "13",
+          "0"
+        ],
+        [
+          "32",
+          "32",
+          "0"
+        ],
+        [
+          "11",
+          "11",
+          "0"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "16",
+          "0"
+        ],
+        [
+          "13",
+          "13",
+          "0"
+        ],
+        [
+          "32",
+          "32",
+          "0"
+        ],
+        [
+          "11",
+          "11",
+          "0"
+        ]
+      ],
+      "disabled": true,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": "造成 32 伤害，受到 11 伤害"
+      },
+      "removed": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": null,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 8,
+        "lastBattle": "造成 32 伤害，受到 11 伤害"
+      }
+    },
+    {
+      "name": "灰羽斗篷",
+      "table": [
+        [
+          "16",
+          "19",
+          "+3"
+        ],
+        [
+          "13",
+          "11",
+          "-2"
+        ],
+        [
+          "32",
+          "38",
+          "+6"
+        ],
+        [
+          "11",
+          "13",
+          "+2"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "19",
+          "+3"
+        ],
+        [
+          "13",
+          "11",
+          "-2"
+        ],
+        [
+          "32",
+          "38",
+          "+6"
+        ],
+        [
+          "11",
+          "13",
+          "+2"
+        ]
+      ],
+      "disabled": false,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 5,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 11,
+        "lastBattle": "造成 38 伤害，受到 13 伤害"
+      },
+      "removed": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": null,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 8,
+        "lastBattle": "造成 38 伤害，受到 13 伤害"
+      }
+    },
+    {
+      "name": "赤铜重铠",
+      "table": [
+        [
+          "16",
+          "17",
+          "+1"
+        ],
+        [
+          "13",
+          "20",
+          "+7"
+        ],
+        [
+          "32",
+          "34",
+          "+2"
+        ],
+        [
+          "11",
+          "4",
+          "-7"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "17",
+          "+1"
+        ],
+        [
+          "13",
+          "20",
+          "+7"
+        ],
+        [
+          "32",
+          "34",
+          "+2"
+        ],
+        [
+          "11",
+          "4",
+          "-7"
+        ]
+      ],
+      "disabled": true,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": "造成 32 伤害，受到 11 伤害"
+      },
+      "removed": null
+    },
+    {
+      "name": "引路石",
+      "table": [
+        [
+          "16",
+          "17",
+          "+1"
+        ],
+        [
+          "13",
+          "14",
+          "+1"
+        ],
+        [
+          "32",
+          "34",
+          "+2"
+        ],
+        [
+          "11",
+          "10",
+          "-1"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "17",
+          "+1"
+        ],
+        [
+          "13",
+          "14",
+          "+1"
+        ],
+        [
+          "32",
+          "34",
+          "+2"
+        ],
+        [
+          "11",
+          "10",
+          "-1"
+        ]
+      ],
+      "disabled": false,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": 7
+        },
+        "attack": 17,
+        "defense": 14,
+        "lastBattle": "造成 34 伤害，受到 10 伤害"
+      },
+      "removed": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": "造成 34 伤害，受到 10 伤害"
+      }
+    },
+    {
+      "name": "雪松吊坠",
+      "table": [
+        [
+          "16",
+          "16",
+          "0"
+        ],
+        [
+          "13",
+          "17",
+          "+4"
+        ],
+        [
+          "32",
+          "32",
+          "0"
+        ],
+        [
+          "11",
+          "7",
+          "-4"
+        ]
+      ],
+      "expected": [
+        [
+          "16",
+          "16",
+          "0"
+        ],
+        [
+          "13",
+          "17",
+          "+4"
+        ],
+        [
+          "32",
+          "32",
+          "0"
+        ],
+        [
+          "11",
+          "7",
+          "-4"
+        ]
+      ],
+      "disabled": false,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": 8
+        },
+        "attack": 16,
+        "defense": 17,
+        "lastBattle": "造成 32 伤害，受到 7 伤害"
+      },
+      "removed": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": "造成 32 伤害，受到 7 伤害"
+      }
+    }
+  ],
+  "filters": [
+    {
+      "slot": "全部",
+      "quality": "全部",
+      "key": "",
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "全部",
+      "key": "attack",
+      "actual": [
+        3,
+        1,
+        2,
+        0,
+        5,
+        6,
+        7,
+        4,
+        8
+      ],
+      "expected": [
+        3,
+        1,
+        2,
+        0,
+        5,
+        6,
+        7,
+        4,
+        8
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "全部",
+      "key": "defense",
+      "actual": [
+        6,
+        4,
+        2,
+        8,
+        3,
+        5,
+        0,
+        7,
+        1
+      ],
+      "expected": [
+        6,
+        4,
+        2,
+        8,
+        3,
+        5,
+        0,
+        7,
+        1
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "普通",
+      "key": "",
+      "actual": [
+        0,
+        4,
+        7
+      ],
+      "expected": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "普通",
+      "key": "attack",
+      "actual": [
+        0,
+        7,
+        4
+      ],
+      "expected": [
+        0,
+        7,
+        4
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "普通",
+      "key": "defense",
+      "actual": [
+        4,
+        0,
+        7
+      ],
+      "expected": [
+        4,
+        0,
+        7
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "稀有",
+      "key": "",
+      "actual": [
+        1,
+        5,
+        8
+      ],
+      "expected": [
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "稀有",
+      "key": "attack",
+      "actual": [
+        1,
+        5,
+        8
+      ],
+      "expected": [
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "稀有",
+      "key": "defense",
+      "actual": [
+        8,
+        5,
+        1
+      ],
+      "expected": [
+        8,
+        5,
+        1
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "史诗",
+      "key": "",
+      "actual": [
+        2,
+        3,
+        6
+      ],
+      "expected": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "史诗",
+      "key": "attack",
+      "actual": [
+        3,
+        2,
+        6
+      ],
+      "expected": [
+        3,
+        2,
+        6
+      ]
+    },
+    {
+      "slot": "全部",
+      "quality": "史诗",
+      "key": "defense",
+      "actual": [
+        6,
+        2,
+        3
+      ],
+      "expected": [
+        6,
+        2,
+        3
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "全部",
+      "key": "",
+      "actual": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "全部",
+      "key": "attack",
+      "actual": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "全部",
+      "key": "defense",
+      "actual": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "expected": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "普通",
+      "key": "",
+      "actual": [
+        0
+      ],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "普通",
+      "key": "attack",
+      "actual": [
+        0
+      ],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "普通",
+      "key": "defense",
+      "actual": [
+        0
+      ],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "稀有",
+      "key": "",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "稀有",
+      "key": "attack",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "稀有",
+      "key": "defense",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "史诗",
+      "key": "",
+      "actual": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "史诗",
+      "key": "attack",
+      "actual": [
+        3,
+        2
+      ],
+      "expected": [
+        3,
+        2
+      ]
+    },
+    {
+      "slot": "武器",
+      "quality": "史诗",
+      "key": "defense",
+      "actual": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "全部",
+      "key": "",
+      "actual": [
+        4,
+        5,
+        6
+      ],
+      "expected": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "全部",
+      "key": "attack",
+      "actual": [
+        5,
+        6,
+        4
+      ],
+      "expected": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "全部",
+      "key": "defense",
+      "actual": [
+        6,
+        4,
+        5
+      ],
+      "expected": [
+        6,
+        4,
+        5
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "普通",
+      "key": "",
+      "actual": [
+        4
+      ],
+      "expected": [
+        4
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "普通",
+      "key": "attack",
+      "actual": [
+        4
+      ],
+      "expected": [
+        4
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "普通",
+      "key": "defense",
+      "actual": [
+        4
+      ],
+      "expected": [
+        4
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "稀有",
+      "key": "",
+      "actual": [
+        5
+      ],
+      "expected": [
+        5
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "稀有",
+      "key": "attack",
+      "actual": [
+        5
+      ],
+      "expected": [
+        5
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "稀有",
+      "key": "defense",
+      "actual": [
+        5
+      ],
+      "expected": [
+        5
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "史诗",
+      "key": "",
+      "actual": [
+        6
+      ],
+      "expected": [
+        6
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "史诗",
+      "key": "attack",
+      "actual": [
+        6
+      ],
+      "expected": [
+        6
+      ]
+    },
+    {
+      "slot": "护甲",
+      "quality": "史诗",
+      "key": "defense",
+      "actual": [
+        6
+      ],
+      "expected": [
+        6
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "全部",
+      "key": "",
+      "actual": [
+        7,
+        8
+      ],
+      "expected": [
+        7,
+        8
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "全部",
+      "key": "attack",
+      "actual": [
+        7,
+        8
+      ],
+      "expected": [
+        7,
+        8
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "全部",
+      "key": "defense",
+      "actual": [
+        8,
+        7
+      ],
+      "expected": [
+        8,
+        7
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "普通",
+      "key": "",
+      "actual": [
+        7
+      ],
+      "expected": [
+        7
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "普通",
+      "key": "attack",
+      "actual": [
+        7
+      ],
+      "expected": [
+        7
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "普通",
+      "key": "defense",
+      "actual": [
+        7
+      ],
+      "expected": [
+        7
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "稀有",
+      "key": "",
+      "actual": [
+        8
+      ],
+      "expected": [
+        8
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "稀有",
+      "key": "attack",
+      "actual": [
+        8
+      ],
+      "expected": [
+        8
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "稀有",
+      "key": "defense",
+      "actual": [
+        8
+      ],
+      "expected": [
+        8
+      ]
+    },
+    {
+      "slot": "饰品",
+      "quality": "史诗",
+      "key": "",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "slot": "饰品",
+      "quality": "史诗",
+      "key": "attack",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "slot": "饰品",
+      "quality": "史诗",
+      "key": "defense",
+      "actual": [],
+      "expected": []
+    }
+  ],
+  "issues": []
+}

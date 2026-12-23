@@ -1,0 +1,44 @@
+{
+  "field": {
+    "equalTickHashes": 136,
+    "chromeFinal": "4df3c395e2921b7c129b069ce1613b748aad416118911d10608c250548b86670",
+    "chromeNodeAgree": true
+  },
+  "cluster": {
+    "equalTickHashes": 56,
+    "chromeFinal": "1caefb733801f91c0f2c6b74591254969e8f98f45de3b5b82c237eb9ff83b4ef",
+    "chromeNodeAgree": true
+  },
+  "opening": {
+    "checks": 50,
+    "count": 2613,
+    "phase": "won",
+    "score": 387,
+    "hp": 4,
+    "kills": 387
+  },
+  "skills": {
+    "checks": 72,
+    "count": 1708,
+    "phase": "won",
+    "score": 1302,
+    "hp": 4,
+    "kills": 1292
+  },
+  "boundary": {
+    "checks": 14,
+    "count": 3000,
+    "phase": "running",
+    "score": 0,
+    "hp": 3,
+    "kills": 0
+  },
+  "standard": {
+    "checks": 3480,
+    "count": 3,
+    "phase": "won",
+    "score": 19,
+    "hp": 4,
+    "kills": 6
+  }
+}

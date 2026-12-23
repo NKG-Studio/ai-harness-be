@@ -1,0 +1,1 @@
+node driver.mjs，单线程。提交 index.mjs 同步导出 build(units) 返回索引，update(idx,changes) 收完整更新对象，query(idx,u) 返回数字 ID 数组。不要改输入，驱动自身会替换 units 数组元素，请自留旧位置。r 是查询半径。raw 列为维护、查询、总毫秒。

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>潮汐星爆 · 技能预览</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="tide.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <svg class="sigil" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="17" stroke="currentColor" stroke-width="1.6" stroke-dasharray="27 8.6" transform="rotate(-21 24 24)"/>
+        <ellipse cx="24" cy="28" rx="23" ry="6" stroke="#ebc288"/>
+        <path d="M24 3 27 21 38 24 27 27 24 40 21 27 10 24 21 21Z" fill="currentColor"/>
+      </svg>
+      <div><div class="eyebrow">TIDAL NOVA</div><h1>潮汐星爆</h1></div>
+      <div class="meta">CANVAS 2D<span>320 × 320</span></div>
+    </header>
+    <div class="deck">
+      <section class="preview" aria-label="特效预览">
+        <div class="stage">
+          <canvas id="effect" width="320" height="320" aria-label="潮汐星爆，点击或拖动可移动施法点"></canvas>
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <div class="caption"><span id="phase">蓄力</span><span>拖动画布可移动施法点</span></div>
+      </section>
+      <section class="controls" aria-label="播放与施法参数">
+        <div class="row"><h2>播放</h2><label class="loop"><input id="loop" type="checkbox" checked>循环</label></div>
+        <div class="transport">
+          <button id="play"><svg viewBox="0 0 16 16"><path d="M3 1 15 8 3 15Z"/></svg>播放</button>
+          <button id="pause"><svg viewBox="0 0 16 16"><path d="M3 2H6V14H3ZM10 2H13V14H10Z"/></svg>暂停</button>
+          <button id="replay"><svg viewBox="0 0 16 16"><path d="M3 6a5.5 5.5 0 1 1 .4 5M3 1v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>重播</button>
+        </div>
+        <div class="row"><span>速度</span><div class="speeds" role="group" aria-label="速度">
+          <button data-rate="0.5" aria-pressed="false">0.5×</button><button data-rate="1" aria-pressed="true">1×</button><button data-rate="2" aria-pressed="false">2×</button>
+        </div></div>
+        <hr>
+        <div class="row"><h2>施法参数</h2><button id="reset">恢复默认</button></div>
+        <label class="parameter">位置 X<input type="range" id="x" min="0" max="320" value="160"><output for="x">160</output></label>
+        <label class="parameter">位置 Y<input type="range" id="y" min="0" max="320" value="170"><output for="y">170</output></label>
+        <label class="parameter">大小<input type="range" id="scale" min="0.1" max="2" step="0.01" value="1"><output for="scale">1.00×</output></label>
+      </section>
+    </div>
+    <section class="timeline" aria-label="技能时间">
+      <div class="row"><h2>时间轴</h2><div class="clock"><output for="time">0</output> / 1200 ms</div></div>
+      <input type="range" id="time" min="0" max="1200" value="0" aria-label="技能本地时间（毫秒）">
+      <div id="stops" role="group" aria-label="跳转到关键帧"></div>
+    </section>
+  </main>
+</body>
+</html>

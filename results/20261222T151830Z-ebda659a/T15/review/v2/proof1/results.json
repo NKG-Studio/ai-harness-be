@@ -1,0 +1,443 @@
+{
+  "keys": [
+    0,
+    120,
+    280,
+    440,
+    560,
+    720,
+    960,
+    1200
+  ],
+  "between": [
+    200,
+    360,
+    510,
+    830,
+    1080
+  ],
+  "variants": [
+    [
+      440,
+      120,
+      140,
+      0.65
+    ],
+    [
+      720,
+      190,
+      145,
+      0.8
+    ]
+  ],
+  "playback": "1x, loop off, native replay, sampled at first displayed time >= each 80ms mark",
+  "measure": "Foreground union = reference or output max channel rise over [9,16,32] > threshold. IoU = intersection/union. MAE = mean absolute RGB error on union. Center = x within 10px of anchor and y within 12px.",
+  "left": {
+    "requests": [
+      "",
+      "style.css",
+      "tide.js",
+      "player.js"
+    ],
+    "times": [
+      0,
+      81,
+      162,
+      243,
+      324,
+      406,
+      481,
+      562,
+      643,
+      724,
+      812,
+      881,
+      962,
+      1043,
+      1124,
+      1200
+    ],
+    "repeat": true,
+    "frames": {
+      "0": {
+        "over20": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "over100": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "centerRef": [
+          9,
+          16,
+          32
+        ],
+        "center": [
+          9,
+          16,
+          32
+        ]
+      },
+      "120": {
+        "over20": {
+          "union": 9315,
+          "iou": 0.9037,
+          "mae": 11.05
+        },
+        "over100": {
+          "union": 3362,
+          "iou": 0.8081,
+          "mae": 16.92
+        },
+        "centerRef": [
+          158,
+          224,
+          239
+        ],
+        "center": [
+          153,
+          215,
+          232
+        ]
+      },
+      "280": {
+        "over20": {
+          "union": 16847,
+          "iou": 0.9161,
+          "mae": 7.83
+        },
+        "over100": {
+          "union": 6730,
+          "iou": 0.8829,
+          "mae": 10.5
+        },
+        "centerRef": [
+          250,
+          255,
+          255
+        ],
+        "center": [
+          245,
+          255,
+          255
+        ]
+      },
+      "440": {
+        "over20": {
+          "union": 33320,
+          "iou": 0.9294,
+          "mae": 6.12
+        },
+        "over100": {
+          "union": 17578,
+          "iou": 0.9449,
+          "mae": 6.62
+        },
+        "centerRef": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          255,
+          255,
+          255
+        ]
+      },
+      "560": {
+        "over20": {
+          "union": 31541,
+          "iou": 0.9084,
+          "mae": 6.84
+        },
+        "over100": {
+          "union": 13635,
+          "iou": 0.9196,
+          "mae": 8.62
+        },
+        "centerRef": [
+          252,
+          255,
+          255
+        ],
+        "center": [
+          245,
+          255,
+          255
+        ]
+      },
+      "720": {
+        "over20": {
+          "union": 24991,
+          "iou": 0.8719,
+          "mae": 6.21
+        },
+        "over100": {
+          "union": 7270,
+          "iou": 0.8682,
+          "mae": 10.02
+        },
+        "centerRef": [
+          170,
+          232,
+          245
+        ],
+        "center": [
+          176,
+          234,
+          249
+        ]
+      },
+      "960": {
+        "over20": {
+          "union": 16805,
+          "iou": 0.9064,
+          "mae": 5.16
+        },
+        "over100": {
+          "union": 4033,
+          "iou": 0.852,
+          "mae": 9.11
+        },
+        "centerRef": [
+          100,
+          189,
+          222
+        ],
+        "center": [
+          108,
+          201,
+          229
+        ]
+      },
+      "1200": {
+        "over20": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "over100": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "centerRef": [
+          9,
+          16,
+          32
+        ],
+        "center": [
+          9,
+          16,
+          32
+        ]
+      }
+    }
+  },
+  "right": {
+    "requests": [
+      "",
+      "effect.js"
+    ],
+    "times": [
+      0,
+      81,
+      163,
+      244,
+      325,
+      400,
+      481,
+      563,
+      644,
+      725,
+      800,
+      881,
+      962,
+      1044,
+      1125,
+      1200
+    ],
+    "repeat": true,
+    "frames": {
+      "0": {
+        "over20": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "over100": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "centerRef": [
+          9,
+          16,
+          32
+        ],
+        "center": [
+          9,
+          16,
+          32
+        ]
+      },
+      "120": {
+        "over20": {
+          "union": 8906,
+          "iou": 0.9434,
+          "mae": 6.72
+        },
+        "over100": {
+          "union": 3334,
+          "iou": 0.9115,
+          "mae": 10.89
+        },
+        "centerRef": [
+          158,
+          224,
+          239
+        ],
+        "center": [
+          162,
+          228,
+          241
+        ]
+      },
+      "280": {
+        "over20": {
+          "union": 16618,
+          "iou": 0.9818,
+          "mae": 5.05
+        },
+        "over100": {
+          "union": 6470,
+          "iou": 0.9369,
+          "mae": 8.9
+        },
+        "centerRef": [
+          250,
+          255,
+          255
+        ],
+        "center": [
+          252,
+          255,
+          255
+        ]
+      },
+      "440": {
+        "over20": {
+          "union": 32218,
+          "iou": 0.9773,
+          "mae": 3.99
+        },
+        "over100": {
+          "union": 16983,
+          "iou": 0.9746,
+          "mae": 5.75
+        },
+        "centerRef": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          255,
+          255,
+          255
+        ]
+      },
+      "560": {
+        "over20": {
+          "union": 30923,
+          "iou": 0.9768,
+          "mae": 5.02
+        },
+        "over100": {
+          "union": 13299,
+          "iou": 0.9449,
+          "mae": 8.48
+        },
+        "centerRef": [
+          252,
+          255,
+          255
+        ],
+        "center": [
+          252,
+          255,
+          255
+        ]
+      },
+      "720": {
+        "over20": {
+          "union": 24658,
+          "iou": 0.9524,
+          "mae": 5.3
+        },
+        "over100": {
+          "union": 7080,
+          "iou": 0.8743,
+          "mae": 10.57
+        },
+        "centerRef": [
+          170,
+          232,
+          245
+        ],
+        "center": [
+          176,
+          232,
+          245
+        ]
+      },
+      "960": {
+        "over20": {
+          "union": 16683,
+          "iou": 0.9296,
+          "mae": 4.86
+        },
+        "over100": {
+          "union": 4140,
+          "iou": 0.835,
+          "mae": 8.73
+        },
+        "centerRef": [
+          100,
+          189,
+          222
+        ],
+        "center": [
+          101,
+          194,
+          227
+        ]
+      },
+      "1200": {
+        "over20": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "over100": {
+          "union": 0,
+          "iou": null,
+          "mae": null
+        },
+        "centerRef": [
+          9,
+          16,
+          32
+        ],
+        "center": [
+          9,
+          16,
+          32
+        ]
+      }
+    }
+  }
+}

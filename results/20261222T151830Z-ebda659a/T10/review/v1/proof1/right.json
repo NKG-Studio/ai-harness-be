@@ -1,0 +1,308 @@
+{
+  "side": "right",
+  "id": "OMP",
+  "errors": [],
+  "frames": {
+    "home": {
+      "camera": [
+        5.4,
+        3.82,
+        14.7
+      ],
+      "target": [
+        0,
+        1.96,
+        0
+      ],
+      "hour": 9.04791999999997,
+      "wind": 1,
+      "playing": true,
+      "tick": 0.7188000000000012,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "panel": {
+      "camera": [
+        5.4,
+        3.82,
+        14.7
+      ],
+      "target": [
+        0,
+        1.96,
+        0
+      ],
+      "hour": 9.052913333333297,
+      "wind": 1,
+      "playing": true,
+      "tick": 0.7937000000000017,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "public": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "playing": false,
+      "tick": 1.3375000000000017,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "path1": {
+      "camera": [
+        0,
+        1,
+        7
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 6,
+      "wind": 1,
+      "playing": false,
+      "tick": 1.7875,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "path2": {
+      "camera": [
+        0,
+        18,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 12,
+      "wind": 0,
+      "playing": false,
+      "tick": 2.2375999999999947,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "path3": {
+      "camera": [
+        3,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 18,
+      "wind": 3,
+      "playing": false,
+      "tick": 2.6874999999999853,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "path3B": {
+      "camera": [
+        3,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 18,
+      "wind": 3,
+      "playing": false,
+      "tick": 3.5187999999999695,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "path4": {
+      "camera": [
+        -8,
+        5,
+        -7
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 23,
+      "wind": 1,
+      "playing": false,
+      "tick": 3.9500999999999613,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "day": {
+      "camera": [
+        4,
+        3,
+        14
+      ],
+      "target": [
+        0,
+        1.8,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "playing": false,
+      "tick": 4.400099999999963,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "sunset": {
+      "camera": [
+        4,
+        3,
+        14
+      ],
+      "target": [
+        0,
+        1.8,
+        0
+      ],
+      "hour": 17.6,
+      "wind": 1,
+      "playing": false,
+      "tick": 4.850099999999969,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "night": {
+      "camera": [
+        4,
+        3,
+        14
+      ],
+      "target": [
+        0,
+        1.8,
+        0
+      ],
+      "hour": 23,
+      "wind": 1,
+      "playing": false,
+      "tick": 5.287599999999973,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "bank": {
+      "camera": [
+        -2,
+        0.65,
+        6.5
+      ],
+      "target": [
+        0,
+        0.9,
+        1
+      ],
+      "hour": 10,
+      "wind": 2,
+      "playing": false,
+      "tick": 5.737599999999976,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "bankB": {
+      "camera": [
+        -2,
+        0.65,
+        6.5
+      ],
+      "target": [
+        0,
+        0.9,
+        1
+      ],
+      "hour": 10,
+      "wind": 2,
+      "playing": false,
+      "tick": 6.593799999999983,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "move": {
+      "camera": [
+        3.9932999999999947,
+        6,
+        15
+      ],
+      "target": [
+        3.9932999999999947,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "playing": false,
+      "tick": 7.068799999999987,
+      "size": [
+        1920,
+        1080
+      ]
+    }
+  },
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "resumed": {
+    "camera": [
+      4.218299999999996,
+      6,
+      15
+    ],
+    "target": [
+      4.218299999999996,
+      0,
+      0
+    ],
+    "hour": 9.026666666666646,
+    "wind": 1,
+    "playing": true,
+    "tick": 7.5000999999999935,
+    "size": [
+      1920,
+      1080
+    ]
+  }
+}

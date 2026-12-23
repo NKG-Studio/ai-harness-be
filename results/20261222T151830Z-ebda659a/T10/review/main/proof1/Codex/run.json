@@ -1,0 +1,2161 @@
+{
+  "id": "Codex",
+  "errors": [],
+  "assets": {
+    "assets.mjs": true,
+    "grass.png": true,
+    "LICENSE": true,
+    "package.json": true,
+    "rock.png": true,
+    "three.core.js": true,
+    "three.module.js": true
+  },
+  "requests": [
+    "",
+    "main.js",
+    "three.module.js",
+    "assets.mjs",
+    "world.js",
+    "shaders.js",
+    "three.core.js"
+  ],
+  "states": {
+    "start": {
+      "camera": [
+        0.35,
+        3.22,
+        14.52
+      ],
+      "target": [
+        0,
+        1.96,
+        0
+      ],
+      "hour": 8.524199999999993,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": true,
+      "tick": 0.3025,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public0before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 0.4900000000000001,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public0after": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 2.696299999999986,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public1before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 2.814999999999984,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public1after": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 5.021399999999971,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public2before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 5.139999999999972,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public2after": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 7.346399999999989,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public3before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 7.471399999999989,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public3after": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 9.683800000000117,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast0before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 9.796400000000125,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast0after": {
+      "camera": [
+        19.91250000000002,
+        6,
+        15
+      ],
+      "target": [
+        19.91250000000002,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 12.008900000000295,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast1before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 12.127600000000303,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast1after": {
+      "camera": [
+        19.85670000000003,
+        6,
+        15
+      ],
+      "target": [
+        19.85670000000003,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 14.333900000000465,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast2before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 14.458900000000476,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast2after": {
+      "camera": [
+        19.856699999999954,
+        6,
+        15
+      ],
+      "target": [
+        19.856699999999954,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 16.66520000000057,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast3before": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 16.783900000000568,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast3after": {
+      "camera": [
+        19.85669999999996,
+        6,
+        15
+      ],
+      "target": [
+        19.85669999999996,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 18.990200000000495,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "fast": {
+      "camera": [
+        19.85669999999996,
+        6,
+        15
+      ],
+      "target": [
+        19.85669999999996,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 18.990200000000495,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night0before": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 19.146500000000486,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night0after": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 21.35270000000042,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night1before": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 21.477800000000414,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night1after": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 23.684100000000342,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night2before": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 23.802800000000335,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night2after": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 26.009100000000277,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night3before": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 26.12780000000027,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "night3after": {
+      "camera": [
+        1.4,
+        1.55,
+        5.4
+      ],
+      "target": [
+        0.45,
+        2,
+        0
+      ],
+      "hour": 23,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 28.3341000000002,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "public": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 28.4529000000002,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "pre0": {
+      "camera": [
+        0,
+        1,
+        7
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 6,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 28.609100000000193,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "path0": {
+      "camera": [
+        0,
+        1,
+        7
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 6,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 29.059000000000175,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "pre1": {
+      "camera": [
+        0,
+        18,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 12,
+      "wind": 0,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 29.215300000000166,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "path1": {
+      "camera": [
+        0,
+        18,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 12,
+      "wind": 0,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 29.677900000000164,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "pre2": {
+      "camera": [
+        3,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 18,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 29.834100000000156,
+      "size": [
+        1280,
+        720
+      ],
+      "err": 0
+    },
+    "path2": {
+      "camera": [
+        3,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 18,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 30.29660000000014,
+      "size": [
+        1280,
+        720
+      ],
+      "err": 0
+    },
+    "pre3": {
+      "camera": [
+        -8,
+        5,
+        -7
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 23,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 30.434000000000136,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "path3": {
+      "camera": [
+        -8,
+        5,
+        -7
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 23,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 30.90280000000012,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "bank": {
+      "camera": [
+        -2.9,
+        1.02,
+        6.85
+      ],
+      "target": [
+        -0.4,
+        0.44,
+        3.52
+      ],
+      "hour": 14,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 31.040300000000116,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "bankB": {
+      "camera": [
+        -2.9,
+        1.02,
+        6.85
+      ],
+      "target": [
+        -0.4,
+        0.44,
+        3.52
+      ],
+      "hour": 14,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 31.615300000000087,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "plants": {
+      "camera": [
+        3,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        1.4,
+        0
+      ],
+      "hour": 13,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 31.77160000000008,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "plantsB": {
+      "camera": [
+        3,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        1.4,
+        0
+      ],
+      "hour": 13,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 32.35910000000003,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "sunset": {
+      "camera": [
+        -6.2,
+        1.45,
+        14.3
+      ],
+      "target": [
+        0,
+        2.1,
+        0
+      ],
+      "hour": 17.34,
+      "wind": 0.65,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 32.51540000000006,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "late": {
+      "camera": [
+        5.7,
+        1.86,
+        10.9
+      ],
+      "target": [
+        0.25,
+        1.92,
+        1.65
+      ],
+      "hour": 23.4,
+      "wind": 0.5,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 32.67160000000009,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "edge": {
+      "camera": [
+        0,
+        2,
+        12
+      ],
+      "target": [
+        0,
+        2,
+        0
+      ],
+      "hour": 17.999,
+      "wind": 0,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 32.80920000000011,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "edge2": {
+      "camera": [
+        0,
+        2,
+        12
+      ],
+      "target": [
+        0,
+        2,
+        0
+      ],
+      "hour": 18.001,
+      "wind": 0,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 32.95280000000013,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "sky": {
+      "camera": [
+        0,
+        2,
+        12
+      ],
+      "target": [
+        0,
+        5,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 33.102800000000165,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "skyB": {
+      "camera": [
+        0,
+        2,
+        12
+      ],
+      "target": [
+        0,
+        5,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 35.65290000000063,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "zero": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 0,
+      "wind": 0,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 35.80290000000066,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "end": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 35.92790000000068,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "wrapped": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 0.021000000000001486,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": true,
+      "tick": 36.19040000000073,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "panel": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 0.021000000000001486,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.22170000000074,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "时间": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.29040000000075,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "风力": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.30300000000076,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "波纹": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.31540000000075,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "倒影": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 1,
+      "reflectivity": 2,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.32160000000076,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "雾量": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 2,
+      "reflectivity": 2,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.33410000000076,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "主光": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 2,
+      "reflectivity": 2,
+      "lightPower": 2,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.340400000000756,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "辉光": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 2,
+      "reflectivity": 2,
+      "lightPower": 2,
+      "exposure": 1,
+      "glow": 2,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.35290000000076,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "曝光": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 2,
+      "reflectivity": 2,
+      "lightPower": 2,
+      "exposure": 1.6,
+      "glow": 2,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.359100000000765,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "时速": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 2,
+      "reflectivity": 2,
+      "lightPower": 2,
+      "exposure": 1.6,
+      "glow": 2,
+      "speed": 6,
+      "playing": false,
+      "tick": 36.37160000000077,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "max": {
+      "camera": [
+        0,
+        6,
+        15
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 24,
+      "wind": 3,
+      "waves": 2,
+      "haze": 2,
+      "reflectivity": 2,
+      "lightPower": 2,
+      "exposure": 1.6,
+      "glow": 2,
+      "speed": 6,
+      "playing": false,
+      "tick": 36.37160000000077,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "left": {
+      "camera": [
+        -8.765545317631865,
+        4.472523741965737,
+        12.812562064711912
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.57790000000079,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "right": {
+      "camera": [
+        -8.765545317631865,
+        4.472523741965737,
+        12.812562064711912
+      ],
+      "target": [
+        -10.054244129290652,
+        3.495609642712849,
+        -3.261793107907298
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.6154000000008,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "wheel": {
+      "camera": [
+        -8.95058290778097,
+        4.332253704410755,
+        10.504528630186023
+      ],
+      "target": [
+        -10.054244129290652,
+        3.495609642712849,
+        -3.261793107907298
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.740400000000825,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "w": {
+      "camera": [
+        -8.983487395006374,
+        4.307310050231533,
+        10.094100367469354
+      ],
+      "target": [
+        -10.087148616516057,
+        3.4706659885336273,
+        -3.6722213706239617
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 36.87790000000086,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "a": {
+      "camera": [
+        -9.394668098856204,
+        4.307310050231533,
+        10.12706517873162
+      ],
+      "target": [
+        -10.498329320365887,
+        3.4706659885336273,
+        -3.639256559361676
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 37.01540000000089,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "s": {
+      "camera": [
+        -9.361739681094633,
+        4.332271845250156,
+        10.537791934730256
+      ],
+      "target": [
+        -10.465400902604316,
+        3.4956277835522522,
+        -3.228529803363041
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 37.159200000000915,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "d": {
+      "camera": [
+        -8.950558977244803,
+        4.332271845250156,
+        10.504827123467987
+      ],
+      "target": [
+        -10.054220198754486,
+        3.4956277835522522,
+        -3.261494614625326
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 37.29670000000094,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "q": {
+      "camera": [
+        -8.950558977244803,
+        3.920071845250152,
+        10.504827123467987
+      ],
+      "target": [
+        -10.054220198754486,
+        3.083427783552247,
+        -3.261494614625326
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 37.44040000000095,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "e": {
+      "camera": [
+        -8.950558977244803,
+        4.3325718452501505,
+        10.504827123467987
+      ],
+      "target": [
+        -10.054220198754486,
+        3.495927783552248,
+        -3.261494614625326
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 37.57790000000097,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    },
+    "moved": {
+      "camera": [
+        -8.950558977244803,
+        4.3325718452501505,
+        10.504827123467987
+      ],
+      "target": [
+        -10.054220198754486,
+        3.495927783552248,
+        -3.261494614625326
+      ],
+      "hour": 9,
+      "wind": 1,
+      "waves": 1,
+      "haze": 1,
+      "reflectivity": 1.21,
+      "lightPower": 1,
+      "exposure": 1,
+      "glow": 0.55,
+      "speed": 1,
+      "playing": false,
+      "tick": 37.57790000000097,
+      "size": [
+        1920,
+        1080
+      ],
+      "err": 0
+    }
+  },
+  "stats": {
+    "public": {
+      "runs": [
+        {
+          "run": "warmup",
+          "n": 352,
+          "fps": 159.99,
+          "p50": 6.3,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 11.1,
+          "over16_67": 0
+        },
+        {
+          "run": 1,
+          "n": 352,
+          "fps": 160,
+          "p50": 6.2,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.7,
+          "over16_67": 0
+        },
+        {
+          "run": 2,
+          "n": 352,
+          "fps": 160,
+          "p50": 6.3,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.5,
+          "over16_67": 0
+        },
+        {
+          "run": 3,
+          "n": 352,
+          "fps": 160,
+          "p50": 6.3,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        }
+      ],
+      "median": {
+        "n": 352,
+        "fps": 160,
+        "p50": 6.3,
+        "p95": 6.4,
+        "p99": 6.5,
+        "max": 6.6,
+        "over16_67": 0
+      }
+    },
+    "fast": {
+      "runs": [
+        {
+          "run": "warmup",
+          "n": 353,
+          "fps": 160.03,
+          "p50": 6.3,
+          "p95": 6.5,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        },
+        {
+          "run": 1,
+          "n": 352,
+          "fps": 159.99,
+          "p50": 6.2,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        },
+        {
+          "run": 2,
+          "n": 352,
+          "fps": 159.99,
+          "p50": 6.3,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        },
+        {
+          "run": 3,
+          "n": 352,
+          "fps": 159.99,
+          "p50": 6.3,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        }
+      ],
+      "median": {
+        "n": 352,
+        "fps": 159.99,
+        "p50": 6.3,
+        "p95": 6.4,
+        "p99": 6.5,
+        "max": 6.6,
+        "over16_67": 0
+      }
+    },
+    "night": {
+      "runs": [
+        {
+          "run": "warmup",
+          "n": 352,
+          "fps": 160,
+          "p50": 6.3,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        },
+        {
+          "run": 1,
+          "n": 352,
+          "fps": 159.99,
+          "p50": 6.2,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.7,
+          "over16_67": 0
+        },
+        {
+          "run": 2,
+          "n": 352,
+          "fps": 159.99,
+          "p50": 6.3,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        },
+        {
+          "run": 3,
+          "n": 352,
+          "fps": 160,
+          "p50": 6.2,
+          "p95": 6.4,
+          "p99": 6.5,
+          "max": 6.6,
+          "over16_67": 0
+        }
+      ],
+      "median": {
+        "n": 352,
+        "fps": 159.99,
+        "p50": 6.2,
+        "p95": 6.4,
+        "p99": 6.5,
+        "max": 6.6,
+        "over16_67": 0
+      }
+    }
+  },
+  "controls": {
+    "时间": [
+      "0",
+      "24"
+    ],
+    "风力": [
+      "0",
+      "3"
+    ],
+    "波纹": [
+      "0",
+      "2"
+    ],
+    "倒影": [
+      "0",
+      "2"
+    ],
+    "雾量": [
+      "0",
+      "2"
+    ],
+    "主光": [
+      "0",
+      "2"
+    ],
+    "辉光": [
+      "0",
+      "2"
+    ],
+    "曝光": [
+      "0",
+      "1.6"
+    ],
+    "时速": [
+      "0",
+      "6"
+    ]
+  },
+  "chrome": "159.0.8154.112",
+  "gl": [
+    "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    1
+  ]
+}

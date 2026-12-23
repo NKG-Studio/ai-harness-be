@@ -1,0 +1,8 @@
+{
+  "order": [
+    "Codex",
+    "OMP"
+  ],
+  "choice": "right",
+  "reason": "我更偏好右侧《深海织网》。两边都能闭环、失败重开，第二轮贴边路线均未得分，第三轮各有三种可操作的战术（proof1/early.jpg、proof1/rounds.jsonl）。左侧预铺光轨让首次击杀更容易，精简后还保留了设锚返航，第五轮也更早解决了密集局首圈即胜的问题（proof1/mid.jpg、proof1/battle.jpg）。右侧更能教会我下一圈怎么走。沿虚线亲手画完一圈后捕获两条，空网会提示让鱼心留在圈内，粉圈标明下次应换到哪里收网回血，贴岸失败也会提示往水域中央转向（proof1/intro.jpg、proof1/live.jpg、proof1/R6-perimeter.png）。普通局用八个种子、两种边长原地重复画方形，不用战术，右侧 16 局均未通关，左侧有 2 局通关（proof1/repeat.jsonl）。最终 3000 敌人局同用种子 472，双方都能通关。首圈后左侧已清除 572 个，红色敌群仍铺满场地，较难回看围击范围。右侧能看清鱼群朝向和收网边界，并分列捕获 322、破甲 77、修复 1，方便判断后续路线（proof1/L6dense-first.png、proof1/R6dense-first.png、proof1/dense.jpg）。这些直接帮助走位和理解战果的反馈，是我选择右侧的主要原因。"
+}

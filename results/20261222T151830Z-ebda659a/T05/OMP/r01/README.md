@@ -1,0 +1,1 @@
+battle.mjs 导出 resolve({attacker,defender,attack,mult,crit,critMult,reductions,steal})。双方均为 {hp,maxHp,defense,save,shields:[{id,created,hp,counter}]}，save 和 crit 为布尔，减伤为比例数组，counter=0 表示无。输入用 JSON 数值，生命护盾反击为整数，全部字段提供。返回 {attacker,defender,events}，事件格式自定并说明。

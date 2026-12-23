@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>林地穿行</title>
+<h1>林地穿行</h1>
+<canvas width="960" height="540"></canvas>
+<p>按上下键移动角色。刷新即冷启动，路线自动往返，重播保留缓存。基准采样期间请勿按键。</p>
+<button disabled>重播</button> <output>准备中</output>
+<script type="module">
+  import {recorder} from './flight.mjs'
+  import {area,hasArea} from './original.mjs'
+  import {draw} from './scene.mjs'
+  const ctx = document.querySelector('canvas').getContext('2d')
+  const button = document.querySelector('button')
+  const status = document.querySelector('output')
+  const route = [0,1,2,3,2,1,0]
+  const keys = new Set()
+  window.onkeydown = e => keys.add(e.key)
+  window.onkeyup = e => keys.delete(e.key)
+  function start() {
+    button.disabled = true
+    const trace = new URLSearchParams(location.search).has('diag') ? recorder() : null
+    const samples = []
+    window.samples = samples
+    let tick = 0, last = performance.now(), y = 270
+    function frame() {
+      const now = performance.now()
+      if (tick) samples[tick - 1].ms = now - last
+      if (tick && trace) trace.finish(tick-1,now-last)
+      if (!tick) window.first = now
+      last = now
+      if (tick === route.length * 120) {
+        window.end = now
+        trace?.export()
+        status.textContent = '完成 · 数据见 window.samples'
+        button.disabled = false
+        return
+      }
+      const zone = route[Math.floor(tick / 120)]
+      const before = trace && performance.now()
+      let prepZone = -1, prepMs = 0
+      // experiment hook
+      const miss = trace && !hasArea(zone)
+      const terrain = area(zone)
+      const split = trace && performance.now()
+      y = Math.max(16, Math.min(524,y + 4 * (keys.has('ArrowDown') - keys.has('ArrowUp'))))
+      draw(ctx, terrain, tick, y)
+      if (trace) trace.stage(tick, zone, terrain.stones.length, now, miss,
+        split-before-prepMs, performance.now()-split, prepZone, prepMs)
+      samples.push({tick, zone, stones: terrain.stones.length})
+      status.textContent = '区块 ' + zone + ' · 帧 ' + tick
+      tick++
+      requestAnimationFrame(frame)
+    }
+    requestAnimationFrame(frame)
+  }
+  window.ready = performance.now()
+  button.onclick = start
+  start()
+</script>
+</html>

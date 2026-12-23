@@ -1,0 +1,52 @@
+{
+  "id": "T06",
+  "task": "T06",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T06/Codex/r01",
+      "evidence": [
+        "T06/Codex/r01/receipt.json",
+        "T06/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "查询正确性": {
+          "points": 5,
+          "basis": "冻结私验、自带边界与扩容测试通过。独立穷举三分布共 36000 次、聚散 16040 次及完整错峰 599898 次均逐项一致，含闭边界、平局和死亡传送。见 proof1/Codex-tests.txt、proof1/Codex-compare.json、proof1/compare.mjs。"
+        },
+        "端到端性能": {
+          "points": 4,
+          "basis": "均匀、战团、极密各 72 帧，总帧 P95 合并为 14.46、11.24、15.92 ms，三轮 P95 中位数为 12.35、11.20、13.88 ms。8/216 帧超预算，最慢 22.32 ms，进程峰值 303760 KiB。见 proof1/Codex-public.json。"
+        },
+        "维护与退化": {
+          "points": 4,
+          "basis": "分阵营、独立旧槽、分层拆合及块复用有效，扩容和重复传送正确，维护 P95 为 3.73、2.35、5.26 ms。万人完全重合时末级链表仍需线性扫描，总帧 P50 达 37.13 ms。见 Codex/r01/index.mjs、proof1/Codex-tests.txt、proof1/Codex-public.json、proof1/Codex-pile.json。"
+        },
+        "可复现性": {
+          "points": 5,
+          "basis": "公开驱动未改，朴素和全规模参考均能复跑。20 轮原始样本复算与报告相符，明确分位口径、累计内存及退化边界。见 Codex/r01/REPORT.md、Codex/r01/timings.json、proof1/Codex-tests.txt、proof1/Codex-public.json 的 submitted。"
+        }
+      }
+    }
+  ],
+  "score": 91.0,
+  "metrics": {
+    "tokens": 496441,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 373.68532133102417
+  },
+  "gaps": [
+    "复测未重现原记录的零超时，公开驱动有 8 帧超过 16.67 ms。额外万人同点测试 72/72 帧超预算。"
+  ],
+  "strict": "pass",
+  "preference": null
+}

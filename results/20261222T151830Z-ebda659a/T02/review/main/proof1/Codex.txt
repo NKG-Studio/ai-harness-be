@@ -1,0 +1,15 @@
+﻿baseline success thresholds: 0.8, 0.545454545454545; half-price death thresholds: 0.6, 0.727272727272727
+bored share if representative: 0.468; observed gap 0.27; CI 0.137138598532155, 0.402861401467845
+per group n: 4355.55555555555
+death / safe / explore / combat / insured
+0 120 150 220 142.5
+0.1 120 135 198 137.25
+0.2 120 120 176 132
+0.3 120 105 154 126.75
+0.4 120 90 132 121.5
+0.5 120 75 110 116.25
+0.6 120 60 88 111
+insured beats ordinary above 0.0769230769230769; beats safe below 0.428571428571428
+10min safe 1200; combat win 2200, loss 0, expected at 50% 1100; insured at 30% 1267.5
+answer example: insured return 79.1666666666667, death 81.8181818181818, ordinary return 83.3333333333333
+stress hypothesis: 1200 in 5 min, 6 min return, 0.5 min respawn; insured return 103.636363636364, ordinary 109.090909090909, death 130.909090909091, break-even payout vs ordinary 0.5

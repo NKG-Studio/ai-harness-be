@@ -1,0 +1,170 @@
+Node v22.24.0 | copy/OMP-before | node --test battle.test.mjs | exit 1
+TAP version 13
+# Subtest: 蓄能斩：起手、蓄满、命中和移动
+ok 1 - 蓄能斩：起手、蓄满、命中和移动
+  ---
+  duration_ms: 1.7598
+  type: 'test'
+  ...
+# Subtest: 祝福独立到期，减伤有上限
+ok 2 - 祝福独立到期，减伤有上限
+  ---
+  duration_ms: 0.2223
+  type: 'test'
+  ...
+# Subtest: 眩晕期间禁止移动和起手
+ok 3 - 眩晕期间禁止移动和起手
+  ---
+  duration_ms: 0.1447
+  type: 'test'
+  ...
+# Subtest: 第 1 帧打断并重放，旧蓄满和命中帧都不能推进新一刀
+not ok 4 - 第 1 帧打断并重放，旧蓄满和命中帧都不能推进新一刀
+  ---
+  duration_ms: 0.757
+  type: 'test'
+  location: 'OMP-before/battle.test.mjs:51:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'charged'
+    - 'windup'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'windup'
+  actual: 'charged'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (OMP-before/battle.test.mjs:59:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 蓄满当帧被眩晕，恢复后重放不受旧命中影响
+not ok 5 - 蓄满当帧被眩晕，恢复后重放不受旧命中影响
+  ---
+  duration_ms: 0.2954
+  type: 'test'
+  location: 'OMP-before/battle.test.mjs:78:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    120 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 120
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (OMP-before/battle.test.mjs:92:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 主动打断只撤销技能护甲，早于技能获得的长祝福保留到第 10 帧
+not ok 6 - 主动打断只撤销技能护甲，早于技能获得的长祝福保留到第 10 帧
+  ---
+  duration_ms: 0.1522
+  type: 'test'
+  location: 'OMP-before/battle.test.mjs:101:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    0 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    checkArmor (OMP-before/battle.test.mjs:47:10)
+    TestContext.<anonymous> (OMP-before/battle.test.mjs:113:3)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 眩晕打断后短祝福在第 4 帧到期，技能护甲不能残留至第 6 帧
+not ok 7 - 眩晕打断后短祝福在第 4 帧到期，技能护甲不能残留至第 6 帧
+  ---
+  duration_ms: 0.0883
+  type: 'test'
+  location: 'OMP-before/battle.test.mjs:118:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    checkArmor (OMP-before/battle.test.mjs:47:10)
+    TestContext.<anonymous> (OMP-before/battle.test.mjs:126:3)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 技能护甲前后都有祝福，打断重放后各层独立到期，减伤仍封顶
+not ok 8 - 技能护甲前后都有祝福，打断重放后各层独立到期，减伤仍封顶
+  ---
+  duration_ms: 0.1359
+  type: 'test'
+  location: 'OMP-before/battle.test.mjs:133:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    4 !== 3
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 3
+  actual: 4
+  operator: 'strictEqual'
+  stack: |-
+    checkArmor (OMP-before/battle.test.mjs:47:10)
+    TestContext.<anonymous> (OMP-before/battle.test.mjs:147:3)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 起手被重叠眩晕打断，最后一份到期即可再起手
+ok 9 - 起手被重叠眩晕打断，最后一份到期即可再起手
+  ---
+  duration_ms: 0.227
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 4
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 112.3736

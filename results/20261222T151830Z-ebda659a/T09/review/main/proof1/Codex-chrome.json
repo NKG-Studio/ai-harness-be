@@ -1,0 +1,77 @@
+{
+  "id": "Codex",
+  "origin": "http://127.0.0.1:8080/",
+  "checks": [
+    {
+      "name": "3b migration retains original bytes",
+      "evidence": {
+        "keys": [
+          "bag",
+          "bag.v1.backup",
+          "bag.v2"
+        ],
+        "oldUnchanged": true,
+        "backupMatches": true
+      }
+    },
+    {
+      "name": "1d UI private sale",
+      "evidence": {
+        "summary": "16 组 / 121 件",
+        "task": "已达成",
+        "gold": "52",
+        "weapon": "远行长剑i18\n敏捷 +1\n未绑定 · 永久"
+      }
+    },
+    {
+      "name": "2f UI illegal sale after bound purchase",
+      "evidence": {
+        "message": "绑定物品不可出售 · 未保存",
+        "item": {
+          "id": 201,
+          "boundTo": "hero",
+          "expiresAt": 4100731200000,
+          "uid": "i19",
+          "qty": 1,
+          "affixes": [
+            {
+              "stat": "耐力",
+              "value": 5
+            }
+          ]
+        },
+        "gold": 42,
+        "unchangedInventory": true
+      }
+    },
+    {
+      "name": "3c stale page write rejected",
+      "evidence": "未保存 · 存档已在其他页面更新，请刷新"
+    },
+    {
+      "name": "3d v2 wins over edited v1",
+      "evidence": {
+        "restoredItem": {
+          "id": 201,
+          "boundTo": "hero",
+          "expiresAt": 4100731200000,
+          "uid": "i19",
+          "qty": 1,
+          "affixes": [
+            {
+              "stat": "耐力",
+              "value": 5
+            }
+          ]
+        },
+        "equalFullState": true
+      }
+    },
+    {
+      "name": "3e broken v2 not overwritten",
+      "evidence": "无法打开存档 · Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

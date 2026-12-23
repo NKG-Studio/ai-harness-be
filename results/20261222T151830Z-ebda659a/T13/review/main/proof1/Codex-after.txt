@@ -1,0 +1,65 @@
+Node v22.24.0 | copy/Codex | node --test battle.test.mjs | exit 0
+TAP version 13
+# Subtest: 蓄能斩：起手、蓄满、命中和移动
+ok 1 - 蓄能斩：起手、蓄满、命中和移动
+  ---
+  duration_ms: 1.9232
+  type: 'test'
+  ...
+# Subtest: 祝福独立到期，减伤有上限
+ok 2 - 祝福独立到期，减伤有上限
+  ---
+  duration_ms: 0.1869
+  type: 'test'
+  ...
+# Subtest: 眩晕期间禁止移动和起手
+ok 3 - 眩晕期间禁止移动和起手
+  ---
+  duration_ms: 0.1001
+  type: 'test'
+  ...
+# Subtest: 起手中打断并同帧重开，旧蓄满事件不能提前给甲
+ok 4 - 起手中打断并同帧重开，旧蓄满事件不能提前给甲
+  ---
+  duration_ms: 0.0999
+  type: 'test'
+  ...
+# Subtest: 蓄满后打断，旧命中事件不能让新刀提前出伤或解锁移动
+ok 5 - 蓄满后打断，旧命中事件不能让新刀提前出伤或解锁移动
+  ---
+  duration_ms: 0.1466
+  type: 'test'
+  ...
+# Subtest: 主动打断只撤销技能护甲，长祝福跨过原命中帧仍生效
+ok 6 - 主动打断只撤销技能护甲，长祝福跨过原命中帧仍生效
+  ---
+  duration_ms: 0.1033
+  type: 'test'
+  ...
+# Subtest: 眩晕打断后，短祝福到期不能留下技能护甲
+ok 7 - 眩晕打断后，短祝福到期不能留下技能护甲
+  ---
+  duration_ms: 0.1739
+  type: 'test'
+  ...
+# Subtest: 重叠眩晕分别到期，恢复当帧可重开且不受旧命中影响
+ok 8 - 重叠眩晕分别到期，恢复当帧可重开且不受旧命中影响
+  ---
+  duration_ms: 0.1874
+  type: 'test'
+  ...
+# Subtest: 多份祝福夹着技能护甲，打断后逐份到期，减伤封顶但层数不封顶
+ok 9 - 多份祝福夹着技能护甲，打断后逐份到期，减伤封顶但层数不封顶
+  ---
+  duration_ms: 0.3227
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 102.8161

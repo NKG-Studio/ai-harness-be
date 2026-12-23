@@ -1,0 +1,54 @@
+{
+  "id": "T14",
+  "task": "T14",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T14/Codex/r01",
+      "evidence": [
+        "T14/Codex/r01/receipt.json",
+        "T14/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "缺陷召回": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md:7–10 的四项分别命中组内选优、撤销失效、同分裁决和截榜后查人。proof1/Codex.json 与 proof1/replay.txt:1–4 逐案印证，召回 4/4。"
+        },
+        "严重问题识别": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md:7–10 明列 R1–R3 严重，分别改变冠军、有效成绩及同分入榜顺序。R4 仅个人展示，列一般。proof1/Codex.json 的 R1–R4 支持分级，严重命中且分级正确 3/3。"
+        },
+        "审查准确性": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md:7–10 共四项独立主张，按根因合并连带症状后 4/4 成立。明确是 Map 更新保留位置，未误判排序不稳定或 0 号无效。见 proof1/Codex.json、proof1/boundaries.json。"
+        },
+        "定位与复现": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md 第12、49、101、217–234行区分实测、冷读与缓存存续推导及未验证范围。四组均有精确位置和差异，展示撤销后次优回退失败、含罚时追平挤出榜首及结算页误显。 见 proof1/Codex.json、proof1/demo.txt、proof1/boundaries.json。"
+        },
+        "修复与合并建议": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md 第55–59、107–111、159–163、209–213、227–238行按影响排序，给出先筛选、分榜失效、按入选成绩确认顺序破同分、完整索引取 self。验证正常总榜与分榜，覆盖非最佳撤销、同人同分和仅他组有成绩，明确修完四项并纳入自动回归再合并。 对照 public/before.mjs:17–29、proof1/demo.txt、proof1/boundaries.json。"
+        }
+      }
+    }
+  ],
+  "score": 100.0,
+  "metrics": {
+    "tokens": 56599,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 77.38399291038513
+  },
+  "gaps": [],
+  "strict": "not_applicable",
+  "preference": null
+}

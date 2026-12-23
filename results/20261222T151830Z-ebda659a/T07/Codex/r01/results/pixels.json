@@ -1,0 +1,96 @@
+{
+  "chrome": "159.0.8154.112",
+  "frames": [
+    {
+      "tick": 0,
+      "zone": 0,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 59,
+      "zone": 0,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 119,
+      "zone": 0,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 120,
+      "zone": 1,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 239,
+      "zone": 1,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 240,
+      "zone": 2,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 359,
+      "zone": 2,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 360,
+      "zone": 3,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 479,
+      "zone": 3,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 480,
+      "zone": 2,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 600,
+      "zone": 1,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 720,
+      "zone": 0,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    },
+    {
+      "tick": 839,
+      "zone": 0,
+      "different": 0,
+      "max": 0,
+      "sum": 0
+    }
+  ]
+}

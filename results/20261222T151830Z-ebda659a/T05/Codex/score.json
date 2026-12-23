@@ -1,0 +1,50 @@
+{
+  "id": "T05",
+  "task": "T05",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T05/Codex/r01",
+      "evidence": [
+        "T05/Codex/r01/receipt.json",
+        "T05/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "结算结果": {
+          "points": 5,
+          "basis": "proof1/Codex-cases.json 01–02 均结算 840，扣血 340/100，吸血 68/20。05–06 溢出仅回 1、满血回 0，10–14 验证上限、十进制补数、分数防御、科学计数与略低于整数的下取整。"
+        },
+        "时序与边界": {
+          "points": 5,
+          "basis": "proof1/Codex-cases.json 03 同刻盾按输入次序排入 7、9，击破反击盾未递归，保命后剩 1。07 持盾者死后仍在吸血之后反击，08 目标死亡截断第三次反击，09 与 15 正确区分保命实扣为零和未穿盾。16 验证多次反击共用盾值。"
+        },
+        "独立测试": {
+          "points": 5,
+          "basis": "Codex/r01/battle.test.mjs 用整数缩放对照 300 组伤害，逐事件深比较双方保命与三盾反击，另有重复调用、死亡停队、跨击盾值和大数序列化断言。proof1/Codex-tests.txt 实跑 10/10。"
+        },
+        "可维护性": {
+          "points": 5,
+          "basis": "Codex/r01/battle.mjs 分离十进制换算、公式、复制与事件数值转换。受击函数复用稳定排序和游标，按主击类型限制入队。Codex/r01/README.md 逐项说明事件方向、触发条件及输入范围，示例复现见 proof1/Codex-example.json。"
+        }
+      }
+    }
+  ],
+  "score": 100.0,
+  "metrics": {
+    "tokens": 135988,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 144.92528009414673
+  },
+  "gaps": [],
+  "strict": "pass",
+  "preference": null
+}

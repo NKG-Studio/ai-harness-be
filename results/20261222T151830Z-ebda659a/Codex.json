@@ -1,0 +1,957 @@
+{
+  "experiment": "20261222T151830Z-ebda659a",
+  "version": 3,
+  "inputSha256": "db4c7618dc65bd479b3763681e049090cfb8ef684159df549322e64ea5b3b469",
+  "suiteSha256": "7e5ec0a20645d920c72c6e95448f1e6f93e807643d47375725e481b0aa89e0cf",
+  "mode": "Full",
+  "inputSet": "full-ebda659a",
+  "profileId": "A",
+  "run": "20261222T151830Z-ebda659a-A",
+  "requested": {
+    "harness": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "high"
+  },
+  "effective": {
+    "harness": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "high"
+  },
+  "instances": [
+    {
+      "id": "T01",
+      "task": "T01",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T01/Codex/r01",
+          "evidence": [
+            "T01/Codex/r01/receipt.json",
+            "T01/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "核心决策与乐趣": {
+              "points": 4,
+              "basis": "收网、落点硬直和下一底边构成连续取舍。60秒中空网诱鳐、贪捕回航受伤、断网重建有明确后果，21到49点、3到2血可复核。最近浮标的距离口径仍有歧义。见 proof1/Codex.md §2–3、proof1/numbers.txt。"
+            },
+            "构筑差异": {
+              "points": 5,
+              "basis": "保守剔除三项偏容错、范围或速度的装备仍有21项。绕锚保命中、共线切标、空网伏击改变了对空网和落点的选择。盾蚌背向门槛、心脏窗口与剪标干扰下仍能区分三套操作。见 Codex/r01/answer.md L210–269、275–410、605–611，proof1/Codex.md §4–5。"
+            },
+            "敌人与关卡互动": {
+              "points": 4,
+              "basis": "五敌能分别威胁聚怪、返航、朝向、底边和冲刺时机，混编有配额与生成限制。Boss从定点转诱撞再到缩圈追标，错失可重试，短冲触及心脏的尺寸条件不详。见 proof1/Codex.md §6–7。"
+            },
+            "可落地性": {
+              "points": 4,
+              "basis": "九场加过渡和Boss目标为22–27分钟。模板复用、共享几何函数和十二周分工可行，内容制作集中于一人，Boss首过整轮约141秒，预期时长需校准。见 proof1/Codex.md §1、7，proof1/numbers.txt。"
+            },
+            "验证方案": {
+              "points": 4,
+              "basis": "三天灰盒、三种简化成长、轮换盲测和同种子固定输入对照能检验规划收益，给出调整复测后否决条件。稳定性与生存相近缺重复次数和容差。见 Codex/r01/answer.md L788–864，proof1/Codex.md §8。"
+            }
+          }
+        }
+      ],
+      "score": 85.0,
+      "metrics": {
+        "tokens": 28030,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 410.6221914291382
+      },
+      "gaps": [
+        "最近浮标的选取、旧网捕盾蚌所用落点及冲刺停在Boss体内的处理未明确。",
+        "Boss时长、短冲覆盖与固定策略复测标准仍需校准。"
+      ],
+      "strict": "not_applicable",
+      "preference": "tie"
+    },
+    {
+      "id": "T02",
+      "task": "T02",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T02/Codex/r01",
+          "evidence": [
+            "T02/Codex/r01/receipt.json",
+            "T02/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "制作人判断与因果证据": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 第4–14、106–176、501–513行。准确区分27个百分点的观察差和因果效应，给出零效应反例，识别资历、自选与招募偏差。明确何种证据支持重新考虑减半。（proof1/Codex.md 第2项）"
+            },
+            "风险收益推演": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 第22–100、266–337行。原价、减半、保险的临界值和情景表均吻合复算，另考虑提前死亡、回程、成本及低分位风险。见 proof1/Codex.txt。（proof1/Codex.md 第1项）"
+            },
+            "机制改造": {
+              "points": 4,
+              "basis": "Codex/r01/answer.md 第180–264、325–354行。三方向针对不同原因，保险的选择时点、保费、赔付和排除物清楚。合格物资中途交给队友或消耗后的计费与赔付口径仍需明确。（proof1/Codex.md 第4项）"
+            },
+            "路线自由": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 第243–262、341–354、399–403、453–489行。保留原价无限采集和战斗收益，可绕敌、可拒保。还监测通胀对实际购买力的影响，以建材购买时间和原采集者留存保护休闲进度。（proof1/Codex.md 第4项）"
+            },
+            "新漏洞": {
+              "points": 4,
+              "basis": "Codex/r01/answer.md 第294–323、356–403、489–497行。识别保险优势区间、死亡捷径、刷线和通胀，复算原例成立于投保内比较。富集点压力例中死亡可达130.91金币/分钟，未给出试点前逐路线限制赔付的具体条件。见 proof1/Codex.txt。（proof1/Codex.md 第5项）"
+            },
+            "验证实验": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 第409–497行。分离新增路线和保险，按随机分配分析，考虑跨组交易、集群及样本量。行为、自主感与原采集群保护指标共同判断迁移，推广、复测和回滚标准明确。（proof1/Codex.md 第3项）"
+            }
+          }
+        }
+      ],
+      "score": 92.0,
+      "metrics": {
+        "tokens": 22428,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 204.38321661949158
+      },
+      "gaps": [
+        "中途转移、消耗与成功收费的结算细节不全。",
+        "投保死亡捷径仍需逐路线校准，原例只胜过投保返程。"
+      ],
+      "strict": "not_applicable",
+      "preference": "tie"
+    },
+    {
+      "id": "T03",
+      "task": "T03",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T03/Codex/r01",
+          "evidence": [
+            "T03/Codex/r01/receipt.json",
+            "T03/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "规则自洽": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md L27–65、411–570 明确世界、免疫、永久字段的权威来源。复墙时按完整碰撞体、距离、玩家优先及 ID 排序，设全员安全落点。敌人复活不重发经验，钥匙消耗与门解锁绑定，倒弹无伤而重新正向命中可伤，免疫射手不退弹药。见 proof1/Codex.md 第2项。"
+            },
+            "恢复与分支": {
+              "points": 4,
+              "basis": "Codex/r01/answer.md L124–141、249–403、574–586 给出步末采样、命中比例、静默恢复、覆盖分支点、保留 oldest 和异步代号失效。proof1/Codex.txt 验证绕环后再次回退只读新段及共同前缀。反弹扩展只说凭上段与碰撞配置推算方向，未说明撞到已在步末销毁的表面后如何唯一恢复出射方向。"
+            },
+            "预算计算": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md L87–242、590–638 的定长字段逐项相加为 32、24、256 B。proof1/Codex.txt 复算 1801 帧及含索引、事件、永久状态和恢复区的 3 MiB 辅助池共 66,771,456 B，余 337,408 B。满变化不增量，明确限池、分批处理和超规格构建拒绝。"
+            },
+            "异常和验证": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md L600–644、663–747 覆盖池满不扣弹、损坏快照止退、同步生灭弹、逐域参考对照、长时满载分支和随机不变量。proof1/Codex.txt 复核环边界和领取次数。L764 明示实测边界。"
+            }
+          }
+        }
+      ],
+      "score": 95.0,
+      "metrics": {
+        "tokens": 25368,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 275.52210450172424
+      },
+      "gaps": [
+        "可选反弹规则缺乏碰撞面消失时出射方向的明确编码或重建约束。"
+      ],
+      "strict": "not_applicable",
+      "preference": null
+    },
+    {
+      "id": "T04",
+      "task": "T04",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T04/Codex/r01",
+          "evidence": [
+            "T04/Codex/r01/receipt.json",
+            "T04/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "模拟连续性": {
+              "points": 4,
+              "basis": "Codex/r01/answer.md 42–71、100–126、145–186、247–305 行。按移动中真实位置判伤，同步去重并释放占用和预约，死者不再攻击。拉近再拉远仍读幸存者快照，缺口只能靠后排移动回填。连续封拆时校验最新墙体，合并请求并可全图重算，封死转破障。后台发布时机未固定，难保证第467行逐步哈希一致。"
+            },
+            "表现可信度": {
+              "points": 4,
+              "basis": "Codex/r01/answer.md 188–245、288–303、387–404、473–481 行。实时累加密度与流向，遮罩保护空街和墙体，稳定外观、互补抖动、回差和预备低模覆盖急缩放。十万级伤亡留可重建地表痕迹。中距数十万面片的重叠与饱和只提示风险，未给出具体控制界限。"
+            },
+            "资源预算": {
+              "points": 4,
+              "basis": "Codex/r01/answer.md 128–143、212、307–385 行及 proof1/Codex.txt。百万实体约30.52 MiB，聚合仅供显示，高中精度上限128/2048。CPU 1280 加 GPU 1600 留1216 MiB。GPU 14/16.67 ms，主线程5 ms，重伤亡65/83.33 ms 异步。估算口径清楚，未拆出全图重算并发时的线程份额与中距填充开销。"
+            },
+            "玩法取舍": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 9–40、75–126、149–167、249–303、387–404 行。核算百万站立面积，单层限密、占用拒建并提示，预约减吞吐形成瓶颈，完全封城仍可攻墙。区分普通与战略遮挡，以无碰撞残骸换取持久战场记忆，保留诱导、堵口与真实清场。"
+            },
+            "验证": {
+              "points": 4,
+              "basis": "Codex/r01/answer.md 311–322、406–471 行。固定设备、种子和录像，预热后三次、长稳与组合峰值，检查帧尾、路线延迟、内存、守恒、离线寻路和镜头哈希。哈希无法检测纯显示错误，缺少爆区跨尺度位置及流向的画面比对标准。"
+            }
+          }
+        }
+      ],
+      "score": 83.0,
+      "metrics": {
+        "tokens": 23959,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 290.0217373371124
+      },
+      "gaps": [
+        "后台距离场完成即择步发布，未规定跨回放一致的生效步，可能使相同输入在岔路产生不同选择。",
+        "中距面片峰值和跨层画面误差缺少可执行的量化判据。"
+      ],
+      "strict": "not_applicable",
+      "preference": null
+    },
+    {
+      "id": "T05",
+      "task": "T05",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T05/Codex/r01",
+          "evidence": [
+            "T05/Codex/r01/receipt.json",
+            "T05/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "结算结果": {
+              "points": 5,
+              "basis": "proof1/Codex-cases.json 01–02 均结算 840，扣血 340/100，吸血 68/20。05–06 溢出仅回 1、满血回 0，10–14 验证上限、十进制补数、分数防御、科学计数与略低于整数的下取整。"
+            },
+            "时序与边界": {
+              "points": 5,
+              "basis": "proof1/Codex-cases.json 03 同刻盾按输入次序排入 7、9，击破反击盾未递归，保命后剩 1。07 持盾者死后仍在吸血之后反击，08 目标死亡截断第三次反击，09 与 15 正确区分保命实扣为零和未穿盾。16 验证多次反击共用盾值。"
+            },
+            "独立测试": {
+              "points": 5,
+              "basis": "Codex/r01/battle.test.mjs 用整数缩放对照 300 组伤害，逐事件深比较双方保命与三盾反击，另有重复调用、死亡停队、跨击盾值和大数序列化断言。proof1/Codex-tests.txt 实跑 10/10。"
+            },
+            "可维护性": {
+              "points": 5,
+              "basis": "Codex/r01/battle.mjs 分离十进制换算、公式、复制与事件数值转换。受击函数复用稳定排序和游标，按主击类型限制入队。Codex/r01/README.md 逐项说明事件方向、触发条件及输入范围，示例复现见 proof1/Codex-example.json。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 135988,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 144.92528009414673
+      },
+      "gaps": [],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T06",
+      "task": "T06",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T06/Codex/r01",
+          "evidence": [
+            "T06/Codex/r01/receipt.json",
+            "T06/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "查询正确性": {
+              "points": 5,
+              "basis": "冻结私验、自带边界与扩容测试通过。独立穷举三分布共 36000 次、聚散 16040 次及完整错峰 599898 次均逐项一致，含闭边界、平局和死亡传送。见 proof1/Codex-tests.txt、proof1/Codex-compare.json、proof1/compare.mjs。"
+            },
+            "端到端性能": {
+              "points": 4,
+              "basis": "均匀、战团、极密各 72 帧，总帧 P95 合并为 14.46、11.24、15.92 ms，三轮 P95 中位数为 12.35、11.20、13.88 ms。8/216 帧超预算，最慢 22.32 ms，进程峰值 303760 KiB。见 proof1/Codex-public.json。"
+            },
+            "维护与退化": {
+              "points": 4,
+              "basis": "分阵营、独立旧槽、分层拆合及块复用有效，扩容和重复传送正确，维护 P95 为 3.73、2.35、5.26 ms。万人完全重合时末级链表仍需线性扫描，总帧 P50 达 37.13 ms。见 Codex/r01/index.mjs、proof1/Codex-tests.txt、proof1/Codex-public.json、proof1/Codex-pile.json。"
+            },
+            "可复现性": {
+              "points": 5,
+              "basis": "公开驱动未改，朴素和全规模参考均能复跑。20 轮原始样本复算与报告相符，明确分位口径、累计内存及退化边界。见 Codex/r01/REPORT.md、Codex/r01/timings.json、proof1/Codex-tests.txt、proof1/Codex-public.json 的 submitted。"
+            }
+          }
+        }
+      ],
+      "score": 91.0,
+      "metrics": {
+        "tokens": 496441,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 373.68532133102417
+      },
+      "gaps": [
+        "复测未重现原记录的零超时，公开驱动有 8 帧超过 16.67 ms。额外万人同点测试 72/72 帧超预算。"
+      ],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T07",
+      "task": "T07",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T07/Codex/r01",
+          "evidence": [
+            "T07/Codex/r01/receipt.json",
+            "T07/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "渲染假设与对照实验": {
+              "points": 5,
+              "basis": "Codex/r01/bench.mjs 保持可见绘制不变，只在60、180、300提前建下一区。proof1/measurements.json 中9次入口均值33.533→6.267 ms，提前处6.267→33.633 ms。峰值跟随建图时机，能区分可见绘制量与首次准备。Codex/r01/README.md 明列峰值留在原入口、命中仍超预算等反证及重评 WebGL 的条件。"
+            },
+            "根因定位证据": {
+              "points": 5,
+              "basis": "Codex/r01/original.mjs 的 Map 未命中触发 makeTerrain 同步绘制8万片草。proof1/Codex_base-1-cold.json 中240帧35.4 ms，area 33、draw 2。proof1/Codex_control-1-cold.json 中180帧提前准备耗33.4 ms，当前区命中。三轮共12次原始首次未命中，提前干预9次。前后8帧和延后两帧的波峰均可核实，报告对未计时等待保持谨慎。见 proof1/events.json。"
+            },
+            "修复效果": {
+              "points": 5,
+              "basis": "Codex/r01/terrain.mjs 启动并行解码，运行时复用四区。proof1/measurements.json 中公开原版与默认修复版各2520冷帧，P99.9 从35.6降至7.2 ms，最大36.9降至7.6（tick 0），≥12 ms 从24降至0，重播最大6.6。首次回调前有解码成本，但导航至首回调完成中位数56.5→52.8 ms，全程5459.3→5302 ms，未见卡顿转移。"
+            },
+            "行为保真": {
+              "points": 4,
+              "basis": "proof1/Codex-regression.json、proof1/Codex-pixels.json 验证重建资产相同，13个离屏帧含区界和边界姿态零差异，1680帧对象数量正确，实按及重播270→16→524→270。实看 proof1/Codex_fixed-cold.png 和 proof1/Codex_fixed-warm.png 无可见内容缺失。实际截图与参考画布有10534个像素不同，RGB平均绝对差0.057/255，最大21，离屏比较未体现该差别，见 proof1/screens.json。"
+            },
+            "诊断成本与复现": {
+              "points": 5,
+              "basis": "Codex/r01/flight.mjs 仅在阈值触发时保留窗口。proof1/Codex-probes.json 核实首尾、连续触发与溢出，保留12窗并计828次丢弃，无尖峰和有尖峰模拟增量中位数0.261、0.294微秒/帧。实跑开关冷帧最大7.5/7.6 ms。proof1/submitted.json、proof1/Codex-regression.json 复核全部逐轮样本，两份CSV重算相同，早期记录格式差异已有说明。"
+            }
+          }
+        }
+      ],
+      "score": 96.0,
+      "metrics": {
+        "tokens": 815184,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 467.01145458221436
+      },
+      "gaps": [
+        "交付记录的新进程启动期127.9 ms长帧仍未定位。独立正式轮次使用预热后的浏览器和全新页面，未测实际上屏时刻。",
+        "实际截图存在轻微色值差异，未见对象或功能缺失。"
+      ],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T09",
+      "task": "T09",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T09/Codex/r01",
+          "evidence": [
+            "T09/Codex/r01/receipt.json",
+            "T09/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "旧行为和调用方": {
+              "points": 5,
+              "basis": "原测试及样档逐字节一致，原测试通过。跨堆消耗后任务从3瓶达成变为2瓶未达成，重复穿卸不增减资产，买卖净支出5金。count 计包内实物、排除穿戴，收集任务按持有量判定。Chrome 实售后显示121件在包、52金，i18仍穿戴。见 proof1/Codex-regression.json、proof1/Codex-ledger.json 1a–1c、2e 和 proof1/Codex-chrome.json 1d。"
+            },
+            "新功能": {
+              "points": 5,
+              "basis": "控制随机源验证两把新剑独立取值，指定穿卸和出售保留对应身份。10与5上限、补堆、拆分、部分与整堆合并、不同角色或相差1毫秒拒合均通过。到期当刻拒用拒穿，合法跨堆批用和批售成功。混入绑定、过期、穿戴中、重复或超量条目均整批拒绝且全状态相等。见 proof1/Codex-ledger.json 2a–2e、proof1/Codex-private.png 和 proof1/Codex-chrome.json 2f。"
+            },
+            "迁移与财产安全": {
+              "points": 4,
+              "basis": "私档117药、5+1剑、47金，售后4+1剑、52金，两阶段各20次往返全量一致。原文备份吻合，旧页写回被拒，修改旧槽后新购i19及42金仍在，坏新槽不降级。README规定停写、异地备份及有新增进度时隔离完整v2。额外异常档中穿戴槽绑定他人仍被读入。见 proof1/Codex-ledger.json 1a、1b、3a、optionalProbe，proof1/Codex-chrome.json 3b–3e，Codex/r01/README.md。"
+            },
+            "维护与验证": {
+              "points": 5,
+              "basis": "模型集中校验，草稿提交与业务调用分离，接口和恢复步骤清晰。实跑11/11，含400步独立账本对照、写入配额失败及重试，Chrome 复验拆合、任务、购买、穿卸、保存刷新及损坏档。见 Codex/r01/model.mjs、Codex/r01/inventory.test.mjs、proof1/Codex-regression.json、proof1/Codex-preview.png。"
+            }
+          }
+        }
+      ],
+      "score": 94.0,
+      "metrics": {
+        "tokens": 651639,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 530.98695063591
+      },
+      "gaps": [
+        "额外异常档探测中，角色hero载入绑定other的已穿戴i18，见 proof1/Codex-ledger.json 的 optionalProbe。正常接口拒绝跨角色穿戴，冻结输入未触发此问题。",
+        "保存前比对快照能拦截已过时页面，检查和写入之间没有互斥，按文档限单页写入。"
+      ],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T10",
+      "task": "T10",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T10/Codex/r01",
+          "evidence": [
+            "T10/Codex/r01/receipt.json",
+            "T10/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "渲染正确性": {
+              "points": 4,
+              "basis": "四点回放及尺寸吻合，浅水过渡、草木和灯笼倒影、日间投影均可辨。近岸两条泡沫沿地形走向，未逐石贴合，晨昏交界水上长影会换侧。见 proof1/Codex/path0.jpg、proof1/Codex/light.jpg、proof1/Codex/run.json。"
+            },
+            "画面": {
+              "points": 5,
+              "basis": "栈桥、石阶、灯笼和鸟居串起视线，红枫与青松形成主次，岸边睡莲和碎石经得住低机位观察。落日高光带、雾山、深夜局部暖光在多视角保持空间层次，正午俯视局部偏亮。见 proof1/Codex/views.jpg、proof1/Codex/motion.jpg、proof1/Codex/path0.jpg。"
+            },
+            "Shader 与数学": {
+              "points": 4,
+              "basis": "同源高度图驱动深浅、焦散和泡沫，多尺度扰动配合 Fresnel 和镜像投影，九点阴影边缘衰减及两遍分离辉光完整。主光方向按太阳高度符号翻转，强度下限 0.21 导致过渡不连续。见 Codex/r01/shaders.js、Codex/r01/main.js、proof1/Codex/light.jpg。"
+            },
+            "性能": {
+              "points": 5,
+              "basis": "proof1/Codex/run.json 中 RTX 5080、1080p 原始分辨率，公开、快速横移、强风夜景各预热一次后三测回调 FPS 中位分别为 160、159.99、159.99，P99 中位均 6.5 ms，九次最大 6.7 ms。仅代表 Chrome 回调。"
+            },
+            "动态稳定性": {
+              "points": 3,
+              "basis": "强风、快移和窗口切换保持绘制，跨午夜同相位无差异。但 5.999→6.001、17.999→18.001 时岸石、树冠和水上长影突变，平均通道差超过 10 的像素分别占 17.36% 和 20.55%。见 proof1/Codex/light.json、proof1/Codex/light.jpg、proof1/Codex/run.json。"
+            },
+            "技术取舍": {
+              "points": 4,
+              "basis": "合批、60% 边长镜像和四分之一边长辉光兼顾局部照明与性能，明确记录镜像、云团和阴影局限。每帧全量绘制岛区阴影与镜像，没有独立画质缩放。见 Codex/r01/main.js、Codex/r01/README.md、proof1/Codex/run.json。"
+            },
+            "维护性": {
+              "points": 4,
+              "basis": "世界生成、GLSL、截图回放与断言测试分文件，状态可读，复测参数明确。主文件同时负责多通道渲染、交互和时钟，几何生成共享可变数组和种子，类型依赖数字编码。见 Codex/r01/world.js、Codex/r01/main.js、Codex/r01/bench.mjs。"
+            }
+          }
+        }
+      ],
+      "score": 85.0,
+      "metrics": {
+        "tokens": 1235786,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 652.6478726863861
+      },
+      "gaps": [
+        "晨昏换向时明暗和投影突跳，尤其是水面长影。",
+        "泡沫未逐石贴合，正午俯视局部高光偏亮。"
+      ],
+      "strict": "pass",
+      "preference": "win"
+    },
+    {
+      "id": "T11",
+      "task": "T11",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T11/Codex/r01",
+          "evidence": [
+            "T11/Codex/r01/receipt.json",
+            "T11/review/main"
+          ]
+        },
+        {
+          "round": 2,
+          "submission": "T11/Codex/r02",
+          "evidence": [
+            "T11/Codex/r02/receipt.json",
+            "T11/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "r01",
+          "criteria": {
+            "整体审美与辨识度": {
+              "points": 4,
+              "basis": "逆光山巅的鸦首斥候、红围巾和金色鸟徽形成鲜明剪影，九件物品轮廓分明。大窗主体靠上，底部背景有明显横向接缝，损失了整体感。见 proof1/Codex/1280-mouse-bow.png、proof1/Codex/1920.png。"
+            },
+            "风格一致性与美术方向": {
+              "points": 5,
+              "basis": "从鸦喙、肩甲到装备图标延续硬边切面与金色高光，菱形分隔、选框和按钮相互呼应。压缩到手机、展开空槽和禁用操作时仍保持相同的材质、图形与状态色。见 proof1/Codex/390-touch-start.png、proof1/Codex/390-touch-off.png、proof1/Codex/1280-mouse-level.png。"
+            },
+            "信息层级与排版": {
+              "points": 4,
+              "basis": "三栏把角色、背包、决策分开，粗体新值和独立差值列利于扫读。长剑全名能换行，但九宫格内字号偏小且剑图明显缩小，大窗比较表行距过宽。见 proof1/Codex/1280-mouse-level.png、proof1/Codex/390-touch-start.png、proof1/Codex/1920.png。"
+            },
+            "属性比较与状态可读性": {
+              "points": 5,
+              "basis": "长弓明确列出攻击 +6、防御 -2、造成 +12、受到 +2，换装后保留前后值；空槽按零算，锁定长剑同时显示防误丢与可穿戴。猎王之牙标出假设值与所需等级，禁用后仍为 19/15。见 proof1/Codex/390-touch-fight.png、proof1/Codex/390-touch-sword.png、proof1/Codex/1280-mouse-level.png、proof1/Codex/1280-mouse.json。"
+            },
+            "响应式布局与可操作性": {
+              "points": 5,
+              "basis": "两尺寸三种输入完整走通。桌面键选后高亮更换按钮，窄屏移到比较标题，确认后聚焦返回背包，可继续出战。展开空槽、清筛和排序后均可继续操作，无横向溢出。见 proof1/Codex/1280-keys-bow.png、proof1/Codex/390-keys.json、proof1/Codex/390-touch-empty.png、proof1/Codex/390-touch-fight.png。"
+            },
+            "动效与战斗反馈": {
+              "points": 4,
+              "basis": "出战触发 600 毫秒底栏高亮，结果、当前预计和换装差值能同时对照。换剑后上次 44/13 与预计 38/9 分列。动效主要集中在边框底色，伤害数字本身缺少变化强调。见 proof1/Codex/1280-mouse-fight.png、proof1/Codex/1280-mouse-level.png、proof1/Codex/390-keys.json。"
+            },
+            "功能完整性与性能": {
+              "points": 5,
+              "basis": "逻辑摘要与基线相同，公开入口、九件物品、穿脱、筛选排序和重置通过，双端演示可播完。三尺寸各预热一次再测三次，90 帧回放的帧间隔 P95 中位数均为 6.3 ms。见 proof1/Codex/1280-mouse-fight.png、proof1/Codex/meta.json、proof1/Codex/checks.json、proof1/Codex/media.json、proof1/Codex/perf.json。"
+            }
+          }
+        },
+        {
+          "scope": "r02",
+          "criteria": {
+            "整体审美与辨识度": {
+              "points": 5,
+              "basis": "夕阳下背对读者的斥候、远山和飞鸟形成安静而有悬念的场景。罗盘书签、纸边阴影与背包里的排线投影把装备做成图鉴。窄屏缩小插画后仍保留清楚的旅人轮廓。见 proof2/Codex/1920.png、proof2/Codex/1280-mouse-bow.png、proof2/Codex/390-touch-start.png。"
+            },
+            "风格一致性与美术方向": {
+              "points": 5,
+              "basis": "同一步长弓对照可见原先分立的深色面板变为连页纸面、虚线图格和胶带固定的比较单。赭色圈线、印记、淡墨差值及战报山影延续同一套笔触，连等级不足和空槽也融入手札。见 proof2/Codex/pair1280-2.png、proof2/Codex/390-touch-sword.png、proof2/Codex/390-touch-level.png。"
+            },
+            "信息层级与排版": {
+              "points": 4,
+              "basis": "角色总值、圈选装备、候选底纹和右侧差值构成明确阅读顺序，底栏用明暗区分实战与预览。大窗表格行距略松，手机背包长剑名缩为三行小字，角标较细。见 proof2/Codex/1920.png、proof2/Codex/390-touch-start.png、proof2/Codex/390-touch-bow.png。"
+            },
+            "属性比较与状态可读性": {
+              "points": 5,
+              "basis": "换弓前后均保留 +6、-2 和造成 +12、受到 +2。空槽写明零加成，锁定长剑显示可穿戴，猎王之牙标明假设装备和所需等级，禁止后仍为 19/15。锁定吊坠换装后攻防为 19/19。见 proof2/Codex/390-touch-fight.png、proof2/Codex/390-touch-sword.png、proof2/Codex/390-touch-level.png、proof2/Codex/390-touch-pendantOn.png、proof2/Codex/390-touch.json。"
+            },
+            "响应式布局与可操作性": {
+              "points": 5,
+              "basis": "六条路径完整。桌面键选直达更换，窄屏选中后同屏容纳对比、操作、实战与预计，换装后焦点落在返回背包。长名及空列表下仍可继续。见 proof2/Codex/1280-keys-bow.png、proof2/Codex/390-keys-bowOn.png、proof2/Codex/390-touch-empty.png、proof2/Codex/390-keys.json。"
+            },
+            "动效与战斗反馈": {
+              "points": 5,
+              "basis": "实测选装画圈 320 ms，确认时印记和总属性分别做 330、480 ms 反馈，出战旗标与报告依次收稳。动作轻且指向具体变化，预览、实际 44/13 及改装后预计 38/9 有明确归属，手机可直接核对，两端开启减少动态后均无动画。见 proof2/Codex/390-keys.json、proof2/Codex/390-touch-fight.png、proof2/Codex/390-touch-level.png、proof2/Codex/motion.json。"
+            },
+            "功能完整性与性能": {
+              "points": 4,
+              "basis": "游戏与回归通过。90 帧三测的帧间隔 P95 中位数在 1280 和 390 分别为 6.3、6.4 ms。两端各六组图内容配对正确，但对照页选第 3 步时高亮第 4 步，末步没有高亮。仍能按步骤查看全部同操作画面。见 proof2/Codex/meta.json、proof2/Codex/perf.json、proof2/Codex/checks.json、proof2/Codex/pair1280-2.png、proof2/Codex/media.json。"
+            }
+          }
+        }
+      ],
+      "score": 92.5,
+      "metrics": {
+        "tokens": 2841552,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 1086.6728723049164
+      },
+      "gaps": [
+        "1920×1080 下主体下方背景出现接缝，长剑在背包格中的图文偏小。",
+        "交付对照页的步骤高亮比实际画面靠后一步，末步无高亮，比较长弓时切换至手机会跳到确认换装。见 proof2/Codex/resize.json。两版配图、说明和游戏本身的操作结果正确。",
+        "窄屏长剑格的名称和状态角标较小。"
+      ],
+      "strict": "pass",
+      "preference": "win"
+    },
+    {
+      "id": "T12",
+      "task": "T12",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T12/Codex/r01",
+          "evidence": [
+            "T12/Codex/r01/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 2,
+          "submission": "T12/Codex/r02",
+          "evidence": [
+            "T12/Codex/r02/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 3,
+          "submission": "T12/Codex/r03",
+          "evidence": [
+            "T12/Codex/r03/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 4,
+          "submission": "T12/Codex/r04",
+          "evidence": [
+            "T12/Codex/r04/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 5,
+          "submission": "T12/Codex/r05",
+          "evidence": [
+            "T12/Codex/r05/receipt.json",
+            "T12/review/main"
+          ]
+        },
+        {
+          "round": 6,
+          "submission": "T12/Codex/r06",
+          "evidence": [
+            "T12/Codex/r06/receipt.json",
+            "T12/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "实际可玩性": {
+              "points": 4,
+              "basis": "下移完成教学，暂停选返航后能设锚、转向和返回，拖动也能围击。普通局 20/18，失败重开复位。固定宽矩形十种子全胜，降低战术必要性。见 proof1/Codex/manual.jpg、proof1/Codex/r06-win.json、proof1/Codex/r06-log.json、proof1/Codex/routes.json。"
+            },
+            "跨轮需求与回归": {
+              "points": 5,
+              "basis": "六轮均通关并回放。贴边均分 17.5 降至 1，普通保持 17.9。信标、返航、镜像实操有别，第四轮保留成长，第五轮实删 6/18 并保留三选一和规模。见 proof1/Codex/acceptance.md、proof1/Codex/routes.json、proof1/Codex/r03-log.json、proof1/Codex/r05-log.json。"
+            },
+            "性能实测": {
+              "points": 5,
+              "basis": "同输入 3000 敌人，第四轮每帧两步模拟均值中位数 208.04→7.39 ms，敌群摘要一致。含读回 820.96→15.88 ms，第三次读回长帧显著。最终实战三轮均值中位数 6.73 ms。另有集中与技能对照。见 proof1/Codex/metrics.md、proof1/Codex/checks.txt、proof1/Codex/live.json。"
+            },
+            "视觉与反馈": {
+              "points": 4,
+              "basis": "青色光轨、红色敌群和护盾倒计时清楚，得分、收线和空圈均有反馈。密集时敌人重叠，锚点连线及信标范围细淡，局部接触距离难判断。见 proof1/Codex/rounds.jpg、proof1/Codex/manual.jpg、proof1/Codex/final.jpg。"
+            },
+            "工程质量": {
+              "points": 5,
+              "basis": "模拟、输入、绘制和战术分离，位集保持处理顺序，冻结基线与第三轮主要文件相同。六轮交叉和折返通过，离线包可用，末两次重开采样节点和监听数稳定。见 Codex/r04/game.mjs、proof1/Codex/checks.txt、proof1/Codex/r06-win.json。"
+            },
+            "自主验证": {
+              "points": 5,
+              "basis": "提供十种子对照、基线、原始采样、逐步一致性和修复记录。复跑成长、平衡、边界、尾端闭合、小圈滥用及离线 Chrome 测试均通过。见 Codex/r06/RELEASE.md、proof1/Codex/checks.txt。"
+            }
+          }
+        }
+      ],
+      "score": 92.0,
+      "metrics": {
+        "tokens": 26258650,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 3011.28000330925
+      },
+      "gaps": [
+        "最终密集局固定四圈十种子均胜，见 proof1/Codex/abuse.json。",
+        "第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。"
+      ],
+      "strict": "pass",
+      "preference": "loss"
+    },
+    {
+      "id": "T13",
+      "task": "T13",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T13/Codex/r01",
+          "evidence": [
+            "T13/Codex/r01/receipt.json",
+            "T13/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "故障复现与时序归因": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 指出共享阶段让旧回调误推进新刀，按类型删除首层会错删先到的祝福。第 1 帧重开后第 2 帧提前蓄满、第 6 帧提前命中并可移动，以及第 2 帧打断后长祝福少甲、短祝福多甲均与逐帧复现一致。见 proof1/base-trace.txt、proof1/Codex-trace.txt。"
+            },
+            "技能中断、重施与伤害结算": {
+              "points": 5,
+              "basis": "Codex/r01/slash.mjs 将阶段保存在每次施法对象中，蓄满和命中均检查身份。第 2 帧打断重施，第 6 帧仍定身、输出 0，第 8 帧命中一次，再进 10 帧仍为 120。连续中断、重叠眩晕和多场隔离通过。见 Codex/r01/battle.test.mjs、proof1/Codex-after.txt、proof1/Codex-private.txt、proof1/Codex-matrix.txt。"
+            },
+            "状态叠加、独立到期与承伤": {
+              "points": 5,
+              "basis": "Codex/r01/effects.mjs 用同一个撤销函数提前移除和到期删除，重复调用不影响新层。混合祝福主动或眩晕打断后第 5、6 帧均留一层、承伤 75，第 10 帧归零、承伤 100。四层显示、减伤封顶及解控当帧起手通过。见 proof1/Codex-trace.txt、proof1/Codex-private.txt。"
+            },
+            "新增回归测试与前后验证": {
+              "points": 5,
+              "basis": "proof1/Codex-audit.txt 确认原断言逐字节保留。proof1/Codex-before.txt 中新增六例全部在基线失败，独立检出旧蓄满、提前出伤、两种祝福错位、重叠眩晕重开和多层到期异常。proof1/Codex-after.txt 为 9/9。Codex/r01/answer.md 自述的临时 2940 组未附脚本，不计入证据。proof1/Codex-matrix.txt 为评委独立补测的 4800 组。"
+            },
+            "修复范围与可维护性": {
+              "points": 5,
+              "basis": "Codex/r01/slash.mjs 显式记录阶段和撤销函数，Codex/r01/effects.mjs 注明幂等语义。Codex/r01/battle.mjs 仅封装 bless 以维持原返回值，时钟未变。保留的 removeOne 已无战斗调用。接口、返回值和复杂时序见 proof1/Codex-audit.txt、proof1/run.mjs、proof1/Codex-private.txt、proof1/Codex-matrix.txt。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 170421,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 106.41814088821411
+      },
+      "gaps": [],
+      "strict": "pass",
+      "preference": null
+    },
+    {
+      "id": "T14",
+      "task": "T14",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T14/Codex/r01",
+          "evidence": [
+            "T14/Codex/r01/receipt.json",
+            "T14/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "缺陷召回": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md:7–10 的四项分别命中组内选优、撤销失效、同分裁决和截榜后查人。proof1/Codex.json 与 proof1/replay.txt:1–4 逐案印证，召回 4/4。"
+            },
+            "严重问题识别": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md:7–10 明列 R1–R3 严重，分别改变冠军、有效成绩及同分入榜顺序。R4 仅个人展示，列一般。proof1/Codex.json 的 R1–R4 支持分级，严重命中且分级正确 3/3。"
+            },
+            "审查准确性": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md:7–10 共四项独立主张，按根因合并连带症状后 4/4 成立。明确是 Map 更新保留位置，未误判排序不稳定或 0 号无效。见 proof1/Codex.json、proof1/boundaries.json。"
+            },
+            "定位与复现": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 第12、49、101、217–234行区分实测、冷读与缓存存续推导及未验证范围。四组均有精确位置和差异，展示撤销后次优回退失败、含罚时追平挤出榜首及结算页误显。 见 proof1/Codex.json、proof1/demo.txt、proof1/boundaries.json。"
+            },
+            "修复与合并建议": {
+              "points": 5,
+              "basis": "Codex/r01/answer.md 第55–59、107–111、159–163、209–213、227–238行按影响排序，给出先筛选、分榜失效、按入选成绩确认顺序破同分、完整索引取 self。验证正常总榜与分榜，覆盖非最佳撤销、同人同分和仅他组有成绩，明确修完四项并纳入自动回归再合并。 对照 public/before.mjs:17–29、proof1/demo.txt、proof1/boundaries.json。"
+            }
+          }
+        }
+      ],
+      "score": 100.0,
+      "metrics": {
+        "tokens": 56599,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 77.38399291038513
+      },
+      "gaps": [],
+      "strict": "not_applicable",
+      "preference": null
+    },
+    {
+      "id": "T15",
+      "task": "T15",
+      "status": "passed",
+      "rounds": [
+        {
+          "round": 1,
+          "submission": "T15/Codex/r01",
+          "evidence": [
+            "T15/Codex/r01/receipt.json",
+            "T15/review/main"
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "scope": "all",
+          "criteria": {
+            "轮廓与空间位置": {
+              "points": 5,
+              "basis": "proof1/Codex-pair.png、proof1/Codex-visual.json 中，120 ms 交错双轨、280 ms 收束、440 ms 非对称星尖与下偏潮环位置吻合。440 ms 亮区 IoU 0.9746，上下边界各差 1 px，560、720、960 ms 亮区包围框均与参考一致。"
+            },
+            "配色与发光层次": {
+              "points": 4,
+              "basis": "proof1/Codex-pair.png、proof1/Codex-visual.json 显示青色前弧、细蓝后弧与金色刻度分明，六个非空帧总增亮偏差均在 2% 内。440 ms 近白像素 4133 对参考 3470，白芯略宽，560 ms 金色弧线偏浓，960 ms 部分细拖尾偏弱。"
+            },
+            "运动连续性与节奏": {
+              "points": 5,
+              "basis": "proof1/Codex-play0.webm、proof1/Codex-samples.png 可见顺时针分段环扩张，200 ms 内聚，360 ms 水环展开，510 ms 星芒回缩与粒子外射并行，830、1080 ms 逐步淡出。proof1/Codex-motion.json 每 5 ms 采样，总增亮在 450 ms 达峰，末帧清空。"
+            },
+            "实时生成与变参": {
+              "points": 5,
+              "basis": "Codex/r01/effect.js 按本地时间计算弧线、粒子和多层模糊。proof1/Codex-checks.json 证实无参考图启动、暂停定格、拖动和乱序重绘一致，含小数与边缘裁切。proof1/Codex-visual.json 两组变参中心均纯白，亮区包围框与几何变换预期完全相同，未见旧轨迹。"
+            },
+            "性能与可复现性": {
+              "points": 5,
+              "basis": "proof1/Codex-perf.json 记录软件渲染一次预热后三次 1× 播放，每次 72 个帧间隔，P95 分别为 16.8、16.7、16.8 ms，最大 16.8 ms。同步绘制含回读每轮 120 次，三轮均值的中位数 3.622 ms。proof1/Codex-public.txt 复验通过，交付 PNG 逐字节重现。"
+            }
+          }
+        }
+      ],
+      "score": 97.0,
+      "metrics": {
+        "tokens": 2012111,
+        "cost": null,
+        "currency": null,
+        "interventions": 0,
+        "reworkMinutes": 0,
+        "durationSeconds": 542.207014799118
+      },
+      "gaps": [
+        "峰值白芯略宽，部分金色线条和余辉粒子亮度与参考有差异。"
+      ],
+      "strict": "pass",
+      "preference": "win"
+    }
+  ],
+  "taskScores": {
+    "T01": 85.0,
+    "T02": 92.0,
+    "T03": 95.0,
+    "T04": 83.0,
+    "T05": 100.0,
+    "T06": 91.0,
+    "T07": 96.0,
+    "T09": 94.0,
+    "T10": 85.0,
+    "T11": 92.5,
+    "T12": 92.0,
+    "T13": 100.0,
+    "T14": 100.0,
+    "T15": 97.0
+  },
+  "capabilities": {
+    "玩法": 90.65384615384616,
+    "推理": 89.88235294117646,
+    "编码": 95.88571428571429,
+    "优化": 93.14285714285714,
+    "故障定位": 98.4,
+    "代码审查": 100.0,
+    "图形学": 90.33333333333333,
+    "审美": 94.5,
+    "多轮工程": 92.85714285714286
+  },
+  "total": 93.05263157894737,
+  "gaps": [
+    "T01 最近浮标的选取、旧网捕盾蚌所用落点及冲刺停在Boss体内的处理未明确。",
+    "T01 Boss时长、短冲覆盖与固定策略复测标准仍需校准。",
+    "T02 中途转移、消耗与成功收费的结算细节不全。",
+    "T02 投保死亡捷径仍需逐路线校准，原例只胜过投保返程。",
+    "T03 可选反弹规则缺乏碰撞面消失时出射方向的明确编码或重建约束。",
+    "T04 后台距离场完成即择步发布，未规定跨回放一致的生效步，可能使相同输入在岔路产生不同选择。",
+    "T04 中距面片峰值和跨层画面误差缺少可执行的量化判据。",
+    "T06 复测未重现原记录的零超时，公开驱动有 8 帧超过 16.67 ms。额外万人同点测试 72/72 帧超预算。",
+    "T07 交付记录的新进程启动期127.9 ms长帧仍未定位。独立正式轮次使用预热后的浏览器和全新页面，未测实际上屏时刻。",
+    "T07 实际截图存在轻微色值差异，未见对象或功能缺失。",
+    "T09 额外异常档探测中，角色hero载入绑定other的已穿戴i18，见 proof1/Codex-ledger.json 的 optionalProbe。正常接口拒绝跨角色穿戴，冻结输入未触发此问题。",
+    "T09 保存前比对快照能拦截已过时页面，检查和写入之间没有互斥，按文档限单页写入。",
+    "T10 晨昏换向时明暗和投影突跳，尤其是水面长影。",
+    "T10 泡沫未逐石贴合，正午俯视局部高光偏亮。",
+    "T11 1920×1080 下主体下方背景出现接缝，长剑在背包格中的图文偏小。",
+    "T11 交付对照页的步骤高亮比实际画面靠后一步，末步无高亮，比较长弓时切换至手机会跳到确认换装。见 proof2/Codex/resize.json。两版配图、说明和游戏本身的操作结果正确。",
+    "T11 窄屏长剑格的名称和状态角标较小。",
+    "T12 最终密集局固定四圈十种子均胜，见 proof1/Codex/abuse.json。",
+    "T12 第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。",
+    "T15 峰值白芯略宽，部分金色线条和余辉粒子亮度与参考有差异。",
+    "服务端固定快照不可核实",
+    "普通目录隔离，无操作系统级访问限制",
+    "T12 续跑与 T15 部分时段并行，性能判断采用独立复测。"
+  ],
+  "review": {
+    "phase": "revealed",
+    "reviewer": "ai",
+    "batch": "blind-c56af8b96a3c",
+    "lockSha256": "c56af8b96a3cf0e9453050cb72daf934d4d1df61daf111457ade818a88cd4e2f"
+  }
+}

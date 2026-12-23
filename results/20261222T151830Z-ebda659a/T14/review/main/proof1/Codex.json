@@ -1,0 +1,509 @@
+{
+  "R1": {
+    "runs": [
+      {
+        "runId": 30,
+        "driverId": 8,
+        "timeMs": 50000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      },
+      {
+        "runId": 20,
+        "driverId": 8,
+        "timeMs": 49000,
+        "penaltyMs": 0,
+        "carClass": "pro",
+        "trackId": "port"
+      },
+      {
+        "runId": 10,
+        "driverId": 0,
+        "timeMs": 51000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      }
+    ],
+    "steps": [
+      {
+        "read": [
+          "port",
+          8
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 20,
+              "totalMs": 49000
+            },
+            {
+              "rank": 2,
+              "driverId": 0,
+              "runId": 10,
+              "totalMs": 51000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 8,
+            "runId": 20,
+            "totalMs": 49000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 20,
+              "totalMs": 49000
+            },
+            {
+              "rank": 2,
+              "driverId": 0,
+              "runId": 10,
+              "totalMs": 51000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 8,
+            "runId": 20,
+            "totalMs": 49000
+          }
+        }
+      },
+      {
+        "read": [
+          "port",
+          8,
+          1,
+          "stock"
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 8,
+            "runId": 30,
+            "totalMs": 50000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 0,
+              "runId": 10,
+              "totalMs": 51000
+            }
+          ],
+          "self": null
+        }
+      }
+    ]
+  },
+  "R2": {
+    "runs": [
+      {
+        "runId": 30,
+        "driverId": 8,
+        "timeMs": 50000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      },
+      {
+        "runId": 20,
+        "driverId": 0,
+        "timeMs": 51000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      },
+      {
+        "runId": 10,
+        "driverId": 8,
+        "timeMs": 52000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      }
+    ],
+    "steps": [
+      {
+        "read": [
+          "port",
+          8
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            },
+            {
+              "rank": 2,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 51000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 8,
+            "runId": 30,
+            "totalMs": 50000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            },
+            {
+              "rank": 2,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 51000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 8,
+            "runId": 30,
+            "totalMs": 50000
+          }
+        }
+      },
+      {
+        "revoke": 30
+      },
+      {
+        "read": [
+          "port",
+          8
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 51000
+            },
+            {
+              "rank": 2,
+              "driverId": 8,
+              "runId": 10,
+              "totalMs": 52000
+            }
+          ],
+          "self": {
+            "rank": 2,
+            "driverId": 8,
+            "runId": 10,
+            "totalMs": 52000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            },
+            {
+              "rank": 2,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 51000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 8,
+            "runId": 30,
+            "totalMs": 50000
+          }
+        }
+      },
+      {
+        "read": [
+          "port",
+          8,
+          10,
+          "stock"
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 51000
+            },
+            {
+              "rank": 2,
+              "driverId": 8,
+              "runId": 10,
+              "totalMs": 52000
+            }
+          ],
+          "self": {
+            "rank": 2,
+            "driverId": 8,
+            "runId": 10,
+            "totalMs": 52000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            },
+            {
+              "rank": 2,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 51000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 8,
+            "runId": 30,
+            "totalMs": 50000
+          }
+        }
+      }
+    ]
+  },
+  "R3": {
+    "runs": [
+      {
+        "runId": 30,
+        "driverId": 8,
+        "timeMs": 52000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      },
+      {
+        "runId": 20,
+        "driverId": 0,
+        "timeMs": 50000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      },
+      {
+        "runId": 10,
+        "driverId": 8,
+        "timeMs": 49000,
+        "penaltyMs": 1000,
+        "carClass": "stock",
+        "trackId": "port"
+      }
+    ],
+    "steps": [
+      {
+        "read": [
+          "port",
+          0,
+          1
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 50000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 20,
+            "totalMs": 50000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 10,
+              "totalMs": 50000
+            }
+          ],
+          "self": null
+        }
+      },
+      {
+        "read": [
+          "port",
+          0,
+          10,
+          "stock"
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 50000
+            },
+            {
+              "rank": 2,
+              "driverId": 8,
+              "runId": 10,
+              "totalMs": 50000
+            }
+          ],
+          "self": {
+            "rank": 1,
+            "driverId": 0,
+            "runId": 20,
+            "totalMs": 50000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 10,
+              "totalMs": 50000
+            },
+            {
+              "rank": 2,
+              "driverId": 0,
+              "runId": 20,
+              "totalMs": 50000
+            }
+          ],
+          "self": {
+            "rank": 2,
+            "driverId": 0,
+            "runId": 20,
+            "totalMs": 50000
+          }
+        }
+      }
+    ]
+  },
+  "R4": {
+    "runs": [
+      {
+        "runId": 30,
+        "driverId": 8,
+        "timeMs": 50000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      },
+      {
+        "runId": 20,
+        "driverId": 0,
+        "timeMs": 51000,
+        "penaltyMs": 0,
+        "carClass": "stock",
+        "trackId": "port"
+      }
+    ],
+    "steps": [
+      {
+        "read": [
+          "port",
+          0,
+          1
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            }
+          ],
+          "self": {
+            "rank": 2,
+            "driverId": 0,
+            "runId": 20,
+            "totalMs": 51000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            }
+          ],
+          "self": null
+        }
+      },
+      {
+        "read": [
+          "port",
+          0,
+          1,
+          "stock"
+        ],
+        "expected": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            }
+          ],
+          "self": {
+            "rank": 2,
+            "driverId": 0,
+            "runId": 20,
+            "totalMs": 51000
+          }
+        },
+        "actual": {
+          "top": [
+            {
+              "rank": 1,
+              "driverId": 8,
+              "runId": 30,
+              "totalMs": 50000
+            }
+          ],
+          "self": null
+        }
+      }
+    ]
+  }
+}

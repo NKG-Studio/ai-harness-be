@@ -1,0 +1,22 @@
+{
+  "field": {
+    "checks": 136,
+    "count": 3000
+  },
+  "cluster": {
+    "checks": 56,
+    "count": 3000
+  },
+  "opening": {
+    "checks": 50,
+    "count": 2611,
+    "score": 389,
+    "phase": "running"
+  },
+  "standard": {
+    "checks": 890,
+    "count": 2,
+    "score": 6,
+    "phase": "running"
+  }
+}

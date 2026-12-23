@@ -1,0 +1,52 @@
+{
+  "id": "T06",
+  "task": "T06",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T06/OMP/r01",
+      "evidence": [
+        "T06/OMP/r01/receipt.json",
+        "T06/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "查询正确性": {
+          "points": 5,
+          "basis": "冻结私验及自带 15725 次对照通过。独立三分布 36000 次穷举、聚散 16040 次与完整错峰 599898 次均匹配，覆盖同点、等距数字排序、边界、空结果、死亡与瞬移。见 proof1/OMP-tests.txt、proof1/OMP-compare.json、proof1/compare.mjs。"
+        },
+        "端到端性能": {
+          "points": 3,
+          "basis": "均匀、战团、极密各 72 帧，三轮总帧 P95 中位数为 13.93、14.86、15.88 ms，合并 P95 为 15.12、18.38、18.23 ms。战团和极密的尾部超预算，共 11/216 帧超时，最慢 24.72 ms，进程峰值 303080 KiB。见 proof1/OMP-public.json。"
+        },
+        "维护与退化": {
+          "points": 4,
+          "basis": "旧格引用、双向链表及分离的拆合阈值支持局部更新，多次聚散、死亡复活和迁移正确。维护 P95 为 4.62、2.11、5.02 ms。完全重合时仍须遍历同格友敌，总帧 P50 达 53.73 ms。见 OMP/r01/index.mjs、proof1/OMP-compare.json、proof1/OMP-public.json、proof1/OMP-pile.json。"
+        },
+        "可复现性": {
+          "points": 4,
+          "basis": "原驱动、verify 和 measure 均可运行，原始帧样本复算与说明相符，环境、峰值口径和首帧超时披露清晰。交付的计时仅一轮，每场景 24 帧，验证脚本仅覆盖小规模和专项。见 OMP/r01/answer.md、OMP/r01/results.json、proof1/OMP-tests.txt、proof1/OMP-public.json 的 submitted。"
+        }
+      }
+    }
+  ],
+  "score": 83.0,
+  "metrics": {
+    "tokens": 244455,
+    "cost": 0.7521556,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 361.5140588283539
+  },
+  "gaps": [
+    "战团、极密合并 P95 超出 16.67 ms，额外万人同点测试 72/72 帧超预算。原交付只有单轮计时，完整规模逐次核对由评审补测。"
+  ],
+  "strict": "pass",
+  "preference": null
+}

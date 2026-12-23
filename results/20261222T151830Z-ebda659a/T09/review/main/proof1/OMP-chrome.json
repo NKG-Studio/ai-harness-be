@@ -1,0 +1,80 @@
+{
+  "id": "OMP",
+  "origin": "http://127.0.0.1:8080/",
+  "checks": [
+    {
+      "name": "3b migration retains original bytes",
+      "evidence": {
+        "keys": [
+          "bag",
+          "bag.v2"
+        ],
+        "oldUnchanged": true,
+        "backupMatches": "manual per README"
+      }
+    },
+    {
+      "name": "1d UI private sale",
+      "evidence": {
+        "summary": "治疗 117 · 解毒 0 · 武器 4",
+        "task": "117 / 3 · 已达成",
+        "gold": "52 金",
+        "weapon": "铁剑#i18\n攻击 +3\n未绑定 · 永久\n卸下"
+      }
+    },
+    {
+      "name": "2f UI illegal sale after bound purchase",
+      "evidence": {
+        "message": "所选物品不满足操作条件",
+        "item": {
+          "uid": "i19",
+          "id": 201,
+          "boundTo": "hero",
+          "expiresAt": 1798002010468,
+          "qty": 1,
+          "affixes": [
+            {
+              "stat": "攻击",
+              "value": 3
+            }
+          ]
+        },
+        "gold": 42,
+        "unchangedInventory": true
+      }
+    },
+    {
+      "name": "export",
+      "evidence": "exact v2"
+    },
+    {
+      "name": "3c stale page write rejected",
+      "evidence": "保存失败：其他页面已更新存档，请先备份本页数据再刷新"
+    },
+    {
+      "name": "3d v2 wins over edited v1",
+      "evidence": {
+        "restoredItem": {
+          "uid": "i19",
+          "id": 201,
+          "boundTo": "hero",
+          "expiresAt": 1798002010468,
+          "qty": 1,
+          "affixes": [
+            {
+              "stat": "攻击",
+              "value": 3
+            }
+          ]
+        },
+        "equalFullState": true
+      }
+    },
+    {
+      "name": "3e broken v2 not overwritten",
+      "evidence": "读取失败，已停止操作。请保留原档：Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

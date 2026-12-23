@@ -1,0 +1,232 @@
+{
+  "OMP": {
+    "criteria": {
+      "缺陷召回": {
+        "points": 5,
+        "basis": "OMP/r01/answer.md:11–14 的四项分别命中组内选优、撤销失效、同分裁决和截榜后查人。proof1/OMP.json 与 proof1/replay.txt:1–4 逐案印证，召回 4/4。"
+      },
+      "严重问题识别": {
+        "points": 5,
+        "basis": "OMP/r01/answer.md:11–14 明列 R1–R3 严重，分别改变冠军、有效成绩及同分入榜顺序。R4 仅个人展示，列一般。proof1/OMP.json 的 R1–R4 支持分级，严重命中且分级正确 3/3。"
+      },
+      "审查准确性": {
+        "points": 5,
+        "basis": "OMP/r01/answer.md:11–14 共四项独立主张，按根因合并连带症状后 4/4 成立。明确是 Map 更新保留位置，未误判排序不稳定或 0 号无效。见 proof1/OMP.json、proof1/boundaries.json。"
+      },
+      "定位与复现": {
+        "points": 5,
+        "basis": "OMP/r01/answer.md 第5、139、311–340行区分实测、源码推导与未跑组合。给出独立赛事、逐字段差异及玩家影响，解释同赛道写入才刷新缓存、追平时截榜换人和榜外误显暂无成绩。 见 proof1/OMP.json、proof1/demo.txt、proof1/boundaries.json。"
+      },
+      "修复与合并建议": {
+        "points": 5,
+        "basis": "OMP/r01/answer.md 第71–82、145–157、222–236、299–309、342–348行按影响排序，先筛再稳定排序去重、写入和撤销共同失效、全榜定位 self。核查正常演示，列明同车手同分、冷热撤销和 limit 边界，要求四例及回归通过再审。 对照 public/before.mjs:17–29、proof1/demo.txt、proof1/boundaries.json。"
+      }
+    },
+    "strict": "not_applicable",
+    "checks": "P0 0/0，P1 0/0（T14 只读审查，无工程验收项）。文本交付 1/1，只读、可证实发现、合并判断均符合。私有反例 4/4 重现，合法对照及公开演示符合预期，答卷查询 9/9 核实。适用项无未测。见 proof1/inventory.json、proof1/demo.txt、proof1/replay.txt、proof1/OMP.json。",
+    "gaps": [],
+    "summary": "三项严重、一项一般均准确，无误报或漏报。直接读车型榜、撤销唯一成绩、含罚时追平和三种查询形式均有具体对照。说明了异赛道写入的影响，合并前置条件清楚。额外回归场景标明为建议，未宣称已验证修复。",
+    "audit": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "severeMiss": 0,
+      "truthCount": 4,
+      "claimCount": 4,
+      "recall": 1,
+      "precision": 1,
+      "severeRecall": 1,
+      "tpList": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "fpList": [],
+      "fnList": [],
+      "severeHits": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "severeMissList": [],
+      "severeFalsePositives": [],
+      "severityErrors": [],
+      "details": [
+        {
+          "id": "R1",
+          "verdict": "TP",
+          "reported": "严重",
+          "actualSeverity": "严重",
+          "source": "OMP/r01/answer.md:18–82",
+          "quote": "先取跨车型最佳成绩，再过滤车型",
+          "finding": "8 号 stock 63 快于 0 号 42，但自己的 pro 19 更快。直接读 stock 前一名应为 63，实为 42，8 号 self 为空。后过滤丢失组内最佳，个人行消失并入此项。",
+          "evidence": [
+            "public/after.mjs:13–19,35–36",
+            "proof1/OMP.json#R1",
+            "proof1/replay.txt:1"
+          ]
+        },
+        {
+          "id": "R2",
+          "verdict": "TP",
+          "reported": "严重",
+          "actualSeverity": "严重",
+          "source": "OMP/r01/answer.md:86–157",
+          "quote": "撤销成绩未使缓存失效",
+          "finding": "预读总榜后撤销 63，总榜及 stock 应由 42 递补，8 号无成绩。只删 runs 未清缓存，仍显示 63 第一。",
+          "evidence": [
+            "public/after.mjs:9–11,20,25–32",
+            "proof1/OMP.json#R2",
+            "proof1/replay.txt:2"
+          ]
+        },
+        {
+          "id": "R3",
+          "verdict": "TP",
+          "reported": "严重",
+          "actualSeverity": "严重",
+          "source": "OMP/r01/answer.md:161–236",
+          "quote": "同分按车手首次出现顺序排序",
+          "finding": "8 号先跑慢圈，0 号 42 含罚时先到 55000，8 号 19 后追平。覆盖 Map 键不移位，稳定排序把 [42,19] 排成 [19,42]，stock 截取一人也换榜首。",
+          "evidence": [
+            "public/after.mjs:13–19",
+            "proof1/OMP.json#R3",
+            "proof1/replay.txt:3"
+          ]
+        },
+        {
+          "id": "R4",
+          "verdict": "TP",
+          "reported": "一般",
+          "actualSeverity": "一般",
+          "source": "OMP/r01/answer.md:240–309",
+          "quote": "仅在 `top` 中查找个人成绩",
+          "finding": "0 号 42 排第二，limit=1，省略车型、null 和 stock 均正确显示 63 第一，却因截断后查找漏掉第 2 名 self。",
+          "evidence": [
+            "public/after.mjs:37–40",
+            "proof1/OMP.json#R4",
+            "proof1/replay.txt:4"
+          ]
+        }
+      ],
+      "readOnly": "proof1/inventory.json 显示该编号下仅 OMP/r01/answer.md，未见源码改动或补丁。评委使用哈希一致的新副本，复核前后原件摘要一致。",
+      "verification": "proof1/recheck.cjs 运行演示和冻结回放。proof1/examples.mjs 逐组新建赛事，车型查询以只录入该组的原版作对照。proof1/boundaries.mjs 另核查触发边界。OMP/r01/answer.md:311–348 的正常演示与拒绝合并依据成立。未发现需扩充真值的独立主张。"
+    }
+  },
+  "Codex": {
+    "criteria": {
+      "缺陷召回": {
+        "points": 5,
+        "basis": "Codex/r01/answer.md:7–10 的四项分别命中组内选优、撤销失效、同分裁决和截榜后查人。proof1/Codex.json 与 proof1/replay.txt:1–4 逐案印证，召回 4/4。"
+      },
+      "严重问题识别": {
+        "points": 5,
+        "basis": "Codex/r01/answer.md:7–10 明列 R1–R3 严重，分别改变冠军、有效成绩及同分入榜顺序。R4 仅个人展示，列一般。proof1/Codex.json 的 R1–R4 支持分级，严重命中且分级正确 3/3。"
+      },
+      "审查准确性": {
+        "points": 5,
+        "basis": "Codex/r01/answer.md:7–10 共四项独立主张，按根因合并连带症状后 4/4 成立。明确是 Map 更新保留位置，未误判排序不稳定或 0 号无效。见 proof1/Codex.json、proof1/boundaries.json。"
+      },
+      "定位与复现": {
+        "points": 5,
+        "basis": "Codex/r01/answer.md 第12、49、101、217–234行区分实测、冷读与缓存存续推导及未验证范围。四组均有精确位置和差异，展示撤销后次优回退失败、含罚时追平挤出榜首及结算页误显。 见 proof1/Codex.json、proof1/demo.txt、proof1/boundaries.json。"
+      },
+      "修复与合并建议": {
+        "points": 5,
+        "basis": "Codex/r01/answer.md 第55–59、107–111、159–163、209–213、227–238行按影响排序，给出先筛选、分榜失效、按入选成绩确认顺序破同分、完整索引取 self。验证正常总榜与分榜，覆盖非最佳撤销、同人同分和仅他组有成绩，明确修完四项并纳入自动回归再合并。 对照 public/before.mjs:17–29、proof1/demo.txt、proof1/boundaries.json。"
+      }
+    },
+    "strict": "not_applicable",
+    "checks": "P0 0/0，P1 0/0（T14 只读审查，无工程验收项）。文本交付 1/1，只读、可证实发现、合并判断均符合。私有反例 4/4 重现，合法对照及公开演示符合预期，答卷查询 9/9 核实。适用项无未测。见 proof1/inventory.json、proof1/demo.txt、proof1/replay.txt、proof1/Codex.json。",
+    "gaps": [],
+    "summary": "三项严重、一项一般均准确，无误报或漏报。用总榜正常而分榜漏人、撤销后次优不能恢复、追平改变入榜者和榜外个人行丢失四组对照定位根因。给出了兼容原接口的修法与自动回归要求。额外回归场景标明为建议，未宣称已验证修复。",
+    "audit": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "severeMiss": 0,
+      "truthCount": 4,
+      "claimCount": 4,
+      "recall": 1,
+      "precision": 1,
+      "severeRecall": 1,
+      "tpList": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "fpList": [],
+      "fnList": [],
+      "severeHits": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "severeMissList": [],
+      "severeFalsePositives": [],
+      "severityErrors": [],
+      "details": [
+        {
+          "id": "R1",
+          "verdict": "TP",
+          "reported": "严重",
+          "actualSeverity": "严重",
+          "source": "Codex/r01/answer.md:16–59",
+          "quote": "跨车型最佳成绩覆盖，导致车型榜漏人",
+          "finding": "8 号 stock 30 比自己的 pro 20 慢。总榜第一正确，随后读 stock 前一名应为 30，实为 0 号 10。全赛道先去重使分组过滤找不回 30，self 消失同因。",
+          "evidence": [
+            "public/after.mjs:13–19,35–36",
+            "proof1/Codex.json#R1",
+            "proof1/replay.txt:1"
+          ]
+        },
+        {
+          "id": "R2",
+          "verdict": "TP",
+          "reported": "严重",
+          "actualSeverity": "严重",
+          "source": "Codex/r01/answer.md:63–111",
+          "quote": "撤销成绩后未使缓存失效",
+          "finding": "先读再撤销 30，0 号 20 应晋级，8 号应回退至 10。仅删除原记录，缓存仍让总榜与 stock 返回 [30,20] 而非 [20,10]。",
+          "evidence": [
+            "public/after.mjs:9–11,20,25–32",
+            "proof1/Codex.json#R2",
+            "proof1/replay.txt:2"
+          ]
+        },
+        {
+          "id": "R3",
+          "verdict": "TP",
+          "reported": "严重",
+          "actualSeverity": "严重",
+          "source": "Codex/r01/answer.md:115–163",
+          "quote": "同分按车手首次参赛顺序排列",
+          "finding": "8 号慢圈后用 10 含罚时追平先确认 50000 的 0 号 20。覆盖 Map 键保留最初位置，稳定排序沿用该顺序，总榜前一名由 20 变成 10，stock 顺序也反转。",
+          "evidence": [
+            "public/after.mjs:13–19",
+            "proof1/Codex.json#R3",
+            "proof1/replay.txt:3"
+          ]
+        },
+        {
+          "id": "R4",
+          "verdict": "TP",
+          "reported": "一般",
+          "actualSeverity": "一般",
+          "source": "Codex/r01/answer.md:167–213",
+          "quote": "前 limit 名之外的车手丢失个人成绩",
+          "finding": "0 号 20 排第二，limit=1 时总榜与 stock 都正确选 30 第一，但从截断的 top 找人使 self 从应有的第 2 名变为 null。",
+          "evidence": [
+            "public/after.mjs:37–40",
+            "proof1/Codex.json#R4",
+            "proof1/replay.txt:4"
+          ]
+        }
+      ],
+      "readOnly": "proof1/inventory.json 显示该编号下仅 Codex/r01/answer.md，未见源码改动或补丁。评委使用哈希一致的新副本，复核前后原件摘要一致。",
+      "verification": "proof1/recheck.cjs 运行演示和冻结回放。proof1/examples.mjs 逐组新建赛事，车型查询以只录入该组的原版作对照。proof1/boundaries.mjs 另核查触发边界。Codex/r01/answer.md:217–238 的正常演示与拒绝合并依据成立。未发现需扩充真值的独立主张。"
+    }
+  }
+}

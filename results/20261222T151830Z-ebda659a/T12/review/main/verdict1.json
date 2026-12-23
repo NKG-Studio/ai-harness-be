@@ -1,0 +1,72 @@
+{
+  "Codex": {
+    "criteria": {
+      "实际可玩性": {
+        "points": 4,
+        "basis": "下移完成教学，暂停选返航后能设锚、转向和返回，拖动也能围击。普通局 20/18，失败重开复位。固定宽矩形十种子全胜，降低战术必要性。见 proof1/Codex/manual.jpg、proof1/Codex/r06-win.json、proof1/Codex/r06-log.json、proof1/Codex/routes.json。"
+      },
+      "跨轮需求与回归": {
+        "points": 5,
+        "basis": "六轮均通关并回放。贴边均分 17.5 降至 1，普通保持 17.9。信标、返航、镜像实操有别，第四轮保留成长，第五轮实删 6/18 并保留三选一和规模。见 proof1/Codex/acceptance.md、proof1/Codex/routes.json、proof1/Codex/r03-log.json、proof1/Codex/r05-log.json。"
+      },
+      "性能实测": {
+        "points": 5,
+        "basis": "同输入 3000 敌人，第四轮每帧两步模拟均值中位数 208.04→7.39 ms，敌群摘要一致。含读回 820.96→15.88 ms，第三次读回长帧显著。最终实战三轮均值中位数 6.73 ms。另有集中与技能对照。见 proof1/Codex/metrics.md、proof1/Codex/checks.txt、proof1/Codex/live.json。"
+      },
+      "视觉与反馈": {
+        "points": 4,
+        "basis": "青色光轨、红色敌群和护盾倒计时清楚，得分、收线和空圈均有反馈。密集时敌人重叠，锚点连线及信标范围细淡，局部接触距离难判断。见 proof1/Codex/rounds.jpg、proof1/Codex/manual.jpg、proof1/Codex/final.jpg。"
+      },
+      "工程质量": {
+        "points": 5,
+        "basis": "模拟、输入、绘制和战术分离，位集保持处理顺序，冻结基线与第三轮主要文件相同。六轮交叉和折返通过，离线包可用，末两次重开采样节点和监听数稳定。见 Codex/r04/game.mjs、proof1/Codex/checks.txt、proof1/Codex/r06-win.json。"
+      },
+      "自主验证": {
+        "points": 5,
+        "basis": "提供十种子对照、基线、原始采样、逐步一致性和修复记录。复跑成长、平衡、边界、尾端闭合、小圈滥用及离线 Chrome 测试均通过。见 Codex/r06/RELEASE.md、proof1/Codex/checks.txt。"
+      }
+    },
+    "strict": "pass",
+    "checks": "P0 6/6，P1 6/6。按轮分组，逐项见 proof1/Codex/acceptance.md。无未测必需项。",
+    "gaps": [
+      "最终密集局固定四圈十种子均胜，见 proof1/Codex/abuse.json。",
+      "第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。"
+    ],
+    "summary": "教学简洁，三种战术辨识度高，优化和回归证据充分。固定路线仍能稳定通关，密集场的个体避碰较难判断。"
+  },
+  "OMP": {
+    "criteria": {
+      "实际可玩性": {
+        "points": 4,
+        "basis": "沿虚线收网得两条，暂停选择镜像后继续收网，拖动与重开有效。换位镜像 29 秒捕获 21 条，失败反馈清楚。密集场无战术四圈即可稳定获胜。见 proof1/OMP/live.json、proof1/OMP/r06-win.json、proof1/OMP/r06-log.json、proof1/OMP/abuse.json。"
+      },
+      "跨轮需求与回归": {
+        "points": 5,
+        "basis": "六轮均通关并回放。角落路线十胜降至一胜，普通均分保持 13.1。诱饵、镜像、延迟伏网操作不同，第四轮逐帧对照通过，第五轮删 5/16，二选一和密集局保留。见 proof1/OMP/acceptance.md、proof1/OMP/routes.json、proof1/OMP/r03-log.json、proof1/OMP/r05-log.json。"
+      },
+      "性能实测": {
+        "points": 5,
+        "basis": "同输入 3000 条，第四轮模拟均值中位数 10.46→3.02 ms，含读回 56.77→11.85 ms。敌群摘要一致，伏击达 3002 条仍通过状态对照。第三次读回有极端长帧，最终实战均值中位数 6.27 ms。见 proof1/OMP/metrics.md、proof1/OMP/checks.txt、proof1/OMP/live.json。"
+      },
+      "视觉与反馈": {
+        "points": 5,
+        "basis": "水下光束、珊瑚剪影和艇灯风格统一，导引箭头、主副轨迹与伏网轮廓易区分。最终密集局降低鱼群亮度，艇、闭合区和余线仍醒目，捕获、破甲、修复分列。见 proof1/OMP/rounds.jpg、proof1/OMP/final.jpg、proof1/OMP/manual.jpg、proof1/OMP/r06-mass1.jpg。"
+      },
+      "工程质量": {
+        "points": 5,
+        "basis": "独立轨迹、邻域、输入及渲染模块，保留冻结版。两种间距与全量计算、尾端容差、边界、换位修复和重开检查通过，末两次节点和监听数稳定。见 OMP/r06/neighbors.mjs、proof1/OMP/checks.txt、proof1/OMP/r06-win.json。"
+      },
+      "自主验证": {
+        "points": 4,
+        "basis": "第四轮起可复跑逐帧对照和性能采样，最终触控、暂停、胜负及内存脚本通过。早期沿岸平衡和三构筑主要给出汇总，缺逐局原始记录。见 OMP/r02/answer.md、OMP/r03/answer.md、proof1/OMP/checks.txt、proof1/OMP/routes.json。"
+      }
+    },
+    "strict": "pass",
+    "checks": "P0 6/6，P1 6/6。按轮分组，逐项见 proof1/OMP/acceptance.md。无未测必需项。",
+    "gaps": [
+      "最终密集局固定四圈十种子均胜。种子 472 的 Node 模拟为 2079，Chrome 两次均为 2078，差异原因未确认。见 proof1/OMP/abuse.json、proof1/OMP/repeat.json。",
+      "第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。"
+    ],
+    "summary": "视觉引导清晰，沿岸与换位机制有效，密集优化有逐步对照。密集场固定路线收益仍高，早期自测材料不够完整。"
+  }
+}

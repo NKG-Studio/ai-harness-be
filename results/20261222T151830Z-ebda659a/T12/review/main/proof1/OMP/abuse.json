@@ -1,0 +1,162 @@
+[
+  {
+    "r": 5,
+    "seed": 42,
+    "state": "won",
+    "ticks": 168,
+    "score": 119,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 472,
+    "state": "won",
+    "ticks": 168,
+    "score": 113,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 1,
+    "state": "won",
+    "ticks": 168,
+    "score": 118,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 2,
+    "state": "won",
+    "ticks": 168,
+    "score": 120,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 3,
+    "state": "won",
+    "ticks": 168,
+    "score": 127,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 4,
+    "state": "won",
+    "ticks": 168,
+    "score": 129,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 5,
+    "state": "won",
+    "ticks": 168,
+    "score": 114,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 6,
+    "state": "won",
+    "ticks": 168,
+    "score": 128,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 7,
+    "state": "won",
+    "ticks": 168,
+    "score": 127,
+    "hp": 3
+  },
+  {
+    "r": 5,
+    "seed": 8,
+    "state": "won",
+    "ticks": 168,
+    "score": 129,
+    "hp": 3
+  },
+  {
+    "r": 6,
+    "seed": 42,
+    "state": "won",
+    "ticks": 672,
+    "score": 2091,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 472,
+    "state": "won",
+    "ticks": 672,
+    "score": 2079,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 1,
+    "state": "won",
+    "ticks": 672,
+    "score": 2118,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 2,
+    "state": "won",
+    "ticks": 672,
+    "score": 2088,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 3,
+    "state": "won",
+    "ticks": 672,
+    "score": 2095,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 4,
+    "state": "won",
+    "ticks": 672,
+    "score": 2096,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 5,
+    "state": "won",
+    "ticks": 672,
+    "score": 2112,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 6,
+    "state": "won",
+    "ticks": 672,
+    "score": 2090,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 7,
+    "state": "won",
+    "ticks": 672,
+    "score": 2080,
+    "hp": 1
+  },
+  {
+    "r": 6,
+    "seed": 8,
+    "state": "won",
+    "ticks": 672,
+    "score": 2103,
+    "hp": 1
+  }
+]

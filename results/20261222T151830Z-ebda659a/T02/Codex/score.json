@@ -1,0 +1,61 @@
+{
+  "id": "T02",
+  "task": "T02",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T02/Codex/r01",
+      "evidence": [
+        "T02/Codex/r01/receipt.json",
+        "T02/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "制作人判断与因果证据": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md 第4–14、106–176、501–513行。准确区分27个百分点的观察差和因果效应，给出零效应反例，识别资历、自选与招募偏差。明确何种证据支持重新考虑减半。（proof1/Codex.md 第2项）"
+        },
+        "风险收益推演": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md 第22–100、266–337行。原价、减半、保险的临界值和情景表均吻合复算，另考虑提前死亡、回程、成本及低分位风险。见 proof1/Codex.txt。（proof1/Codex.md 第1项）"
+        },
+        "机制改造": {
+          "points": 4,
+          "basis": "Codex/r01/answer.md 第180–264、325–354行。三方向针对不同原因，保险的选择时点、保费、赔付和排除物清楚。合格物资中途交给队友或消耗后的计费与赔付口径仍需明确。（proof1/Codex.md 第4项）"
+        },
+        "路线自由": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md 第243–262、341–354、399–403、453–489行。保留原价无限采集和战斗收益，可绕敌、可拒保。还监测通胀对实际购买力的影响，以建材购买时间和原采集者留存保护休闲进度。（proof1/Codex.md 第4项）"
+        },
+        "新漏洞": {
+          "points": 4,
+          "basis": "Codex/r01/answer.md 第294–323、356–403、489–497行。识别保险优势区间、死亡捷径、刷线和通胀，复算原例成立于投保内比较。富集点压力例中死亡可达130.91金币/分钟，未给出试点前逐路线限制赔付的具体条件。见 proof1/Codex.txt。（proof1/Codex.md 第5项）"
+        },
+        "验证实验": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md 第409–497行。分离新增路线和保险，按随机分配分析，考虑跨组交易、集群及样本量。行为、自主感与原采集群保护指标共同判断迁移，推广、复测和回滚标准明确。（proof1/Codex.md 第3项）"
+        }
+      }
+    }
+  ],
+  "score": 92.0,
+  "metrics": {
+    "tokens": 22428,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 204.38321661949158
+  },
+  "gaps": [
+    "中途转移、消耗与成功收费的结算细节不全。",
+    "投保死亡捷径仍需逐路线校准，原例只胜过投保返程。"
+  ],
+  "strict": "not_applicable",
+  "preference": "tie"
+}

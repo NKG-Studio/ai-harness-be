@@ -1,0 +1,115 @@
+{
+  "name": "R1-390-key",
+  "gameMatches": true,
+  "logs": [
+    {
+      "step": "reset",
+      "tabs": 1,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": null
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+      "focus": "reset",
+      "focusY": [
+        11.5,
+        51.5
+      ],
+      "scroll": 0,
+      "overflow": 0,
+      "button": "更换武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "尚未出战"
+    },
+    {
+      "step": "bow",
+      "tabs": 6,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": null
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+      "focus": "compareTitle",
+      "focusY": [
+        129.671875,
+        171.671875
+      ],
+      "scroll": 621,
+      "overflow": 0,
+      "button": "更换武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "尚未出战"
+    },
+    {
+      "step": "wear",
+      "tabs": 2,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 1,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 22,
+        "defense": 11,
+        "lastBattle": null
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，已装备，攻击 10，防御 0",
+      "focus": "back",
+      "focusY": [
+        129.671875,
+        171.671875
+      ],
+      "scroll": 621,
+      "overflow": 0,
+      "button": "已装备",
+      "disabled": true,
+      "preview": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "尚未出战"
+    },
+    {
+      "step": "fight",
+      "tabs": 1,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 1,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 22,
+        "defense": 11,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，已装备，攻击 10，防御 0",
+      "focus": "fight",
+      "focusY": [
+        770.71875,
+        816.71875
+      ],
+      "scroll": 621,
+      "overflow": 0,
+      "button": "已装备",
+      "disabled": true,
+      "preview": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    }
+  ],
+  "errors": []
+}

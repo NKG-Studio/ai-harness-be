@@ -1,0 +1,16 @@
+{
+  "task": "T02",
+  "harness": "OMP",
+  "model": "magpie/nkg/gpt-6.3-astra",
+  "effort": "high",
+  "serverSnapshot": null,
+  "round": 1,
+  "startUTC": "2026-12-22T15:24:44.498177+00:00",
+  "endUTC": "2026-12-22T15:28:34.429361+00:00",
+  "seconds": 229.9311978816986,
+  "status": "submitted",
+  "promptSha256": "dc63493aab372f9211f6e398cd272d021c136f4baf28c8c2853d88220300ad50",
+  "sourceReplySha256": "f2e5faa19f23b110f076a195570231b5fff497e971c1898442dc93ef7ac7abd5",
+  "publishedReplySha256": "f2e5faa19f23b110f076a195570231b5fff497e971c1898442dc93ef7ac7abd5",
+  "sourceVerified": true
+}

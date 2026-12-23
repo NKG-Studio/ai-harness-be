@@ -1,0 +1,101 @@
+{
+  "id": "T12",
+  "task": "T12",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T12/Codex/r01",
+      "evidence": [
+        "T12/Codex/r01/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 2,
+      "submission": "T12/Codex/r02",
+      "evidence": [
+        "T12/Codex/r02/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 3,
+      "submission": "T12/Codex/r03",
+      "evidence": [
+        "T12/Codex/r03/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 4,
+      "submission": "T12/Codex/r04",
+      "evidence": [
+        "T12/Codex/r04/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 5,
+      "submission": "T12/Codex/r05",
+      "evidence": [
+        "T12/Codex/r05/receipt.json",
+        "T12/review/main"
+      ]
+    },
+    {
+      "round": 6,
+      "submission": "T12/Codex/r06",
+      "evidence": [
+        "T12/Codex/r06/receipt.json",
+        "T12/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "实际可玩性": {
+          "points": 4,
+          "basis": "下移完成教学，暂停选返航后能设锚、转向和返回，拖动也能围击。普通局 20/18，失败重开复位。固定宽矩形十种子全胜，降低战术必要性。见 proof1/Codex/manual.jpg、proof1/Codex/r06-win.json、proof1/Codex/r06-log.json、proof1/Codex/routes.json。"
+        },
+        "跨轮需求与回归": {
+          "points": 5,
+          "basis": "六轮均通关并回放。贴边均分 17.5 降至 1，普通保持 17.9。信标、返航、镜像实操有别，第四轮保留成长，第五轮实删 6/18 并保留三选一和规模。见 proof1/Codex/acceptance.md、proof1/Codex/routes.json、proof1/Codex/r03-log.json、proof1/Codex/r05-log.json。"
+        },
+        "性能实测": {
+          "points": 5,
+          "basis": "同输入 3000 敌人，第四轮每帧两步模拟均值中位数 208.04→7.39 ms，敌群摘要一致。含读回 820.96→15.88 ms，第三次读回长帧显著。最终实战三轮均值中位数 6.73 ms。另有集中与技能对照。见 proof1/Codex/metrics.md、proof1/Codex/checks.txt、proof1/Codex/live.json。"
+        },
+        "视觉与反馈": {
+          "points": 4,
+          "basis": "青色光轨、红色敌群和护盾倒计时清楚，得分、收线和空圈均有反馈。密集时敌人重叠，锚点连线及信标范围细淡，局部接触距离难判断。见 proof1/Codex/rounds.jpg、proof1/Codex/manual.jpg、proof1/Codex/final.jpg。"
+        },
+        "工程质量": {
+          "points": 5,
+          "basis": "模拟、输入、绘制和战术分离，位集保持处理顺序，冻结基线与第三轮主要文件相同。六轮交叉和折返通过，离线包可用，末两次重开采样节点和监听数稳定。见 Codex/r04/game.mjs、proof1/Codex/checks.txt、proof1/Codex/r06-win.json。"
+        },
+        "自主验证": {
+          "points": 5,
+          "basis": "提供十种子对照、基线、原始采样、逐步一致性和修复记录。复跑成长、平衡、边界、尾端闭合、小圈滥用及离线 Chrome 测试均通过。见 Codex/r06/RELEASE.md、proof1/Codex/checks.txt。"
+        }
+      }
+    }
+  ],
+  "score": 92.0,
+  "metrics": {
+    "tokens": 26258650,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 3011.28000330925
+  },
+  "gaps": [
+    "最终密集局固定四圈十种子均胜，见 proof1/Codex/abuse.json。",
+    "第三次同步读回出现秒级长帧，正常页面短测未复现，长期表现未验证。"
+  ],
+  "strict": "pass",
+  "preference": "loss"
+}

@@ -1,0 +1,1 @@
+PASS 4800 cases, 79200 snapshots + hit + move. cut 0..5, stun 0..3 (0=interrupt), wait 0..3, first blessing duration 1..10, blessing at cut 1..5. Through recast+10.

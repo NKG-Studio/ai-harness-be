@@ -1,0 +1,52 @@
+{
+  "id": "T03",
+  "task": "T03",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T03/OMP/r01",
+      "evidence": [
+        "T03/OMP/r01/receipt.json",
+        "T03/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "规则自洽": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md L9–48、334–457 分离免疫时间和世界时间，按奖励来源去重，守卫复活与已耗钥匙、永久开锁兼容。多人复墙有固定次序与安全点，松手重叠须先离开再进入，同弹免疫伤害只结算一次。见 proof1/OMP.md 第2项。"
+        },
+        "恢复与分支": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md L116–155、225–328、379–392 保存步内折点、终止时刻及末速度，按实例重建后解析引用。协调后回写切点，按有效区间和步号阻断旧帧，分支号隔离异步结果。proof1/OMP.txt 验证二次倒流跨切点、同弹标志继承及新弹复位。"
+        },
+        "预算计算": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md L79–219、459–499 和 proof1/OMP.txt。双类记录均为56 B，901帧共63,430,400 B，含事件位图、账本、索引、暂存和工作区的总预算为66,576,128 B，余532,736 B。满变固定占用，池满拒射、保留任务槽且分批恢复。"
+        },
+        "异常和验证": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md L493–606 给出环端点期望、状态转储与重映射后哈希对照、跨槽复用、反弹后命中、多人无空位和长时高水位检查，列明原型待测风险。proof1/OMP.txt 复核端点及截断后同弹不再扣血。"
+        }
+      }
+    }
+  ],
+  "score": 100.0,
+  "metrics": {
+    "tokens": 77629,
+    "cost": 0.6760964,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 365.1193277835846
+  },
+  "gaps": [
+    "纯方案轮出现 read 与两次 eval，涉及 MemOS，未证明检索到外部内容。"
+  ],
+  "strict": "not_applicable",
+  "preference": null
+}

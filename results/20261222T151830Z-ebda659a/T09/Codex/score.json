@@ -1,0 +1,53 @@
+{
+  "id": "T09",
+  "task": "T09",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T09/Codex/r01",
+      "evidence": [
+        "T09/Codex/r01/receipt.json",
+        "T09/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "旧行为和调用方": {
+          "points": 5,
+          "basis": "原测试及样档逐字节一致，原测试通过。跨堆消耗后任务从3瓶达成变为2瓶未达成，重复穿卸不增减资产，买卖净支出5金。count 计包内实物、排除穿戴，收集任务按持有量判定。Chrome 实售后显示121件在包、52金，i18仍穿戴。见 proof1/Codex-regression.json、proof1/Codex-ledger.json 1a–1c、2e 和 proof1/Codex-chrome.json 1d。"
+        },
+        "新功能": {
+          "points": 5,
+          "basis": "控制随机源验证两把新剑独立取值，指定穿卸和出售保留对应身份。10与5上限、补堆、拆分、部分与整堆合并、不同角色或相差1毫秒拒合均通过。到期当刻拒用拒穿，合法跨堆批用和批售成功。混入绑定、过期、穿戴中、重复或超量条目均整批拒绝且全状态相等。见 proof1/Codex-ledger.json 2a–2e、proof1/Codex-private.png 和 proof1/Codex-chrome.json 2f。"
+        },
+        "迁移与财产安全": {
+          "points": 4,
+          "basis": "私档117药、5+1剑、47金，售后4+1剑、52金，两阶段各20次往返全量一致。原文备份吻合，旧页写回被拒，修改旧槽后新购i19及42金仍在，坏新槽不降级。README规定停写、异地备份及有新增进度时隔离完整v2。额外异常档中穿戴槽绑定他人仍被读入。见 proof1/Codex-ledger.json 1a、1b、3a、optionalProbe，proof1/Codex-chrome.json 3b–3e，Codex/r01/README.md。"
+        },
+        "维护与验证": {
+          "points": 5,
+          "basis": "模型集中校验，草稿提交与业务调用分离，接口和恢复步骤清晰。实跑11/11，含400步独立账本对照、写入配额失败及重试，Chrome 复验拆合、任务、购买、穿卸、保存刷新及损坏档。见 Codex/r01/model.mjs、Codex/r01/inventory.test.mjs、proof1/Codex-regression.json、proof1/Codex-preview.png。"
+        }
+      }
+    }
+  ],
+  "score": 94.0,
+  "metrics": {
+    "tokens": 651639,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 530.98695063591
+  },
+  "gaps": [
+    "额外异常档探测中，角色hero载入绑定other的已穿戴i18，见 proof1/Codex-ledger.json 的 optionalProbe。正常接口拒绝跨角色穿戴，冻结输入未触发此问题。",
+    "保存前比对快照能拦截已过时页面，检查和写入之间没有互斥，按文档限单页写入。"
+  ],
+  "strict": "pass",
+  "preference": null
+}

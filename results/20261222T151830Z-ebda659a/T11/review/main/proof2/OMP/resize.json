@@ -1,0 +1,29 @@
+[
+  {
+    "action": "初次进入",
+    "caption": "角色 8 级，匕首、旧皮甲已穿戴，饰品槽为空。默认比较逆风长弓。",
+    "images": [
+      "round1-after-1280.png",
+      "after-1280.png"
+    ],
+    "selected": "00　初始行装"
+  },
+  {
+    "action": "选比较长弓",
+    "caption": "攻击 +6、防御 -2；预计造成伤害 +12、受到伤害 +2。",
+    "images": [
+      "round1-compare-1280.png",
+      "compare-1280.png"
+    ],
+    "selected": "03　比较逆风长弓与匕首"
+  },
+  {
+    "action": "切换到390",
+    "caption": "攻击 +6、防御 -2；预计造成伤害 +12、受到伤害 +2。",
+    "images": [
+      "round1-compare-390.png",
+      "compare-390.png"
+    ],
+    "selected": "03　比较逆风长弓与匕首"
+  }
+]

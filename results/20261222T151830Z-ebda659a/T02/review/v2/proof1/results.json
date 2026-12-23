@@ -1,0 +1,18 @@
+﻿{
+    "both/safe_10min":  1200,
+    "both/combat_10min_success":  2200,
+    "both/combat_10min_death":  0,
+    "both/explore_break_even_success":  0.8,
+    "both/combat_break_even_success":  0.54545454545454541,
+    "left/before_per_min":  117.16216216216216,
+    "left/after_per_min":  121.89922480620152,
+    "left/deposit_then_die_per_min":  117.51152073732719,
+    "left/zero_income_before":  0.27750000000000008,
+    "left/zero_income_after":  0.15000000000000002,
+    "right/insurance_vs_normal_death_threshold":  0.076923076923076983,
+    "right/insurance_vs_safe_death_threshold":  0.42857142857142833,
+    "right/insured_per_min_p30":  126.75,
+    "right/insured_return_per_min":  79.166666666666671,
+    "right/insured_die_per_min":  81.818181818181813,
+    "right/uninsured_success_return_per_min":  83.333333333333329
+}

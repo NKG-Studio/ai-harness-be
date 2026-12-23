@@ -1,0 +1,10 @@
+{
+  "node": "v22.24.0",
+  "cpu": "AMD Ryzen 9 9950X 16-Core Processor            ",
+  "os": [
+    "win32",
+    "10.0.26300",
+    "x64"
+  ],
+  "execution": "serial, one JS thread, new process for each run, warmup excluded, 3 measured runs. Public driver first. Nearest rank in ms. raw: maintenance/query/total. maxRSS cumulative KiB. pile: extra uniform with last 10000 at center, checked inside loop."
+}

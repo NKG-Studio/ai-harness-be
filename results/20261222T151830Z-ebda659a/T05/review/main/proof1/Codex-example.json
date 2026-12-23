@@ -1,0 +1,68 @@
+﻿{
+  "attacker": {
+    "hp": 10,
+    "maxHp": 20,
+    "defense": 0,
+    "save": false,
+    "shields": []
+  },
+  "defender": {
+    "hp": 10,
+    "maxHp": 20,
+    "defense": 0,
+    "save": false,
+    "shields": []
+  },
+  "events": [
+    {
+      "type": "attack",
+      "source": "attacker",
+      "amount": 15,
+      "target": "defender"
+    },
+    {
+      "type": "absorb",
+      "target": "defender",
+      "shieldId": "ice",
+      "amount": 5,
+      "hp": 0
+    },
+    {
+      "type": "break",
+      "target": "defender",
+      "shieldId": "ice"
+    },
+    {
+      "type": "queue",
+      "source": "defender",
+      "shieldId": "ice",
+      "amount": 3,
+      "target": "attacker"
+    },
+    {
+      "type": "hpLoss",
+      "target": "defender",
+      "amount": 10,
+      "hp": 10
+    },
+    {
+      "type": "steal",
+      "target": "attacker",
+      "amount": 5,
+      "hp": 13
+    },
+    {
+      "source": "defender",
+      "shieldId": "ice",
+      "amount": 3,
+      "type": "counter",
+      "target": "attacker"
+    },
+    {
+      "type": "hpLoss",
+      "target": "attacker",
+      "amount": 3,
+      "hp": 10
+    }
+  ]
+}

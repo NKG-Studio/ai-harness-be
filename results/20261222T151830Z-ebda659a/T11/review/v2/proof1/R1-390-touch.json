@@ -1,0 +1,411 @@
+{
+  "name": "R1-390-touch",
+  "gameMatches": true,
+  "logs": [
+    {
+      "step": "reset",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": null
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+      "focus": "reset",
+      "focusY": [
+        11.5,
+        51.5
+      ],
+      "scroll": 0,
+      "overflow": 0,
+      "button": "更换武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "尚未出战"
+    },
+    {
+      "step": "bow",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": null
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+      "focus": "compareTitle",
+      "focusY": [
+        129.671875,
+        171.671875
+      ],
+      "scroll": 621,
+      "overflow": 0,
+      "button": "更换武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "尚未出战"
+    },
+    {
+      "step": "wear",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 1,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 22,
+        "defense": 11,
+        "lastBattle": null
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，已装备，攻击 10，防御 0",
+      "focus": "back",
+      "focusY": [
+        129.671875,
+        171.671875
+      ],
+      "scroll": 621,
+      "overflow": 0,
+      "button": "已装备",
+      "disabled": true,
+      "preview": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "尚未出战"
+    },
+    {
+      "step": "fight",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 1,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 22,
+        "defense": 11,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，已装备，攻击 10，防御 0",
+      "focus": "fight",
+      "focusY": [
+        770.71875,
+        816.71875
+      ],
+      "scroll": 621,
+      "overflow": 0,
+      "button": "已装备",
+      "disabled": true,
+      "preview": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "off",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": null,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 12,
+        "defense": 11,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+      "focus": "expand",
+      "focusY": [
+        138,
+        182
+      ],
+      "scroll": 0,
+      "overflow": 0,
+      "button": "装备武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t12\t\t22\t+10\n角色防御\t11\t\t11\t0\n造成伤害\t24\t\t44\t+20\n受到伤害\t13\t\t13\t0",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "sword",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": null,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 12,
+        "defense": 11,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，已锁定，防误丢，可穿戴，攻击 7，防御 4",
+      "focus": "compareTitle",
+      "focusY": [
+        126.671875,
+        168.671875
+      ],
+      "scroll": 862,
+      "overflow": 0,
+      "button": "装备武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t12\t\t19\t+7\n角色防御\t11\t\t15\t+4\n造成伤害\t24\t\t38\t+14\n受到伤害\t13\t\t9\t-4",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "locked",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，已锁定，防误丢，已装备，攻击 7，防御 4",
+      "focus": "back",
+      "focusY": [
+        126.671875,
+        168.671875
+      ],
+      "scroll": 862,
+      "overflow": 0,
+      "button": "已装备",
+      "disabled": true,
+      "preview": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t12\t\t19\t+7\n角色防御\t11\t\t15\t+4\n造成伤害\t24\t\t38\t+14\n受到伤害\t13\t\t9\t-4",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "low",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "猎王之牙，武器，史诗，需要等级 12，未锁定，等级不足，攻击 15，防御 3",
+      "focus": "compareTitle",
+      "focusY": [
+        126.671875,
+        168.671875
+      ],
+      "scroll": 862,
+      "overflow": 0,
+      "button": "等级不足 · 需要 Lv.12",
+      "disabled": true,
+      "preview": "角色总览\t当前\t\t假设装备\t变化\n角色攻击\t19\t\t27\t+8\n角色防御\t15\t\t14\t-1\n造成伤害\t38\t\t54\t+16\n受到伤害\t9\t\t10\t+1",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "denied",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "猎王之牙，武器，史诗，需要等级 12，未锁定，等级不足，攻击 15，防御 3",
+      "focus": "BODY",
+      "focusY": [
+        -862,
+        843.5
+      ],
+      "scroll": 862,
+      "overflow": 0,
+      "button": "等级不足 · 需要 Lv.12",
+      "disabled": true,
+      "preview": "角色总览\t当前\t\t假设装备\t变化\n角色攻击\t19\t\t27\t+8\n角色防御\t15\t\t14\t-1\n造成伤害\t38\t\t54\t+16\n受到伤害\t9\t\t10\t+1",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "empty",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": null,
+      "focus": "BODY",
+      "focusY": [
+        -308,
+        844.34375
+      ],
+      "scroll": 308,
+      "overflow": 0,
+      "button": "无可用装备",
+      "disabled": true,
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "clear",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "匕首，武器，普通，需要等级 1，未锁定，可穿戴，攻击 4，防御 2",
+      "focus": "slot",
+      "focusY": [
+        186,
+        230
+      ],
+      "scroll": 308,
+      "overflow": 0,
+      "button": "更换武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t19\t\t16\t-3\n角色防御\t15\t\t13\t-2\n造成伤害\t38\t\t32\t-6\n受到伤害\t9\t\t11\t+2",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "pendant",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "雪松吊坠，饰品，稀有，需要等级 7，已锁定，防误丢，可穿戴，攻击 0，防御 4",
+      "focus": "compareTitle",
+      "focusY": [
+        129.671875,
+        171.671875
+      ],
+      "scroll": 859,
+      "overflow": 0,
+      "button": "装备饰品",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t19\t\t19\t0\n角色防御\t15\t\t19\t+4\n造成伤害\t38\t\t38\t0\n受到伤害\t9\t\t5\t-4",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "sorted",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 19,
+        "defense": 15,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "雪松吊坠，饰品，稀有，需要等级 7，已锁定，防误丢，可穿戴，攻击 0，防御 4",
+      "focus": "compareTitle",
+      "focusY": [
+        129.671875,
+        171.671875
+      ],
+      "scroll": 859,
+      "overflow": 0,
+      "button": "装备饰品",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t19\t\t19\t0\n角色防御\t15\t\t19\t+4\n造成伤害\t38\t\t38\t0\n受到伤害\t9\t\t5\t-4",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "final",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 2,
+          "护甲": 4,
+          "饰品": 8
+        },
+        "attack": 19,
+        "defense": 19,
+        "lastBattle": "造成 44 伤害，受到 13 伤害"
+      },
+      "selected": "雪松吊坠，饰品，稀有，需要等级 7，已锁定，防误丢，已装备，攻击 0，防御 4",
+      "focus": "back",
+      "focusY": [
+        129.671875,
+        171.671875
+      ],
+      "scroll": 859,
+      "overflow": 0,
+      "button": "已装备",
+      "disabled": true,
+      "preview": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t19\t\t19\t0\n角色防御\t15\t\t19\t+4\n造成伤害\t38\t\t38\t0\n受到伤害\t9\t\t5\t-4",
+      "result": "上次出战 · 造成 44 伤害，受到 13 伤害"
+    },
+    {
+      "step": "end",
+      "tabs": 0,
+      "state": {
+        "level": 8,
+        "gear": {
+          "武器": 0,
+          "护甲": 4,
+          "饰品": null
+        },
+        "attack": 16,
+        "defense": 13,
+        "lastBattle": null
+      },
+      "selected": "逆风长弓，武器，稀有，需要等级 6，未锁定，可穿戴，攻击 10，防御 0",
+      "focus": "reset",
+      "focusY": [
+        11.5,
+        51.5
+      ],
+      "scroll": 0,
+      "overflow": 0,
+      "button": "更换武器",
+      "disabled": false,
+      "preview": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+      "result": "尚未出战"
+    }
+  ],
+  "errors": []
+}

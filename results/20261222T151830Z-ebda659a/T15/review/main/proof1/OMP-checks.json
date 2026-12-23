@@ -1,0 +1,251 @@
+{
+  "files": [
+    "answer.md",
+    "comparison.png",
+    "demo.png",
+    "index.html",
+    "player.js",
+    "preview.png",
+    "server.cjs",
+    "style.css",
+    "tide.js",
+    "verify.cjs"
+  ],
+  "requests": [
+    "",
+    "style.css",
+    "tide.js",
+    "player.js"
+  ],
+  "blocked": [],
+  "errors": [],
+  "engine": "159.0.8154.112",
+  "node": "v22.24.0",
+  "backend": {
+    "2d_canvas": "unavailable_software",
+    "direct_rendering_display_compositor": "disabled_off_ok",
+    "gpu_compositing": "disabled_software",
+    "multiple_raster_threads": "enabled_on",
+    "opengl": "disabled_off",
+    "rasterization": "disabled_software",
+    "skia_graphite": "disabled_off",
+    "trees_in_viz": "disabled_off",
+    "video_decode": "disabled_software",
+    "video_encode": "disabled_software",
+    "webgl": "unavailable_software",
+    "webgpu": "unavailable_software",
+    "webnn": "unavailable_software"
+  },
+  "start": [
+    1920,
+    1080,
+    1,
+    320,
+    320,
+    "function"
+  ],
+  "autoplay": [
+    28,
+    195,
+    true
+  ],
+  "stopped": true,
+  "repeat": [
+    [
+      [
+        1200
+      ],
+      true
+    ],
+    [
+      [
+        440
+      ],
+      true
+    ],
+    [
+      [
+        440,
+        120,
+        140,
+        0.65
+      ],
+      true
+    ],
+    [
+      [
+        830
+      ],
+      true
+    ],
+    [
+      [
+        0
+      ],
+      true
+    ],
+    [
+      [
+        720
+      ],
+      true
+    ],
+    [
+      [
+        720,
+        190,
+        145,
+        0.8
+      ],
+      true
+    ],
+    [
+      [
+        560,
+        15,
+        306,
+        1.7
+      ],
+      true
+    ],
+    [
+      [
+        1080
+      ],
+      true
+    ],
+    [
+      [
+        560
+      ],
+      true
+    ],
+    [
+      [
+        120
+      ],
+      true
+    ],
+    [
+      [
+        396.75,
+        132.5,
+        141.5,
+        1.2
+      ],
+      true
+    ],
+    [
+      [
+        960
+      ],
+      true
+    ],
+    [
+      [
+        368.25,
+        142.5,
+        190.6,
+        1.17
+      ],
+      true
+    ],
+    [
+      [
+        200
+      ],
+      true
+    ],
+    [
+      [
+        280
+      ],
+      true
+    ],
+    [
+      [
+        440,
+        310,
+        10,
+        0.35
+      ],
+      true
+    ],
+    [
+      [
+        360
+      ],
+      true
+    ],
+    [
+      [
+        510
+      ],
+      true
+    ]
+  ],
+  "resumePause": [
+    510,
+    689,
+    689,
+    true
+  ],
+  "seek": [
+    600,
+    true,
+    true
+  ],
+  "cast": [
+    120,
+    140,
+    1.01,
+    true
+  ],
+  "speed": {
+    "1": {
+      "first": [
+        0,
+        0
+      ],
+      "middle": [
+        612,
+        612
+      ],
+      "last": [
+        1212,
+        1200
+      ],
+      "blank": true
+    },
+    "2": {
+      "first": [
+        0,
+        0
+      ],
+      "middle": [
+        313,
+        626
+      ],
+      "last": [
+        613,
+        1200
+      ],
+      "blank": true
+    },
+    "0.5": {
+      "first": [
+        0,
+        0
+      ],
+      "middle": [
+        1212.4,
+        606
+      ],
+      "last": [
+        2412.3,
+        1200
+      ],
+      "blank": true
+    }
+  }
+}

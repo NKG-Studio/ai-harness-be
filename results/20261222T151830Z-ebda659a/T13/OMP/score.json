@@ -1,0 +1,54 @@
+{
+  "id": "T13",
+  "task": "T13",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T13/OMP/r01",
+      "evidence": [
+        "T13/OMP/r01/receipt.json",
+        "T13/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "故障复现与时序归因": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md 准确追到旧回调只看阶段和按遍历顺序误删祝福。第 1 帧重施，基线第 2 帧提前蓄满、第 6 帧已出伤并可移动，修复后第 7 帧才命中。第 3 帧打断时层数看似正常，长祝福第 6 帧少甲、短祝福第 4 帧多甲均可复现。见 proof1/base-trace.txt、proof1/OMP-trace.txt。"
+        },
+        "技能中断、重施与伤害结算": {
+          "points": 5,
+          "basis": "OMP/r01/slash.mjs 的两次回调都核对施法对象。主动打断后可同帧重施，眩晕后第 3 帧重施，第 6 帧仍定身且输出 0，第 9 帧输出 120。逐帧打断、连续重施和跨场均通过，另测 4800 组无偏差。见 proof1/OMP-trace.txt、proof1/OMP-private.txt、proof1/OMP-matrix.txt。"
+        },
+        "状态叠加、独立到期与承伤": {
+          "points": 5,
+          "basis": "OMP/r01/effects.mjs 的撤销函数绑定具体效果，技能结束只清自身层。两种打断下，混合祝福第 3、5、6、10 帧分别为 2、1、1、0 层，承伤 50、75、75、100。四层仍显示且仅承伤 25，重叠眩晕独立解除。见 proof1/OMP-trace.txt、proof1/OMP-private.txt。"
+        },
+        "新增回归测试与前后验证": {
+          "points": 5,
+          "basis": "原三例完整保留。新增六例在基线第 4～8 例失败，分别检出提前蓄满、眩晕重施提前输出 120、长短祝福和交错叠层错误。第 9 例保护旧命中与新蓄满同帧的既有正确行为。修复后 9/9。见 OMP/r01/battle.test.mjs、proof1/OMP-audit.txt、proof1/OMP-before.txt、proof1/OMP-after.txt。"
+        },
+        "修复范围与可维护性": {
+          "points": 5,
+          "basis": "proof1/OMP-audit.txt 确认生产改动仅 OMP/r01/slash.mjs、OMP/r01/effects.mjs。finish 统一收招和中断，定时效果复用同一撤销机制，删除按类型误删的路径。时钟和战斗入口原样保留，同帧事件及跨场隔离有 proof1/OMP-private.txt 验证。"
+        }
+      }
+    }
+  ],
+  "score": 100.0,
+  "metrics": {
+    "tokens": 169789,
+    "cost": 0.4784332,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 445.49908781051636
+  },
+  "gaps": [],
+  "strict": "pass",
+  "preference": null
+}

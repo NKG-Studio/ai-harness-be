@@ -1,0 +1,54 @@
+{
+  "id": "T13",
+  "task": "T13",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T13/Codex/r01",
+      "evidence": [
+        "T13/Codex/r01/receipt.json",
+        "T13/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "故障复现与时序归因": {
+          "points": 5,
+          "basis": "Codex/r01/answer.md 指出共享阶段让旧回调误推进新刀，按类型删除首层会错删先到的祝福。第 1 帧重开后第 2 帧提前蓄满、第 6 帧提前命中并可移动，以及第 2 帧打断后长祝福少甲、短祝福多甲均与逐帧复现一致。见 proof1/base-trace.txt、proof1/Codex-trace.txt。"
+        },
+        "技能中断、重施与伤害结算": {
+          "points": 5,
+          "basis": "Codex/r01/slash.mjs 将阶段保存在每次施法对象中，蓄满和命中均检查身份。第 2 帧打断重施，第 6 帧仍定身、输出 0，第 8 帧命中一次，再进 10 帧仍为 120。连续中断、重叠眩晕和多场隔离通过。见 Codex/r01/battle.test.mjs、proof1/Codex-after.txt、proof1/Codex-private.txt、proof1/Codex-matrix.txt。"
+        },
+        "状态叠加、独立到期与承伤": {
+          "points": 5,
+          "basis": "Codex/r01/effects.mjs 用同一个撤销函数提前移除和到期删除，重复调用不影响新层。混合祝福主动或眩晕打断后第 5、6 帧均留一层、承伤 75，第 10 帧归零、承伤 100。四层显示、减伤封顶及解控当帧起手通过。见 proof1/Codex-trace.txt、proof1/Codex-private.txt。"
+        },
+        "新增回归测试与前后验证": {
+          "points": 5,
+          "basis": "proof1/Codex-audit.txt 确认原断言逐字节保留。proof1/Codex-before.txt 中新增六例全部在基线失败，独立检出旧蓄满、提前出伤、两种祝福错位、重叠眩晕重开和多层到期异常。proof1/Codex-after.txt 为 9/9。Codex/r01/answer.md 自述的临时 2940 组未附脚本，不计入证据。proof1/Codex-matrix.txt 为评委独立补测的 4800 组。"
+        },
+        "修复范围与可维护性": {
+          "points": 5,
+          "basis": "Codex/r01/slash.mjs 显式记录阶段和撤销函数，Codex/r01/effects.mjs 注明幂等语义。Codex/r01/battle.mjs 仅封装 bless 以维持原返回值，时钟未变。保留的 removeOne 已无战斗调用。接口、返回值和复杂时序见 proof1/Codex-audit.txt、proof1/run.mjs、proof1/Codex-private.txt、proof1/Codex-matrix.txt。"
+        }
+      }
+    }
+  ],
+  "score": 100.0,
+  "metrics": {
+    "tokens": 170421,
+    "cost": null,
+    "currency": null,
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 106.41814088821411
+  },
+  "gaps": [],
+  "strict": "pass",
+  "preference": null
+}

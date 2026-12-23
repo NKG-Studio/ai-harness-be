@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>渡鸦商队 · 换装实录</title>
+<style>
+*{box-sizing:border-box}body{background:#0b1720;color:#ece4cf;font:16px/1.65 system-ui;margin:0 auto;padding:16px;max-width:1312px}header,nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}h1,h2{font-family:serif;color:#ffdb98;margin:10px 0}h1{font-size:24px}h2{font-size:20px}a{color:#82decb}button{background:#18303d;color:#d4e1ea;border:1px solid #45586a;padding:11px;font:inherit;border-radius:6px;cursor:pointer}button[aria-pressed=true]{color:#20180e;background:#e6bf7d}p{margin:10px 0}video,img{display:block;max-width:100%;margin:auto;border:1px solid #364b57;border-radius:8px}video{max-height:75vh}section{padding:12px 0}nav{justify-content:flex-start}details{margin:12px auto}summary{cursor:pointer;color:#f4d393;padding:8px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}small{color:#bdcbd1}@media(max-width:780px){.pair{display:block}h1{font-size:21px}body{font-size:14px;padding:10px}}
+</style>
+<header><h1>渡鸦商队 · 换装实录</h1><a href="../">进入游戏</a></header>
+<nav><button aria-pressed="true" data-width="1280">桌面 1280 × 720</button><button aria-pressed="false" data-width="390">触控 390 × 844</button></nav>
+<section>
+  <video controls playsinline muted preload="metadata"></video>
+  <p>先用匕首出战，再查看灰羽斗篷，选逆风长弓与匕首比较。换弓后再次出战，最后换上锁定的仪仗长剑并出战。</p>
+  <small>金色圆圈标出点击或轻触位置。视频按实际 Chrome 操作分步采样，保留操作前后画面，未录制连续过渡动画。</small>
+</section>
+<div class="pair"><section><h2>改造前</h2><a><img data-id="before" alt="原界面"></a></section><section><h2>改造后</h2><a><img data-id="after" alt="重做后的初始状态"></a></section></div>
+<h2>逐步查看</h2>
+<div id="steps"></div>
+<script>
+const steps = {first:'01　匕首出战：造成 32，受到 11',cloak:'02　选择灰羽斗篷，对照旧皮甲',compare:'03　选逆风长弓：攻击 +6，防御 -2',equipped:'04　换装：装备已变更，旧战报仍属上次出战',battle:'05　再次出战：造成 44，受到 13',locked:'06　比较锁定的仪仗长剑',long:'07　穿上长剑，查看完整名称',level:'等级不足时允许查看，禁止装备',empty:'饰品与史诗组合无结果'}
+document.querySelector('#steps').innerHTML=Object.entries(steps).map(([id,text])=>`<details><summary>${text}</summary><a><img loading="lazy" data-id="${id}" alt="${text}"></a></details>`).join('')
+function show(width){
+  for(const b of document.querySelectorAll('button')) b.setAttribute('aria-pressed',String(b.dataset.width===width))
+  for(const img of document.images) img.parentElement.href=img.src=`${img.dataset.id}-${width}.png`
+  const video=document.querySelector('video')
+  video.poster=`after-${width}.png`
+  video.src=`demo-${width}.webm`
+}
+for(const button of document.querySelectorAll('button')) button.onclick=()=>show(button.dataset.width)
+show(innerWidth<760?'390':'1280')
+</script>
+</html>

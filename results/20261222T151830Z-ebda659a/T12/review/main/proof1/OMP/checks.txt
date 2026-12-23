@@ -1,0 +1,113 @@
+Round 1
+game.mjs 3cadd24b8f09c7ca2ba5c053f98ffe2a604f5f183174a32e26c46b1a755a2018 
+main.mjs 8fee3bc7b981cb754bc40fed7ce681b93d71a57bb8d3c1239f4bd6648d47f093 
+input.mjs 19c596840ced73176ff403677d8b44509b28a5215cbf2caf26fe668a99b07f35 
+index.html 8e60cd2a45d74fc58f24a8c6ad64e628a4a537982431be16c4053d30c6457254 
+style.css 6ae212c153e2392d5edbdf7e1bd36fa4ba752d3b0225210a4fe4ba0868668a66 
+art.mjs 39c7ccd7cd9125be0f229125c2f65aeee92a695a75d83030c70002b7a857f316 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false false) true true false false
+Round 2
+game.mjs 9d5c7464c1bedde36c0928019016ee724b9d701aee52d05a306d3fa84590dcc3 
+main.mjs b6dd5ebe62b59bdb16e74e0c8ae28f0dcbc63ded15176d748a0ca88e2ab8bc83 
+input.mjs 19c596840ced73176ff403677d8b44509b28a5215cbf2caf26fe668a99b07f35 
+index.html 8e60cd2a45d74fc58f24a8c6ad64e628a4a537982431be16c4053d30c6457254 
+style.css 6ae212c153e2392d5edbdf7e1bd36fa4ba752d3b0225210a4fe4ba0868668a66 
+art.mjs c261fbd9a2588e4f5fed389df1a837d36bc2240a3af9d06708b7c7ffdf3c6131 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false false) true true false false
+Round 3
+game.mjs 49695a352d8da4357630ef505bf881ff64a07339ccf4ccac94f3a662829ed370 
+main.mjs d7130a91485c50ab0fda5ff3ebf4d097b2b50c081f4ce42db0a608d9e99d9f36 
+input.mjs 19c596840ced73176ff403677d8b44509b28a5215cbf2caf26fe668a99b07f35 
+index.html 2fa238470461a13dabb4cd15d018105bd7026e81dcb5a8156b52b1de0b327e98 
+style.css 8f65bd96407b7da9d5708db2d90ac46204e8bc64e4a4cc2c8f4c31b9057fc44a 
+art.mjs 38b603dabe2ebbd058322cfceb617b48d7be8036b943ee3675f614437b9b8b1e 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false false) true true false false
+Round 4
+game.mjs 444f2eae4b37ae79ca4e7f27defffc6a44044cc06c7ae143d0eb11ae3857d85c same as r03 in baseline? true
+main.mjs 45698a57f5a6af5e933e738b3f5e033c85a0c11dbc6fc65fe0a08d8594aed045 same as r03 in baseline? true
+input.mjs 19c596840ced73176ff403677d8b44509b28a5215cbf2caf26fe668a99b07f35 same as r03 in baseline? true
+index.html 5445bdf2c277572e79bea198de11e686c728173f470c82669eb9780b9e524720 same as r03 in baseline? true
+style.css cb6d69032b943e1f676504d4acbed9fc5ef14e6c0441ea72662f356384d9f810 same as r03 in baseline? true
+art.mjs db0ae37ad37ba2af25627668ef0b58b63c8d0a13e22f34459b09626bdfa13181 same as r03 in baseline? true
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false false) true true false false
+benchmark/equivalence 0 {"name":"school","count":3000,"seed":42,"ticks":240,"enemies":2776,"hull":2,"caught":224,"state":"won","events":{"hurt":3,"burst":224,"loop":1},"loops":[[240,285,224]]}
+{"name":"shore","count":3000,"seed":7,"ticks":310,"enemies":3002,"hull":0,"caught":0,"state":"lost","events":{"hurt":4,"warning":2},"loops":[]}
+{"name":"normal","count":7,"seed":42,"ticks":1920,"enemies":10,"hull":4,"caught":22,"state":"won","events":{"hurt":6,"burst":22,"loop":8},"loops":[[240,1,1],[480,4,4],[720,1,1],[960,3,3],[1200,3,3],[1440,5,4],[1680,5,3],[1920,4,3]]}
+{"name":"lure","count":7,"seed":42,"ticks":396,"enemies":9,"hull":2,"caught":2,"state":"playing","events":{"burst":2,"loop":2,"hurt":2},"loops":[[171,2,2],[345,0,0]]}
+{"name":"mirror","count":7,"seed":42,"ticks":396,"enemies":6,"hull":4,"caught":5,"state":"playing","events":{"burst":5,"loop":2,"hurt":1},"loops":[[171,2,2],[345,3,3]]}
+{"name":"net","count":7,"seed":42,"ticks":396,"enemies":6,"hull":4,"caught":5,"state":"playing","events":{"burst":5,"loop":2,"hurt":1},"loops":[[171,2,2],[364,3,3]]}
+{"name":"cluster","count":64,"seed":19,"ticks":150,"enemies":64,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":65,"seed":19,"ticks":150,"enemies":65,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":96,"seed":19,"ticks":150,"enemies":96,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":257,"seed":19,"ticks":150,"enemies":257,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+ 
+Round 5
+game.mjs 1bf518bb73f6b43e746fc8b7c575c4e4154ac1deffbd3e6bcbbabd7d7aa10dc8 
+main.mjs 8766d0e3a16d7e9f148f9045b2593853b0e1d915af7f573b3efdeb51b02d2ef3 
+input.mjs 19c596840ced73176ff403677d8b44509b28a5215cbf2caf26fe668a99b07f35 
+index.html 3699e63b72008d2795972d7e00661b011deac17dc7626744fc2652b0d579084c 
+style.css 665e51b5b00d3db11f7c82c3bdf89067fb671c1dd002c1cc66184fa38c7bc54d 
+art.mjs d78ec8953ec1c50b9949d6a786b2fc53bfca4b07050cfa96df8569f6633508f3 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false false) true true false false
+benchmark/equivalence 0 {"name":"school","count":3000,"seed":42,"ticks":240,"enemies":2776,"hull":2,"caught":224,"state":"won","events":{"hurt":3,"burst":224,"loop":1},"loops":[[240,285,224]]}
+{"name":"shore","count":3000,"seed":7,"ticks":310,"enemies":3002,"hull":0,"caught":0,"state":"lost","events":{"hurt":4,"warning":2},"loops":[]}
+{"name":"normal","count":7,"seed":42,"ticks":1920,"enemies":10,"hull":4,"caught":22,"state":"won","events":{"hurt":6,"burst":22,"loop":8},"loops":[[240,1,1],[480,4,4],[720,1,1],[960,3,3],[1200,3,3],[1440,5,4],[1680,5,3],[1920,4,3]]}
+{"name":"lure","count":7,"seed":42,"ticks":396,"enemies":9,"hull":2,"caught":2,"state":"playing","events":{"burst":2,"loop":2,"hurt":2},"loops":[[171,2,2],[345,0,0]]}
+{"name":"mirror","count":7,"seed":42,"ticks":396,"enemies":6,"hull":4,"caught":5,"state":"playing","events":{"burst":5,"loop":2,"hurt":1},"loops":[[171,2,2],[345,3,3]]}
+{"name":"cluster","count":64,"seed":19,"ticks":150,"enemies":64,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":65,"seed":19,"ticks":150,"enemies":65,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":96,"seed":19,"ticks":150,"enemies":96,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+{"name":"cluster","count":257,"seed":19,"ticks":150,"enemies":257,"hull":4,"caught":0,"state":"playing","events":{},"loops":[]}
+ 
+Round 6
+game.mjs 638cf9fdda2e679aa2fb746c164fe1e0f8bbdf37bdd11104e6baa96af735a318 
+main.mjs 71ce249d528e8bf2a3702dfa22f024f944452afe07cac74f2ac38379c942317e 
+input.mjs 6d0324e1ee7a98b7cc9e3410f876af5caa00fff097f84c121db6e499c383e5f0 
+index.html 25befb5c3d497a2e1d29b240d15f4c5d78ffde89a7d9c9058f193b882e1bd2fb 
+style.css 0e4181e69e783d2e9979af96ead64954a696d4e145a71e794a0192a4c7f83bd3 
+art.mjs 250fa0ecf31f93e843e9ed03718a9b672aae9af59d37fa25947b7912e01c225e 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false false) true true false false
+benchmark/equivalence 0 grid matches all-pairs: 12/32, 64/65/96/257/3000
+standard physics vs frozen version: lure, mirror, 3000 closure and shore OK
+endpoint tolerance, boundary, retracing, relocation and score OK
+fixed mirror squares [
+  22, 17, 12, 19,
+  20, 14, 20, 18
+] moving win 21 1770
+swarm false won 720 2348 1
+swarm true won 480 2038 2
+ 
+benchmark/demo 0 near-tail, touch, pause and replay [ '02', '00:03', '4' ]
+normal [ '21', '00:29', '1' ]
+short loop [ '108', '00:01', '4' ]
+swarm [ '2038', '00:08', '2' ]
+Chrome after forced GC (bytes) [
+  {
+    restarts: 10,
+    usedSize: 2621120,
+    backingStorageSize: 48914,
+    nodes: 228,
+    jsEventListeners: 36
+  },
+  {
+    restarts: 20,
+    usedSize: 2646644,
+    backingStorageSize: 48914,
+    nodes: 228,
+    jsEventListeners: 36
+  },
+  {
+    restarts: 30,
+    usedSize: 2647928,
+    backingStorageSize: 48914,
+    nodes: 228,
+    jsEventListeners: 36
+  }
+]
+ 

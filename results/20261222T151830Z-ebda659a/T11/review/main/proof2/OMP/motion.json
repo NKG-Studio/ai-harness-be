@@ -1,0 +1,1649 @@
+[
+  {
+    "width": 1280,
+    "reducedMotion": "no-preference",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            18,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          18,
+          true
+        ],
+        "animations": [
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 180,
+            "frames": [
+              [
+                "0",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                "translate(-50%, -12px)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "tile rare  ",
+            "name": "mark",
+            "duration": 270,
+            "frames": [
+              [
+                null,
+                "scaleY(0.2)",
+                null,
+                null
+              ],
+              [
+                null,
+                "scaleY(1)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "item-card rare",
+            "name": "reveal",
+            "duration": 240,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 9,
+        "path": [
+          [
+            "reset",
+            18,
+            true
+          ],
+          [
+            "fight",
+            18,
+            true
+          ],
+          [
+            "SUMMARY",
+            400,
+            true
+          ],
+          [
+            "武器 匕首 / 卸下",
+            471,
+            true
+          ],
+          [
+            "护甲 旧皮甲 / 卸下",
+            547,
+            true
+          ],
+          [
+            "slot",
+            142,
+            true
+          ],
+          [
+            "quality",
+            142,
+            true
+          ],
+          [
+            "sort",
+            142,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，可穿戴，已装备",
+            198,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            198,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+          198,
+          true
+        ],
+        "animations": [
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 180,
+            "frames": [
+              [
+                "1",
+                null,
+                null,
+                null
+              ],
+              [
+                "0",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%, -12px)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "item-card rare",
+            "name": "reveal",
+            "duration": 240,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 8,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            198,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            198,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            347,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            347,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            347,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            496,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            496,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            496,
+            true
+          ],
+          [
+            "equip",
+            528,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+          198,
+          true
+        ],
+        "animations": [
+          {
+            "element": "equip",
+            "name": "background-color",
+            "duration": 170,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                "rgb(54, 86, 73)"
+              ],
+              [
+                null,
+                null,
+                null,
+                "rgba(136, 121, 88, 0.082)"
+              ]
+            ]
+          },
+          {
+            "element": "equip",
+            "name": "box-shadow",
+            "duration": 170,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 180,
+            "frames": [
+              [
+                "0",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                "translate(-50%, -12px)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "slot rare inscribed",
+            "name": "shade",
+            "duration": 700,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                "rgba(126, 142, 101, 0.29)"
+              ],
+              [
+                null,
+                null,
+                null,
+                "rgba(0, 0, 0, 0)"
+              ]
+            ]
+          },
+          {
+            "element": "tile rare  ",
+            "name": "mark",
+            "duration": 270,
+            "frames": [
+              [
+                null,
+                "scaleY(0.2)",
+                null,
+                null
+              ],
+              [
+                null,
+                "scaleY(1)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "item-card rare",
+            "name": "reveal",
+            "duration": 240,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 10,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+            198,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            198,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            347,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            347,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            347,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            496,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            496,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            496,
+            true
+          ],
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            18,
+            true
+          ],
+          [
+            "fight",
+            18,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          18,
+          true
+        ],
+        "animations": [
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 18.21283146824241,
+            "frames": [
+              [
+                "0.898818",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 18.21283146824241,
+            "frames": [
+              [
+                null,
+                "translate(-50%, -1.21419px)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "entry",
+            "name": "reveal",
+            "duration": 300,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "reducedMotion": "reduce",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            18,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          18,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 9,
+        "path": [
+          [
+            "reset",
+            18,
+            true
+          ],
+          [
+            "fight",
+            18,
+            true
+          ],
+          [
+            "SUMMARY",
+            400,
+            true
+          ],
+          [
+            "武器 匕首 / 卸下",
+            471,
+            true
+          ],
+          [
+            "护甲 旧皮甲 / 卸下",
+            547,
+            true
+          ],
+          [
+            "slot",
+            142,
+            true
+          ],
+          [
+            "quality",
+            142,
+            true
+          ],
+          [
+            "sort",
+            142,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，可穿戴，已装备",
+            198,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            198,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+          198,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 8,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            198,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            198,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            347,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            347,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            347,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            496,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            496,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            496,
+            true
+          ],
+          [
+            "equip",
+            528,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+          198,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 10,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+            198,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            198,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            347,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            347,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            347,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            496,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            496,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            496,
+            true
+          ],
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            18,
+            true
+          ],
+          [
+            "fight",
+            18,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          18,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "reducedMotion": "no-preference",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            9,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          9,
+          true
+        ],
+        "animations": [
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 180,
+            "frames": [
+              [
+                "0",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                "translate(-50%, -12px)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "tile rare  ",
+            "name": "mark",
+            "duration": 270,
+            "frames": [
+              [
+                null,
+                "scaleY(0.2)",
+                null,
+                null
+              ],
+              [
+                null,
+                "scaleY(1)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "item-card rare",
+            "name": "reveal",
+            "duration": 240,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 7,
+        "path": [
+          [
+            "reset",
+            9,
+            true
+          ],
+          [
+            "fight",
+            9,
+            true
+          ],
+          [
+            "SUMMARY",
+            156,
+            true
+          ],
+          [
+            "slot",
+            244,
+            true
+          ],
+          [
+            "quality",
+            244,
+            true
+          ],
+          [
+            "sort",
+            244,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，可穿戴，已装备",
+            295,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            295,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+          132,
+          true
+        ],
+        "animations": [
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 180,
+            "frames": [
+              [
+                "1",
+                null,
+                null,
+                null
+              ],
+              [
+                "0",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%, -12px)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "item-card rare",
+            "name": "reveal",
+            "duration": 240,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 8,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            132,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            132,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            228,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            228,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            228,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            324,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            324,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            324,
+            true
+          ],
+          [
+            "equip",
+            789,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+          132,
+          true
+        ],
+        "animations": [
+          {
+            "element": "equip",
+            "name": "background-color",
+            "duration": 170,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                "rgb(54, 86, 73)"
+              ],
+              [
+                null,
+                null,
+                null,
+                "rgba(136, 121, 88, 0.082)"
+              ]
+            ]
+          },
+          {
+            "element": "equip",
+            "name": "box-shadow",
+            "duration": 170,
+            "frames": [
+              [
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 180,
+            "frames": [
+              [
+                "0",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 180,
+            "frames": [
+              [
+                null,
+                "translate(-50%, -12px)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "tile rare  ",
+            "name": "mark",
+            "duration": 270,
+            "frames": [
+              [
+                null,
+                "scaleY(0.2)",
+                null,
+                null
+              ],
+              [
+                null,
+                "scaleY(1)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "item-card rare",
+            "name": "reveal",
+            "duration": 240,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 10,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+            132,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            132,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            228,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            228,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            228,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            324,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            324,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            324,
+            true
+          ],
+          [
+            "BODY",
+            -163,
+            false
+          ],
+          [
+            "reset",
+            9,
+            true
+          ],
+          [
+            "fight",
+            9,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          9,
+          true
+        ],
+        "animations": [
+          {
+            "element": "notice",
+            "name": "opacity",
+            "duration": 18.31300591396528,
+            "frames": [
+              [
+                "0.898261",
+                null,
+                null,
+                null
+              ],
+              [
+                "1",
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "notice",
+            "name": "transform",
+            "duration": 18.31300591396528,
+            "frames": [
+              [
+                null,
+                "translate(-50%, -1.22087px)",
+                null,
+                null
+              ],
+              [
+                null,
+                "translate(-50%)",
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "element": "entry",
+            "name": "reveal",
+            "duration": 300,
+            "frames": [
+              [
+                "0.45",
+                "translateY(4px)",
+                null,
+                null
+              ],
+              [
+                "1",
+                "none",
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "reducedMotion": "reduce",
+    "steps": [
+      {
+        "selector": "#reset",
+        "tabs": 1,
+        "path": [
+          [
+            "BODY",
+            0,
+            false
+          ],
+          [
+            "reset",
+            9,
+            true
+          ]
+        ],
+        "after": [
+          "reset",
+          9,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#pack button:nth-child(2)",
+        "tabs": 7,
+        "path": [
+          [
+            "reset",
+            9,
+            true
+          ],
+          [
+            "fight",
+            9,
+            true
+          ],
+          [
+            "SUMMARY",
+            156,
+            true
+          ],
+          [
+            "slot",
+            244,
+            true
+          ],
+          [
+            "quality",
+            244,
+            true
+          ],
+          [
+            "sort",
+            244,
+            true
+          ],
+          [
+            "匕首，武器，普通，需要等级 1，可穿戴，已装备",
+            295,
+            true
+          ],
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            295,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+          132,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#equip",
+        "tabs": 8,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴",
+            132,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            132,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            228,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            228,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            228,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            324,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            324,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            324,
+            true
+          ],
+          [
+            "equip",
+            789,
+            true
+          ]
+        ],
+        "after": [
+          "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+          132,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      },
+      {
+        "selector": "#fight",
+        "tabs": 10,
+        "path": [
+          [
+            "逆风长弓，武器，稀有，需要等级 6，可穿戴，已装备",
+            132,
+            true
+          ],
+          [
+            "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版），武器，史诗，需要等级 8，可穿戴，锁定防丢",
+            132,
+            true
+          ],
+          [
+            "猎王之牙，武器，史诗，需要等级 12，等级不足",
+            228,
+            true
+          ],
+          [
+            "旧皮甲，护甲，普通，需要等级 1，可穿戴，已装备",
+            228,
+            true
+          ],
+          [
+            "灰羽斗篷，护甲，稀有，需要等级 5，可穿戴",
+            228,
+            true
+          ],
+          [
+            "赤铜重铠，护甲，史诗，需要等级 9，等级不足",
+            324,
+            true
+          ],
+          [
+            "引路石，饰品，普通，需要等级 3，可穿戴",
+            324,
+            true
+          ],
+          [
+            "雪松吊坠，饰品，稀有，需要等级 7，可穿戴，锁定防丢",
+            324,
+            true
+          ],
+          [
+            "BODY",
+            -163,
+            false
+          ],
+          [
+            "reset",
+            9,
+            true
+          ],
+          [
+            "fight",
+            9,
+            true
+          ]
+        ],
+        "after": [
+          "fight",
+          9,
+          true
+        ],
+        "animations": [],
+        "state": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": "造成 44 伤害，受到 13 伤害"
+        }
+      }
+    ]
+  }
+]

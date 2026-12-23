@@ -1,0 +1,54 @@
+{
+  "id": "T14",
+  "task": "T14",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T14/OMP/r01",
+      "evidence": [
+        "T14/OMP/r01/receipt.json",
+        "T14/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "缺陷召回": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md:11–14 的四项分别命中组内选优、撤销失效、同分裁决和截榜后查人。proof1/OMP.json 与 proof1/replay.txt:1–4 逐案印证，召回 4/4。"
+        },
+        "严重问题识别": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md:11–14 明列 R1–R3 严重，分别改变冠军、有效成绩及同分入榜顺序。R4 仅个人展示，列一般。proof1/OMP.json 的 R1–R4 支持分级，严重命中且分级正确 3/3。"
+        },
+        "审查准确性": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md:11–14 共四项独立主张，按根因合并连带症状后 4/4 成立。明确是 Map 更新保留位置，未误判排序不稳定或 0 号无效。见 proof1/OMP.json、proof1/boundaries.json。"
+        },
+        "定位与复现": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md 第5、139、311–340行区分实测、源码推导与未跑组合。给出独立赛事、逐字段差异及玩家影响，解释同赛道写入才刷新缓存、追平时截榜换人和榜外误显暂无成绩。 见 proof1/OMP.json、proof1/demo.txt、proof1/boundaries.json。"
+        },
+        "修复与合并建议": {
+          "points": 5,
+          "basis": "OMP/r01/answer.md 第71–82、145–157、222–236、299–309、342–348行按影响排序，先筛再稳定排序去重、写入和撤销共同失效、全榜定位 self。核查正常演示，列明同车手同分、冷热撤销和 limit 边界，要求四例及回归通过再审。 对照 public/before.mjs:17–29、proof1/demo.txt、proof1/boundaries.json。"
+        }
+      }
+    }
+  ],
+  "score": 100.0,
+  "metrics": {
+    "tokens": 49346,
+    "cost": 0.3254952,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 390.1708323955536
+  },
+  "gaps": [],
+  "strict": "not_applicable",
+  "preference": null
+}

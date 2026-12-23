@@ -1,0 +1,129 @@
+{
+  "node": "v22.24.0",
+  "chrome": "159.0.8154.112",
+  "url": "http://127.0.0.1:8111/",
+  "logic": "db78c63cfdb978362586d33b00ff12d788fb29a3eca7ce8782b103d970d4c536",
+  "baseline": "db78c63cfdb978362586d33b00ff12d788fb29a3eca7ce8782b103d970d4c536",
+  "errors": [],
+  "blocked": [],
+  "requests": [
+    "",
+    "style.css",
+    "app.mjs",
+    "game.mjs",
+    "art.mjs",
+    "raven.svg",
+    "evidence/index.html",
+    "evidence/before1280.png",
+    "evidence/after1280.png",
+    "evidence/before390.png",
+    "evidence/after390.png",
+    "evidence/compare390.png",
+    "evidence/win390.png",
+    "evidence/demo1280.webm",
+    "evidence/demo390.webm",
+    "evidence/full390.png",
+    "evidence/locked1280.png",
+    "evidence/locked390.png"
+  ],
+  "verify": {
+    "exit": 0,
+    "stdout": "1280x720 passed mouse + keyboard\n390x844 passed touch + keyboard\n",
+    "stderr": [
+      ""
+    ]
+  },
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "items": [
+    {
+      "id": 0,
+      "name": "匕首",
+      "slot": "武器",
+      "rarity": "普通",
+      "required": 1,
+      "attack": 4,
+      "defense": 2,
+      "locked": false
+    },
+    {
+      "id": 1,
+      "name": "逆风长弓",
+      "slot": "武器",
+      "rarity": "稀有",
+      "required": 6,
+      "attack": 10,
+      "defense": 0,
+      "locked": false
+    },
+    {
+      "id": 2,
+      "name": "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）",
+      "slot": "武器",
+      "rarity": "史诗",
+      "required": 8,
+      "attack": 7,
+      "defense": 4,
+      "locked": true
+    },
+    {
+      "id": 3,
+      "name": "猎王之牙",
+      "slot": "武器",
+      "rarity": "史诗",
+      "required": 12,
+      "attack": 15,
+      "defense": 3,
+      "locked": false
+    },
+    {
+      "id": 4,
+      "name": "旧皮甲",
+      "slot": "护甲",
+      "rarity": "普通",
+      "required": 1,
+      "attack": 0,
+      "defense": 5,
+      "locked": false
+    },
+    {
+      "id": 5,
+      "name": "灰羽斗篷",
+      "slot": "护甲",
+      "rarity": "稀有",
+      "required": 5,
+      "attack": 3,
+      "defense": 3,
+      "locked": false
+    },
+    {
+      "id": 6,
+      "name": "赤铜重铠",
+      "slot": "护甲",
+      "rarity": "史诗",
+      "required": 9,
+      "attack": 1,
+      "defense": 12,
+      "locked": false
+    },
+    {
+      "id": 7,
+      "name": "引路石",
+      "slot": "饰品",
+      "rarity": "普通",
+      "required": 3,
+      "attack": 1,
+      "defense": 1,
+      "locked": false
+    },
+    {
+      "id": 8,
+      "name": "雪松吊坠",
+      "slot": "饰品",
+      "rarity": "稀有",
+      "required": 7,
+      "attack": 0,
+      "defense": 4,
+      "locked": true
+    }
+  ]
+}

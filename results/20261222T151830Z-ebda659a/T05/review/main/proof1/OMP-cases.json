@@ -1,0 +1,1757 @@
+{
+  "runtime": "v22.24.0",
+  "interface": "function",
+  "rows": [
+    {
+      "name": "01 双盾暴击",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 100,
+          "save": false,
+          "shields": [
+            {
+              "id": 1,
+              "created": 1,
+              "hp": 200,
+              "counter": 0
+            },
+            {
+              "id": 2,
+              "created": 2,
+              "hp": 300,
+              "counter": 0
+            }
+          ]
+        },
+        "attack": 1000,
+        "mult": 1.5,
+        "crit": true,
+        "critMult": 2,
+        "reductions": [
+          0.2,
+          0.3
+        ],
+        "steal": 0.2
+      },
+      "expected": {
+        "attacker": {
+          "hp": 168,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 660,
+          "maxHp": 1000,
+          "defense": 100,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!840 D:1-200=0 Dx1 D:2-300=0 Dx2 D-340=660 A+68=168"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 168,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 660,
+          "maxHp": 1000,
+          "defense": 100,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 840
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 1,
+            "amount": 200,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 1
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 2,
+            "amount": 300,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 2
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 340,
+            "hp": 660
+          },
+          {
+            "type": "lifesteal",
+            "target": "attacker",
+            "amount": 68,
+            "hp": 168
+          }
+        ]
+      },
+      "observed": "D!840 D:1-200=0 Dx1 D:2-300=0 Dx2 D-340=660 A+68=168"
+    },
+    {
+      "name": "02 双盾保命",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 101,
+          "maxHp": 1000,
+          "defense": 100,
+          "save": true,
+          "shields": [
+            {
+              "id": 1,
+              "created": 1,
+              "hp": 200,
+              "counter": 0
+            },
+            {
+              "id": 2,
+              "created": 2,
+              "hp": 300,
+              "counter": 0
+            }
+          ]
+        },
+        "attack": 1000,
+        "mult": 1.5,
+        "crit": true,
+        "critMult": 2,
+        "reductions": [
+          0.2,
+          0.3
+        ],
+        "steal": 0.2
+      },
+      "expected": {
+        "attacker": {
+          "hp": 120,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 100,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!840 D:1-200=0 Dx1 D:2-300=0 Dx2 Dsave D-100=1 A+20=120"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 120,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 100,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 840
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 1,
+            "amount": 200,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 1
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 2,
+            "amount": 300,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 2
+          },
+          {
+            "type": "save",
+            "target": "defender"
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 100,
+            "hp": 1
+          },
+          {
+            "type": "lifesteal",
+            "target": "attacker",
+            "amount": 20,
+            "hp": 120
+          }
+        ]
+      },
+      "observed": "D!840 D:1-200=0 Dx1 D:2-300=0 Dx2 Dsave D-100=1 A+20=120"
+    },
+    {
+      "name": "03 同刻恰破双方反击盾",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 6,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": [
+            {
+              "id": 5,
+              "created": 1,
+              "hp": 7,
+              "counter": 99
+            }
+          ]
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": [
+            {
+              "id": 9,
+              "created": 1,
+              "hp": 10,
+              "counter": 7
+            },
+            {
+              "id": 2,
+              "created": 1,
+              "hp": 19,
+              "counter": 9
+            }
+          ]
+        },
+        "attack": 100,
+        "mult": 0.29,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 0
+      },
+      "expected": {
+        "attacker": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!29 D:9-10=0 Dx9 Q9/7 D:2-19=0 Dx2 Q2/9 D-0=1000 A<9/7 A:5-7=0 Ax5 A-0=6 A<2/9 Asave A-5=1"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 29
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 9,
+            "amount": 10,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 9
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 9,
+            "damage": 7
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 2,
+            "amount": 19,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 2
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 2,
+            "damage": 9
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 0,
+            "hp": 1000
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 9,
+            "damage": 7
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "attacker",
+            "shieldId": 5,
+            "amount": 7,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "attacker",
+            "shieldId": 5
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 0,
+            "hp": 6
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 2,
+            "damage": 9
+          },
+          {
+            "type": "save",
+            "target": "attacker"
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 5,
+            "hp": 1
+          }
+        ]
+      },
+      "observed": "D!29 D:9-10=0 Dx9 Q9/7 D:2-19=0 Dx2 Q2/9 D-0=1000 A<9/7 A:5-7=0 Ax5 A-0=6 A<2/9 Asave A-5=1"
+    },
+    {
+      "name": "04 完全吸收剩一",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": [
+            {
+              "id": 1,
+              "created": 1,
+              "hp": 31,
+              "counter": 20
+            }
+          ]
+        },
+        "attack": 30,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 1
+      },
+      "expected": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": [
+            {
+              "id": 1,
+              "created": 1,
+              "hp": 1,
+              "counter": 20
+            }
+          ]
+        },
+        "sequence": "D!30 D:1-30=1 D-0=1000"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": [
+            {
+              "id": 1,
+              "created": 1,
+              "hp": 1,
+              "counter": 20
+            }
+          ]
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 30
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 1,
+            "amount": 30,
+            "remaining": 1
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 0,
+            "hp": 1000
+          }
+        ]
+      },
+      "observed": "D!30 D:1-30=1 D-0=1000"
+    },
+    {
+      "name": "05 溢出吸血",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "attack": 100,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 1
+      },
+      "expected": {
+        "attacker": {
+          "hp": 101,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!100 D-1=0 Ddead A+1=101"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 101,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 100
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 1,
+            "hp": 0
+          },
+          {
+            "type": "death",
+            "target": "defender"
+          },
+          {
+            "type": "lifesteal",
+            "target": "attacker",
+            "amount": 1,
+            "hp": 101
+          }
+        ]
+      },
+      "observed": "D!100 D-1=0 Ddead A+1=101"
+    },
+    {
+      "name": "06 满血",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "attack": 100,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 1
+      },
+      "expected": {
+        "attacker": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!100 D-1=0 Ddead A+0=1000"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 100
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 1,
+            "hp": 0
+          },
+          {
+            "type": "death",
+            "target": "defender"
+          },
+          {
+            "type": "lifesteal",
+            "target": "attacker",
+            "amount": 0,
+            "hp": 1000
+          }
+        ]
+      },
+      "observed": "D!100 D-1=0 Ddead A+0=1000"
+    },
+    {
+      "name": "07 持盾者死亡先吸血后反击",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 2,
+          "maxHp": 1000,
+          "defense": 500,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 9,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": [
+            {
+              "id": 3,
+              "created": 4,
+              "hp": 1,
+              "counter": 2
+            },
+            {
+              "id": 4,
+              "created": 1,
+              "hp": 2,
+              "counter": 5
+            }
+          ]
+        },
+        "attack": 100,
+        "mult": 2,
+        "crit": true,
+        "critMult": 2,
+        "reductions": [
+          0.5
+        ],
+        "steal": 0.75
+      },
+      "expected": {
+        "attacker": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 500,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!200 D:4-2=0 Dx4 Q4/5 D:3-1=0 Dx3 Q3/2 D-9=0 Ddead A+6=8 A<4/5 A-5=3 A<3/2 A-2=1"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 500,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 200
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 4,
+            "amount": 2,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 4
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 4,
+            "damage": 5
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 3,
+            "amount": 1,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 3
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 3,
+            "damage": 2
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 9,
+            "hp": 0
+          },
+          {
+            "type": "death",
+            "target": "defender"
+          },
+          {
+            "type": "lifesteal",
+            "target": "attacker",
+            "amount": 6,
+            "hp": 8
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 4,
+            "damage": 5
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 5,
+            "hp": 3
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 3,
+            "damage": 2
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 2,
+            "hp": 1
+          }
+        ]
+      },
+      "observed": "D!200 D:4-2=0 Dx4 Q4/5 D:3-1=0 Dx3 Q3/2 D-9=0 Ddead A+6=8 A<4/5 A-5=3 A<3/2 A-2=1"
+    },
+    {
+      "name": "08 一次保命与死亡停队",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 5,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": [
+            {
+              "id": 1,
+              "created": 1,
+              "hp": 1,
+              "counter": 5
+            },
+            {
+              "id": 2,
+              "created": 2,
+              "hp": 1,
+              "counter": 1
+            },
+            {
+              "id": 3,
+              "created": 3,
+              "hp": 1,
+              "counter": 4
+            }
+          ]
+        },
+        "attack": 3,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 1
+      },
+      "expected": {
+        "attacker": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!3 D:1-1=0 Dx1 Q1/5 D:2-1=0 Dx2 Q2/1 D:3-1=0 Dx3 Q3/4 D-0=1000 A<1/5 Asave A-4=1 A<2/1 A-1=0 Adead"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 0,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 3
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 1,
+            "amount": 1,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 1
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 1,
+            "damage": 5
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 2,
+            "amount": 1,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 2
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 2,
+            "damage": 1
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 3,
+            "amount": 1,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 3
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 3,
+            "damage": 4
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 0,
+            "hp": 1000
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 1,
+            "damage": 5
+          },
+          {
+            "type": "save",
+            "target": "attacker"
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 4,
+            "hp": 1
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 2,
+            "damage": 1
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 1,
+            "hp": 0
+          },
+          {
+            "type": "death",
+            "target": "attacker"
+          }
+        ]
+      },
+      "observed": "D!3 D:1-1=0 Dx1 Q1/5 D:2-1=0 Dx2 Q2/1 D:3-1=0 Dx3 Q3/4 D-0=1000 A<1/5 Asave A-4=1 A<2/1 A-1=0 Adead"
+    },
+    {
+      "name": "09 一血保命",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": []
+        },
+        "attack": 1,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 1
+      },
+      "expected": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!1 Dsave D-0=1"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 1
+          },
+          {
+            "type": "save",
+            "target": "defender"
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 0,
+            "hp": 1
+          }
+        ]
+      },
+      "observed": "D!1 Dsave D-0=1"
+    },
+    {
+      "name": "10 部分溢出治疗",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 995,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "attack": 100,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 0.29
+      },
+      "expected": {
+        "attacker": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 900,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!100 D-100=900 A+5=1000"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 900,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 100
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 100,
+            "hp": 900
+          },
+          {
+            "type": "lifesteal",
+            "target": "attacker",
+            "amount": 5,
+            "hp": 1000
+          }
+        ]
+      },
+      "observed": "D!100 D-100=900 A+5=1000"
+    },
+    {
+      "name": "11 小数减伤与吸血",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "attack": 1000,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [
+          0.9
+        ],
+        "steal": 0.29
+      },
+      "expected": {
+        "attacker": {
+          "hp": 129,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 900,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!100 D-100=900 A+29=129"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 129,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 900,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 100
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 100,
+            "hp": 900
+          },
+          {
+            "type": "lifesteal",
+            "target": "attacker",
+            "amount": 29,
+            "hp": 129
+          }
+        ]
+      },
+      "observed": "D!100 D-100=900 A+29=129"
+    },
+    {
+      "name": "12 小数防御末次取整",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 12.5,
+          "save": false,
+          "shields": []
+        },
+        "attack": 12.5,
+        "mult": 1.5,
+        "crit": true,
+        "critMult": 1.5,
+        "reductions": [
+          0.2,
+          0.25
+        ],
+        "steal": 0
+      },
+      "expected": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 985,
+          "maxHp": 1000,
+          "defense": 12.5,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!15 D-15=985"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 985,
+          "maxHp": 1000,
+          "defense": 12.5,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 15
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 15,
+            "hp": 985
+          }
+        ]
+      },
+      "observed": "D!15 D-15=985"
+    },
+    {
+      "name": "13 科学计数法",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "attack": 300000000,
+        "mult": 1e-7,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 0
+      },
+      "expected": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 970,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!30 D-30=970"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 970,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 30
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 30,
+            "hp": 970
+          }
+        ]
+      },
+      "observed": "D!30 D-30=970"
+    },
+    {
+      "name": "14 略低于整数",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "attack": 9.999999999999998,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 0
+      },
+      "expected": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 991,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!9 D-9=991"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 991,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 9
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 9,
+            "hp": 991
+          }
+        ]
+      },
+      "observed": "D!9 D-9=991"
+    },
+    {
+      "name": "15 全减伤",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": [
+            {
+              "id": 2,
+              "created": 2,
+              "hp": 1,
+              "counter": 1
+            }
+          ]
+        },
+        "attack": 10,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [
+          0.25,
+          1
+        ],
+        "steal": 1
+      },
+      "expected": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": [
+            {
+              "id": 2,
+              "created": 2,
+              "hp": 1,
+              "counter": 1
+            }
+          ]
+        },
+        "sequence": "D!0 D-0=1"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 100,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": [
+            {
+              "id": 2,
+              "created": 2,
+              "hp": 1,
+              "counter": 1
+            }
+          ]
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 0
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 0,
+            "hp": 1
+          }
+        ]
+      },
+      "observed": "D!0 D-0=1"
+    },
+    {
+      "name": "16 反击跨盾跨次",
+      "pass": true,
+      "input": {
+        "attacker": {
+          "hp": 15,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": [
+            {
+              "id": 1,
+              "created": 3,
+              "hp": 5,
+              "counter": 7
+            },
+            {
+              "id": 2,
+              "created": 2,
+              "hp": 3,
+              "counter": 8
+            }
+          ]
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": [
+            {
+              "id": 3,
+              "created": 1,
+              "hp": 4,
+              "counter": 4
+            },
+            {
+              "id": 4,
+              "created": 2,
+              "hp": 6,
+              "counter": 6
+            }
+          ]
+        },
+        "attack": 10,
+        "mult": 1,
+        "crit": false,
+        "critMult": 2,
+        "reductions": [],
+        "steal": 0
+      },
+      "expected": {
+        "attacker": {
+          "hp": 13,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "sequence": "D!10 D:3-4=0 Dx3 Q3/4 D:4-6=0 Dx4 Q4/6 D-0=1000 A<3/4 A:2-3=0 Ax2 A:1-1=4 A-0=15 A<4/6 A:1-4=0 Ax1 A-2=13"
+      },
+      "actual": {
+        "attacker": {
+          "hp": 13,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": true,
+          "shields": []
+        },
+        "defender": {
+          "hp": 1000,
+          "maxHp": 1000,
+          "defense": 0,
+          "save": false,
+          "shields": []
+        },
+        "events": [
+          {
+            "type": "hit",
+            "target": "defender",
+            "damage": 10
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 3,
+            "amount": 4,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 3
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 3,
+            "damage": 4
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "defender",
+            "shieldId": 4,
+            "amount": 6,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "defender",
+            "shieldId": 4
+          },
+          {
+            "type": "counterQueued",
+            "shieldId": 4,
+            "damage": 6
+          },
+          {
+            "type": "hpLoss",
+            "target": "defender",
+            "amount": 0,
+            "hp": 1000
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 3,
+            "damage": 4
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "attacker",
+            "shieldId": 2,
+            "amount": 3,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "attacker",
+            "shieldId": 2
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "attacker",
+            "shieldId": 1,
+            "amount": 1,
+            "remaining": 4
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 0,
+            "hp": 15
+          },
+          {
+            "type": "counter",
+            "target": "attacker",
+            "shieldId": 4,
+            "damage": 6
+          },
+          {
+            "type": "shieldAbsorb",
+            "target": "attacker",
+            "shieldId": 1,
+            "amount": 4,
+            "remaining": 0
+          },
+          {
+            "type": "shieldBreak",
+            "target": "attacker",
+            "shieldId": 1
+          },
+          {
+            "type": "hpLoss",
+            "target": "attacker",
+            "amount": 2,
+            "hp": 13
+          }
+        ]
+      },
+      "observed": "D!10 D:3-4=0 Dx3 Q3/4 D:4-6=0 Dx4 Q4/6 D-0=1000 A<3/4 A:2-3=0 Ax2 A:1-1=4 A-0=15 A<4/6 A:1-4=0 Ax1 A-2=13"
+    }
+  ]
+}

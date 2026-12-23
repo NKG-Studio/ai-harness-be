@@ -1,0 +1,895 @@
+{
+  "keys": [
+    0,
+    120,
+    280,
+    440,
+    560,
+    720,
+    960,
+    1200
+  ],
+  "mid": [
+    200,
+    360,
+    510,
+    830,
+    1080
+  ],
+  "args": [
+    [
+      0
+    ],
+    [
+      120
+    ],
+    [
+      280
+    ],
+    [
+      440
+    ],
+    [
+      560
+    ],
+    [
+      720
+    ],
+    [
+      960
+    ],
+    [
+      1200
+    ],
+    [
+      200
+    ],
+    [
+      360
+    ],
+    [
+      510
+    ],
+    [
+      830
+    ],
+    [
+      1080
+    ],
+    [
+      440,
+      120,
+      140,
+      0.65
+    ],
+    [
+      720,
+      190,
+      145,
+      0.8
+    ]
+  ],
+  "left": {
+    "id": "Codex",
+    "requests": [
+      "/",
+      "/effect.js"
+    ],
+    "errors": [],
+    "canvas": [
+      320,
+      320
+    ],
+    "oneXLocalMs": [
+      6,
+      12,
+      18,
+      24,
+      31,
+      37,
+      43,
+      49,
+      56,
+      62,
+      68,
+      74,
+      81,
+      87,
+      93,
+      99,
+      105,
+      112,
+      118,
+      124,
+      130,
+      137,
+      143,
+      149,
+      155,
+      162,
+      168,
+      174,
+      180,
+      187,
+      193,
+      199,
+      206,
+      212,
+      218,
+      224,
+      231,
+      237,
+      243,
+      249,
+      255,
+      262,
+      268,
+      274,
+      280,
+      287,
+      293,
+      299,
+      306,
+      312,
+      318,
+      324,
+      331,
+      337,
+      343,
+      349,
+      355,
+      362,
+      368,
+      374,
+      380,
+      387,
+      393,
+      399,
+      405,
+      412,
+      418,
+      424,
+      430,
+      437,
+      443,
+      449,
+      456,
+      462,
+      468,
+      474,
+      481,
+      487,
+      493,
+      499,
+      506,
+      512,
+      518,
+      524,
+      531,
+      537,
+      543,
+      549,
+      555,
+      562,
+      568,
+      574,
+      581,
+      587,
+      593,
+      599,
+      606,
+      612,
+      618,
+      624,
+      631,
+      637,
+      643,
+      649,
+      656,
+      662,
+      668,
+      674,
+      681,
+      687,
+      693,
+      699,
+      706,
+      712,
+      718,
+      724,
+      730,
+      737,
+      743,
+      749,
+      756,
+      762,
+      768,
+      774,
+      781,
+      787,
+      793,
+      799,
+      806,
+      812,
+      818,
+      824,
+      831,
+      837,
+      843,
+      849,
+      856,
+      862,
+      868,
+      874,
+      880,
+      887,
+      893,
+      899,
+      906,
+      912,
+      918,
+      924,
+      931,
+      937,
+      943,
+      949,
+      956,
+      962,
+      968,
+      974,
+      980,
+      987,
+      993,
+      999,
+      1006,
+      1012,
+      1018,
+      1024,
+      1031,
+      1037,
+      1043,
+      1049,
+      1055,
+      1062,
+      1068,
+      1074,
+      1081,
+      1087,
+      1093,
+      1099,
+      1106,
+      1112,
+      1118,
+      1124,
+      1131,
+      1137,
+      1143,
+      1149,
+      1156,
+      1162,
+      1168,
+      1174,
+      1181,
+      1187,
+      1193,
+      1199,
+      1200
+    ],
+    "order": [
+      14,
+      1,
+      6,
+      3,
+      12,
+      2,
+      13,
+      0,
+      5,
+      4,
+      10,
+      7,
+      9,
+      8,
+      11
+    ],
+    "repeat": true,
+    "fixed": true,
+    "rates": [
+      {
+        "rate": 0.5,
+        "localMsAfter250ms": 125,
+        "paused": true
+      },
+      {
+        "rate": 1,
+        "localMsAfter250ms": 250,
+        "paused": true
+      },
+      {
+        "rate": 2,
+        "localMsAfter250ms": 500,
+        "paused": true
+      }
+    ],
+    "seek560": true
+  },
+  "right": {
+    "id": "OMP",
+    "requests": [
+      "/",
+      "/style.css",
+      "/tide.js",
+      "/player.js"
+    ],
+    "errors": [],
+    "canvas": [
+      320,
+      320
+    ],
+    "oneXLocalMs": [
+      0,
+      6,
+      12,
+      19,
+      25,
+      31,
+      37,
+      44,
+      50,
+      56,
+      62,
+      69,
+      75,
+      81,
+      87,
+      93,
+      100,
+      106,
+      112,
+      118,
+      125,
+      131,
+      137,
+      144,
+      150,
+      156,
+      162,
+      168,
+      175,
+      181,
+      187,
+      194,
+      200,
+      206,
+      212,
+      219,
+      225,
+      231,
+      237,
+      244,
+      250,
+      256,
+      262,
+      269,
+      275,
+      281,
+      287,
+      294,
+      300,
+      306,
+      312,
+      318,
+      325,
+      331,
+      337,
+      344,
+      350,
+      356,
+      362,
+      368,
+      375,
+      381,
+      387,
+      394,
+      400,
+      406,
+      412,
+      419,
+      425,
+      431,
+      437,
+      444,
+      450,
+      456,
+      462,
+      469,
+      475,
+      481,
+      487,
+      494,
+      500,
+      506,
+      512,
+      519,
+      525,
+      531,
+      537,
+      543,
+      550,
+      556,
+      562,
+      569,
+      575,
+      581,
+      587,
+      593,
+      600,
+      606,
+      612,
+      618,
+      625,
+      631,
+      637,
+      644,
+      650,
+      662,
+      669,
+      675,
+      681,
+      687,
+      694,
+      700,
+      706,
+      712,
+      719,
+      725,
+      731,
+      737,
+      744,
+      750,
+      756,
+      762,
+      768,
+      775,
+      781,
+      787,
+      793,
+      800,
+      806,
+      812,
+      819,
+      831,
+      837,
+      844,
+      850,
+      856,
+      862,
+      869,
+      875,
+      881,
+      887,
+      894,
+      900,
+      906,
+      912,
+      919,
+      925,
+      931,
+      937,
+      944,
+      950,
+      956,
+      962,
+      968,
+      975,
+      987,
+      994,
+      1000,
+      1006,
+      1012,
+      1019,
+      1025,
+      1031,
+      1037,
+      1044,
+      1050,
+      1056,
+      1062,
+      1069,
+      1075,
+      1081,
+      1087,
+      1094,
+      1100,
+      1106,
+      1112,
+      1118,
+      1125,
+      1131,
+      1137,
+      1150,
+      1156,
+      1162,
+      1169,
+      1175,
+      1181,
+      1187,
+      1194,
+      1200
+    ],
+    "order": [
+      14,
+      1,
+      6,
+      3,
+      12,
+      2,
+      13,
+      0,
+      5,
+      4,
+      10,
+      7,
+      9,
+      8,
+      11
+    ],
+    "repeat": true,
+    "fixed": true,
+    "rates": [
+      {
+        "rate": 0.5,
+        "localMsAfter250ms": 124,
+        "paused": true
+      },
+      {
+        "rate": 1,
+        "localMsAfter250ms": 247,
+        "paused": true
+      },
+      {
+        "rate": 2,
+        "localMsAfter250ms": 501,
+        "paused": true
+      }
+    ],
+    "seek560": true
+  },
+  "layout": "charge/decay/ends: reference, left, right. between/cast: left, right. rows chronological. metrics in args order. lit and IoU use max channel increase >100; activeMAE over union >15; white all channels >=235; energy sum of max channel increase.",
+  "metrics": [
+    {
+      "ref": {
+        "changed": 0,
+        "lit": 0,
+        "white": 0,
+        "energy": 0,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 0,
+        "lit": 0,
+        "white": 0,
+        "energy": 0,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 0,
+        "lit": 0,
+        "white": 0,
+        "energy": 0,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "ref": {
+        "changed": 30153,
+        "lit": 3222,
+        "white": 164,
+        "energy": 996679,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 31196,
+        "lit": 3151,
+        "white": 228,
+        "energy": 1014316,
+        "activeMAE": 6.016,
+        "iou": 0.9115
+      },
+      "right": {
+        "changed": 29049,
+        "lit": 2857,
+        "white": 238,
+        "energy": 986282,
+        "activeMAE": 9.756,
+        "iou": 0.8081
+      }
+    },
+    {
+      "ref": {
+        "changed": 29288,
+        "lit": 6356,
+        "white": 1063,
+        "energy": 1796692,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 28379,
+        "lit": 6176,
+        "white": 1226,
+        "energy": 1794535,
+        "activeMAE": 4.767,
+        "iou": 0.9369
+      },
+      "right": {
+        "changed": 30351,
+        "lit": 6316,
+        "white": 887,
+        "energy": 1776329,
+        "activeMAE": 7.492,
+        "iou": 0.8829
+      }
+    },
+    {
+      "ref": {
+        "changed": 52187,
+        "lit": 16825,
+        "white": 3654,
+        "energy": 4312390,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 50902,
+        "lit": 16709,
+        "white": 4298,
+        "energy": 4336419,
+        "activeMAE": 3.789,
+        "iou": 0.9746
+      },
+      "right": {
+        "changed": 51767,
+        "lit": 17362,
+        "white": 3841,
+        "energy": 4403319,
+        "activeMAE": 5.901,
+        "iou": 0.9449
+      }
+    },
+    {
+      "ref": {
+        "changed": 59215,
+        "lit": 12915,
+        "white": 1416,
+        "energy": 3437908,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 58036,
+        "lit": 12950,
+        "white": 1547,
+        "energy": 3496344,
+        "activeMAE": 4.568,
+        "iou": 0.9449
+      },
+      "right": {
+        "changed": 59764,
+        "lit": 13259,
+        "white": 1219,
+        "energy": 3428013,
+        "activeMAE": 6.445,
+        "iou": 0.9196
+      }
+    },
+    {
+      "ref": {
+        "changed": 69973,
+        "lit": 6746,
+        "white": 194,
+        "energy": 2374906,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 68973,
+        "lit": 6524,
+        "white": 198,
+        "energy": 2407864,
+        "activeMAE": 4.658,
+        "iou": 0.8743
+      },
+      "right": {
+        "changed": 69899,
+        "lit": 6836,
+        "white": 237,
+        "energy": 2336322,
+        "activeMAE": 5.707,
+        "iou": 0.8682
+      }
+    },
+    {
+      "ref": {
+        "changed": 71536,
+        "lit": 3757,
+        "white": 0,
+        "energy": 1400698,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 70860,
+        "lit": 3840,
+        "white": 0,
+        "energy": 1398820,
+        "activeMAE": 4.278,
+        "iou": 0.835
+      },
+      "right": {
+        "changed": 69071,
+        "lit": 3712,
+        "white": 0,
+        "energy": 1384287,
+        "activeMAE": 4.66,
+        "iou": 0.852
+      }
+    },
+    {
+      "ref": {
+        "changed": 0,
+        "lit": 0,
+        "white": 0,
+        "energy": 0,
+        "activeMAE": null,
+        "iou": null
+      },
+      "left": {
+        "changed": 0,
+        "lit": 0,
+        "white": 0,
+        "energy": 0,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 0,
+        "lit": 0,
+        "white": 0,
+        "energy": 0,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "left": {
+        "changed": 24176,
+        "lit": 4460,
+        "white": 531,
+        "energy": 1369248,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 23530,
+        "lit": 4574,
+        "white": 467,
+        "energy": 1357072,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "left": {
+        "changed": 36550,
+        "lit": 11278,
+        "white": 2707,
+        "energy": 2969688,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 37219,
+        "lit": 8498,
+        "white": 1305,
+        "energy": 2265715,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "left": {
+        "changed": 53917,
+        "lit": 14729,
+        "white": 2672,
+        "energy": 3902399,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 55581,
+        "lit": 15353,
+        "white": 2254,
+        "energy": 3906084,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "left": {
+        "changed": 73052,
+        "lit": 5204,
+        "white": 106,
+        "energy": 2009528,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 72141,
+        "lit": 5345,
+        "white": 129,
+        "energy": 1980710,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "left": {
+        "changed": 63671,
+        "lit": 558,
+        "white": 0,
+        "energy": 712166,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 56306,
+        "lit": 277,
+        "white": 0,
+        "energy": 513857,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "left": {
+        "changed": 21867,
+        "lit": 7071,
+        "white": 1820,
+        "energy": 1846765,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 21943,
+        "lit": 7342,
+        "white": 1631,
+        "energy": 1861918,
+        "activeMAE": null,
+        "iou": null
+      }
+    },
+    {
+      "left": {
+        "changed": 44817,
+        "lit": 4306,
+        "white": 126,
+        "energy": 1545628,
+        "activeMAE": null,
+        "iou": null
+      },
+      "right": {
+        "changed": 44781,
+        "lit": 4477,
+        "white": 160,
+        "energy": 1499973,
+        "activeMAE": null,
+        "iou": null
+      }
+    }
+  ]
+}

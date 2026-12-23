@@ -1,0 +1,1 @@
+node --test，HTTP 打开 index.html。101 药水，201 武器。count 只算背包不含已穿戴。

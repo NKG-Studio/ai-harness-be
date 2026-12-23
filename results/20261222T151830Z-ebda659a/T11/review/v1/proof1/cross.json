@@ -1,0 +1,576 @@
+[
+  {
+    "round": "01",
+    "left": true,
+    "width": 390,
+    "touch": false,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t19\t+3\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t38\t+6\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t19\t+3\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t38\t+6\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n已装备",
+        "table": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  },
+  {
+    "round": "01",
+    "left": true,
+    "width": 1280,
+    "touch": true,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t19\t+3\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t38\t+6\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n已装备",
+        "table": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  },
+  {
+    "round": "01",
+    "left": false,
+    "width": 390,
+    "touch": false,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t19\t\n+3\n防御\t13\t11\t\n-2\n造成伤害\t32\t38\t\n+6\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有\n已装备",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t22\t22\t0\n防御\t11\t11\t0\n造成伤害\t44\t44\t0\n受到伤害\t13\t13\t0",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  },
+  {
+    "round": "01",
+    "left": false,
+    "width": 1280,
+    "touch": true,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t19\t\n+3\n防御\t13\t11\t\n-2\n造成伤害\t32\t38\t\n+6\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有\n已装备",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t22\t22\t0\n防御\t11\t11\t0\n造成伤害\t44\t44\t0\n受到伤害\t13\t13\t0",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  },
+  {
+    "round": "02",
+    "left": true,
+    "width": 390,
+    "touch": false,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t19\t+3\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t38\t+6\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t19\t+3\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t38\t+6\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n已装备",
+        "table": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  },
+  {
+    "round": "02",
+    "left": true,
+    "width": 1280,
+    "touch": true,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t19\t+3\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t38\t+6\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓",
+        "table": "角色总览\t当前\t\t装备后\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n已装备",
+        "table": "角色总览\t换装前\t\t当前\t变化\n角色攻击\t16\t\t22\t+6\n角色防御\t13\t\t11\t-2\n造成伤害\t32\t\t44\t+12\n受到伤害\t11\t\t13\t+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  },
+  {
+    "round": "02",
+    "left": false,
+    "width": 390,
+    "touch": false,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t19\t\n+3\n防御\t13\t11\t\n-2\n造成伤害\t32\t38\t\n+6\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有\n已装备",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t22\t22\t0\n防御\t11\t11\t0\n造成伤害\t44\t44\t0\n受到伤害\t13\t13\t0",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  },
+  {
+    "round": "02",
+    "left": false,
+    "width": 1280,
+    "touch": true,
+    "steps": [
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.5\n灰羽斗篷\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t19\t\n+3\n防御\t13\t11\t\n-2\n造成伤害\t32\t38\t\n+6\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t16\t22\t\n+6\n防御\t13\t11\t\n-2\n造成伤害\t32\t44\t\n+12\n受到伤害\t11\t13\t\n+2",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 0,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 16,
+          "defense": 13,
+          "lastBattle": null
+        }
+      },
+      {
+        "selected": "Lv.6\n逆风长弓\n稀有\n已装备",
+        "table": "角色总属性\t当前\t换装后\t变化\n攻击\t22\t22\t0\n防御\t11\t11\t0\n造成伤害\t44\t44\t0\n受到伤害\t13\t13\t0",
+        "snapshot": {
+          "level": 8,
+          "gear": {
+            "武器": 1,
+            "护甲": 4,
+            "饰品": null
+          },
+          "attack": 22,
+          "defense": 11,
+          "lastBattle": null
+        }
+      }
+    ]
+  }
+]

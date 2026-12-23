@@ -1,0 +1,144 @@
+{
+  "node": "v22.24.0",
+  "chrome": "159.0.8154.112",
+  "url": "http://127.0.0.1:4173/",
+  "logic": "db78c63cfdb978362586d33b00ff12d788fb29a3eca7ce8782b103d970d4c536",
+  "baseline": "db78c63cfdb978362586d33b00ff12d788fb29a3eca7ce8782b103d970d4c536",
+  "errors": [],
+  "blocked": [],
+  "requests": [
+    "",
+    "ui.css",
+    "ui.mjs",
+    "game.mjs",
+    "art.mjs",
+    "night.svg",
+    "ranger.svg",
+    "proof/demo.html",
+    "proof/before-1280.png",
+    "proof/after-1280.png",
+    "proof/demo-1280.webm",
+    "proof/after-390.png",
+    "proof/battle-1280.png",
+    "proof/battle-390.png",
+    "proof/before-390.png",
+    "proof/cloak-1280.png",
+    "proof/cloak-390.png",
+    "proof/compare-1280.png",
+    "proof/compare-390.png",
+    "proof/empty-1280.png",
+    "proof/empty-390.png",
+    "proof/equipped-1280.png",
+    "proof/equipped-390.png",
+    "proof/first-1280.png",
+    "proof/first-390.png",
+    "proof/full-390.png",
+    "proof/level-1280.png",
+    "proof/level-390.png",
+    "proof/locked-1280.png",
+    "proof/locked-390.png",
+    "proof/long-1280.png",
+    "proof/long-390.png",
+    "proof/demo-390.webm"
+  ],
+  "verify": {
+    "exit": 0,
+    "stdout": "1280 after [ 1280, 720, 0 ]\n1280 first [ 1280, 720, 0 ]\n1280 cloak [ 1280, 720, 0 ]\n1280 compare [ 1280, 720, 0 ]\n1280 equipped [ 1280, 720, 0 ]\n1280 battle [ 1280, 720, 0 ]\n1280 locked [ 1280, 720, 0 ]\n1280 long [ 1280, 720, 0 ]\n1280 level [ 1280, 720, 0 ]\n1280 empty [ 1280, 720, 0 ]\n1280 PASS\n390 after [ 390, 1139, 0 ]\n390 full [ 390, 1139, 0 ]\n390 first [ 390, 1139, 270 ]\n390 cloak [ 390, 1139, 270 ]\n390 compare [ 390, 1139, 241 ]\n390 equipped [ 390, 1136, 241 ]\n390 battle [ 390, 1137, 268 ]\n390 locked [ 390, 1177, 241 ]\n390 long [ 390, 1408, 0 ]\n390 level [ 390, 1366, 399 ]\n390 empty [ 390, 1086, 242 ]\n390 PASS\n",
+    "stderr": [
+      ""
+    ]
+  },
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "items": [
+    {
+      "id": 0,
+      "name": "匕首",
+      "slot": "武器",
+      "rarity": "普通",
+      "required": 1,
+      "attack": 4,
+      "defense": 2,
+      "locked": false
+    },
+    {
+      "id": 1,
+      "name": "逆风长弓",
+      "slot": "武器",
+      "rarity": "稀有",
+      "required": 6,
+      "attack": 10,
+      "defense": 0,
+      "locked": false
+    },
+    {
+      "id": 2,
+      "name": "渡鸦守望者的银纹仪仗长剑（北境巡游纪念版）",
+      "slot": "武器",
+      "rarity": "史诗",
+      "required": 8,
+      "attack": 7,
+      "defense": 4,
+      "locked": true
+    },
+    {
+      "id": 3,
+      "name": "猎王之牙",
+      "slot": "武器",
+      "rarity": "史诗",
+      "required": 12,
+      "attack": 15,
+      "defense": 3,
+      "locked": false
+    },
+    {
+      "id": 4,
+      "name": "旧皮甲",
+      "slot": "护甲",
+      "rarity": "普通",
+      "required": 1,
+      "attack": 0,
+      "defense": 5,
+      "locked": false
+    },
+    {
+      "id": 5,
+      "name": "灰羽斗篷",
+      "slot": "护甲",
+      "rarity": "稀有",
+      "required": 5,
+      "attack": 3,
+      "defense": 3,
+      "locked": false
+    },
+    {
+      "id": 6,
+      "name": "赤铜重铠",
+      "slot": "护甲",
+      "rarity": "史诗",
+      "required": 9,
+      "attack": 1,
+      "defense": 12,
+      "locked": false
+    },
+    {
+      "id": 7,
+      "name": "引路石",
+      "slot": "饰品",
+      "rarity": "普通",
+      "required": 3,
+      "attack": 1,
+      "defense": 1,
+      "locked": false
+    },
+    {
+      "id": 8,
+      "name": "雪松吊坠",
+      "slot": "饰品",
+      "rarity": "稀有",
+      "required": 7,
+      "attack": 0,
+      "defense": 4,
+      "locked": true
+    }
+  ]
+}

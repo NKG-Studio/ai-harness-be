@@ -1,0 +1,179 @@
+Round 1
+game.mjs 13b9d39df8ee86db9de243f555dc9a9df975ffa71ddca3be89619e4ab56f49a0 
+main.mjs e37237f905da509e6affe37775da1a8c5de049707ecdcc60a375ab21d9a02a27 
+input.mjs db0ac63cbfc4a0021105200c5d1a904ffe64bb92e2033425a3a20321614ab88a 
+index.html 87cd37a61729c7e8406e6e6d69263eb5bce15eac0e5c2ce929d44aec82f0e939 
+style.css b937cc2494c988a939ca8dc555af872fa552c29832237181e254731f9cc101de 
+draw.mjs 782c9efcd21db13f4d569e4b887c57c53bb18bf6423e5c232b89bc800ff5c963 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false true) true true false true
+Round 2
+game.mjs dbf23d4d07a92d85cf805c907dc3476c77ca444b22429bc0fe2dd75af325bf6f 
+main.mjs 75a80a62b388edc4474d29d1e5cd9814af29f47bc1f357dec6b799bd1b9f73b0 
+input.mjs db0ac63cbfc4a0021105200c5d1a904ffe64bb92e2033425a3a20321614ab88a 
+index.html de00ea8a908660965eb8f1f94fe73746f62f309bb44c8280ecc87e7799480985 
+style.css 95d432e27ac2bc1e3244ae3bc494692621c27590336265eaa99b3717373acb72 
+draw.mjs 9478a3d08f1619006443b01a801fd213e92cc341a8cd52dac175b65329051c65 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false true) true true false true
+balance 0 clockwise wins 0 mean score 16.9 -> 1 hp 1.2 max burst 1
+reverse wins 0 mean score 20 -> 1 hp 2.4 max burst 1
+inset60 wins 0 mean score 14 -> 1 hp 1 max burst 1
+inset120 wins 0 mean score 12.2 -> 1 hp 1.7 max burst 1
+tutorial wins 0 mean score 1 -> 1 hp 4 max burst 1
+small wins 0 mean score 7.7 -> 7.7 hp 0.5 max burst 4
+wall wins 0 mean score 13.5 -> 13.5 hp 2 max burst 5
+regular wins 6 mean score 17.3 -> 17.3 hp 2.6 max burst 7
+detour wins 0 mean score 7.8 -> 7.8 hp 3.9 max burst 8
+Recovery and balance checks passed
+ 
+Round 3
+game.mjs 0c7dec8cfff6dc8983c7263e721aaa13897c24f3c0cc73f0442bfdc946a1e8e4 
+main.mjs fb83af2086046caff25d6f1c3e6391f04c1efe4f3dda091b90689fc49103f0ab 
+input.mjs db0ac63cbfc4a0021105200c5d1a904ffe64bb92e2033425a3a20321614ab88a 
+index.html 45239db389a1f04f81da39014012165888358848aece4e292baac834b2cf3813 
+style.css 95d432e27ac2bc1e3244ae3bc494692621c27590336265eaa99b3717373acb72 
+draw.mjs e07af3207aa8268fc8a5e0dbd3f91c550757110a3b912857f92a59e066559d44 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false true) true true false true
+balance 0 clockwise wins 0 mean score 16.9 -> 1 hp 1.2 max burst 1
+reverse wins 0 mean score 20 -> 1 hp 2.4 max burst 1
+inset60 wins 0 mean score 14 -> 1 hp 1 max burst 1
+inset120 wins 0 mean score 12.2 -> 1 hp 1.7 max burst 1
+tutorial wins 0 mean score 1 -> 1 hp 4 max burst 1
+small wins 0 mean score 7.7 -> 7.7 hp 0.5 max burst 4
+wall wins 0 mean score 13.5 -> 13.5 hp 2 max burst 5
+regular wins 6 mean score 17.3 -> 17.3 hp 2.6 max burst 7
+detour wins 0 mean score 7.8 -> 7.8 hp 3.9 max burst 8
+Recovery and balance checks passed
+ 
+growth-test 0 Growth, decoy, return, mirror and hybrid checks passed
+ 
+Round 4
+game.mjs bb2a0a263b07fa14c8fd73838d643e517387d7f2af3db41e160cce724b3ba24e same as r03 in baseline? true
+main.mjs a33b89fdb2c4f4cede3fa4aa23b7a5e589d764661d527802171c762e2b2809eb same as r03 in baseline? true
+input.mjs db0ac63cbfc4a0021105200c5d1a904ffe64bb92e2033425a3a20321614ab88a same as r03 in baseline? true
+index.html 9f1e77499e2cd964e056732923ca12026b4eec0f4b915d2b69980f1856dde028 same as r03 in baseline? true
+style.css ff6e95a49ef960766059a2b99bb98ab5fd6e3e9cf2f22ea59e07a3e271e5c497 same as r03 in baseline? true
+draw.mjs e2199e440dcba0300127c87b5788e6fe3eb512523da66414c6bda96aad8eca38 same as r03 in baseline? true
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false true) true true false true
+balance 0 clockwise wins 0 mean score 16.9 -> 1 hp 1.2 max burst 1
+reverse wins 0 mean score 20 -> 1 hp 2.4 max burst 1
+inset60 wins 0 mean score 14 -> 1 hp 1 max burst 1
+inset120 wins 0 mean score 12.2 -> 1 hp 1.7 max burst 1
+tutorial wins 0 mean score 1 -> 1 hp 4 max burst 1
+small wins 0 mean score 7.7 -> 7.7 hp 0.5 max burst 4
+wall wins 0 mean score 13.5 -> 13.5 hp 2 max burst 5
+regular wins 6 mean score 17.3 -> 17.3 hp 2.6 max burst 7
+detour wins 0 mean score 7.8 -> 7.8 hp 3.9 max burst 8
+Recovery and balance checks passed
+ 
+growth-test 0 Growth, decoy, return, mirror and hybrid checks passed
+ 
+parity 0 opening {
+  checks: 50,
+  count: 2613,
+  phase: 'won',
+  score: 387,
+  hp: 4,
+  kills: 387
+}
+skills {
+  checks: 72,
+  count: 1708,
+  phase: 'won',
+  score: 1302,
+  hp: 4,
+  kills: 1292
+}
+boundary {
+  checks: 14,
+  count: 3000,
+  phase: 'running',
+  score: 0,
+  hp: 3,
+  kills: 0
+}
+standard { checks: 3480, count: 3, phase: 'won', score: 19, hp: 4, kills: 6 }
+Parity OK {
+  equalTickHashes: 136,
+  chromeFinal: '4df3c395e2921b7c129b069ce1613b748aad416118911d10608c250548b86670',
+  chromeNodeAgree: true
+} {
+  equalTickHashes: 56,
+  chromeFinal: '1caefb733801f91c0f2c6b74591254969e8f98f45de3b5b82c237eb9ff83b4ef',
+  chromeNodeAgree: true
+}
+ 
+Round 5
+game.mjs 873bd3acfdadfbc61e805ba1de9607b34c25d123752f83f9bc4a5d24cf417a29 
+main.mjs 87b1f59126e4c38c72a3cef825e4cc1f70a9fcdf22dd65b0b43f905ac2c688b0 
+input.mjs db0ac63cbfc4a0021105200c5d1a904ffe64bb92e2033425a3a20321614ab88a 
+index.html d7a932585b9c1f9d626ab1c2abc6bd75fef0a88186fada01a100fe49dd66f8d1 
+style.css 5f5f5c34b056e47fde6514f69d5e946efdc9de5e4f0a3cbf14a971417a97552d 
+draw.mjs 5de36d24907435b1c3c580b4393ad243c39e101c8976efcf70d4380340cf3b9d 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false true) true true false true
+balance 0 clockwise wins 0 mean score 16.9 -> 1 hp 1.2 max burst 1
+reverse wins 0 mean score 20 -> 1 hp 2.4 max burst 1
+inset60 wins 0 mean score 14 -> 1 hp 1 max burst 1
+inset120 wins 0 mean score 12.2 -> 1 hp 1.7 max burst 1
+tutorial wins 0 mean score 1 -> 1 hp 4 max burst 1
+small wins 0 mean score 7.7 -> 7.7 hp 0.5 max burst 4
+wall wins 0 mean score 13.5 -> 13.5 hp 2 max burst 5
+regular wins 6 mean score 17.3 -> 17.3 hp 2.6 max burst 7
+detour wins 0 mean score 7.8 -> 1 hp 3 max burst 1
+Recovery and balance checks passed
+ 
+growth-test 0 One choice, lure, anchor and mirror passed
+ 
+parity 0 field { checks: 136, count: 3000 }
+cluster { checks: 56, count: 3000 }
+opening { checks: 50, count: 2611, score: 389, phase: 'running' }
+standard { checks: 3480, count: 3, score: 19, phase: 'won' }
+ 
+Round 6
+game.mjs dab75931049d80e45e860368e461d067852783b47dc2db92588b15081f290c10 
+main.mjs 7e5a19e1efaf099c782aa3852867489944eb30bf02e0714fd055917bd72ab6b2 
+input.mjs eba20ab6f7772c9add19c7ae80ee29af66e185ba59e0af9cacefae291d3dfaf9 
+index.html 94bd631825180e9e5679fc334a77b75e287c19e27b7041c386267d42c4cb3a30 
+style.css af03ba4e50b627d374d4e1d435a322370bd78b1dd0dfb9ea759ec4f548ee675d 
+draw.mjs ed29128e5eb11a8becd6307ecf0e46f6870f0b5b5a09b805b48decdfc972d628 
+line,reverse,turn,open (expect all false) false false false false
+crossing,inside,outside,boundary (expect true true false true) true true false true
+balance 0 clockwise wins 0 mean score 16.9 -> 1 hp 1.2 max burst 1
+reverse wins 0 mean score 20 -> 1 hp 2.4 max burst 1
+inset60 wins 0 mean score 14 -> 1 hp 1 max burst 1
+inset120 wins 0 mean score 12.2 -> 1 hp 1.7 max burst 1
+tutorial wins 0 mean score 1 -> 1 hp 4 max burst 1
+small wins 0 mean score 7.7 -> 7.6 hp 0.4 max burst 4
+wall wins 0 mean score 13.5 -> 12.1 hp 1.8 max burst 5
+regular wins 2 mean score 17.3 -> 16.8 hp 2.8 max burst 7
+detour wins 0 mean score 7.8 -> 1 hp 3 max burst 1
+Regular after five laps [
+      1,   7,   19,
+     42, 256, 2026,
+  65535
+]
+Recovery and balance checks passed
+ 
+growth-test 0 One choice, lure, anchor and mirror passed
+ 
+parity 0 field { checks: 136, count: 3000 }
+cluster { checks: 56, count: 3000 }
+opening { checks: 50, count: 2611, score: 389, phase: 'running' }
+standard { checks: 890, count: 2, score: 6, phase: 'running' }
+ 
+release-test 0 Small-loop stress lost 590 10.033333333333333 2410
+Tail, warning, anchor and exploit tests passed
+ 
+verify 0 won 20 2 29.75
+lost 0 0 9.13
+Geometry and simulation passed
+Controls passed
+清除成功 00:29
+飞船坠毁 00:09
+Perimeter, single choice, signal, reset and anchor replay passed
+Chrome passed
+ 

@@ -1,0 +1,80 @@
+{
+  "OMP": {
+    "criteria": {
+      "渲染正确性": {
+        "points": 4,
+        "basis": "四个路径点的相机、目标、时刻、风力和绘图尺寸均吻合，近岸沙滩、泡沫及木桩倒影相接，上午与下午树影换侧。正午俯视部分岸石周围呈独立圆环，草丛不进入镜像和投影。见 proof1/OMP/views.jpg、proof1/OMP/light.jpg、OMP/r01/scene.js。"
+      },
+      "画面": {
+        "points": 4,
+        "basis": "金黄主树与冷色山林形成焦点，码头和小艇引导视线，晚霞、灯光、萤火与倒影在低机位仍有层次。正午树冠大片亮黄，近景草尖偏亮，云边偏糊。见 proof1/OMP/views.jpg、proof1/OMP/motion.jpg。"
+      },
+      "Shader 与数学": {
+        "points": 5,
+        "basis": "OMP/r01/island.js 把地高、接触暗部和湿区写入同一纹理，OMP/r01/shaders.js 结合视线水柱、双层法线、Fresnel、投影反射和坡度偏置四点阴影，投影与主通道共享弯曲函数。近水、强风和日夜换向均有实证，见 proof1/OMP/motion.jpg、proof1/OMP/light.json。"
+      },
+      "性能": {
+        "points": 5,
+        "basis": "proof1/OMP/run.json 中 RTX 5080、1080p 原始分辨率，公开、快速横移、强风夜景各预热一次后三测回调 FPS 中位均 160，P99 中位均 6.5 ms，九次最大 6.8 ms。仅代表 Chrome 回调。"
+      },
+      "动态稳定性": {
+        "points": 4,
+        "basis": "强风草浪、波纹与云层持续移动，窗口往返及快速横移无 GL 报错，0/24 同相位逐像素一致。18 时前后仍有约 1.21% 像素平均通道差超过 10，静止时倒影和阴影限频。见 proof1/OMP/run.json、proof1/OMP/light.json、proof1/OMP/motion.jpg。"
+      },
+      "技术取舍": {
+        "points": 5,
+        "basis": "半宽高镜像、静止时分频更新和相机变化时强制刷新配合，合批、预烘焙接触暗部和可调分辨率有明确成本边界，文档交代近似与省略内容。见 OMP/r01/scene.js、OMP/r01/README.md、proof1/OMP/run.json。"
+      },
+      "维护性": {
+        "points": 4,
+        "basis": "交互、渲染、几何、GLSL 分文件，提供状态读取和带断言的复测脚本。批次和随机流为模块级可变状态，材质类型依赖数字约定。见 OMP/r01/app.js、OMP/r01/island.js、OMP/r01/capture.mjs。"
+      }
+    },
+    "strict": "pass",
+    "checks": "P0 3/3，P1 14/14，未测必要项无。逐项见 proof1/checks.md。另测 60 FPS 目标达标，未测物理显示帧率或长时温升。",
+    "gaps": [
+      "正午俯视树冠高光层次较少，部分岸石泡沫呈规则圆环。",
+      "细草省略投影和镜像，静止时阴影、倒影刷新低于主画面。"
+    ],
+    "summary": "昼夜氛围鲜明，水岸和植被细节丰富，回放与性能稳定。正午亮部和局部泡沫形状仍可改善。"
+  },
+  "Codex": {
+    "criteria": {
+      "渲染正确性": {
+        "points": 4,
+        "basis": "四点回放及尺寸吻合，浅水过渡、草木和灯笼倒影、日间投影均可辨。近岸两条泡沫沿地形走向，未逐石贴合，晨昏交界水上长影会换侧。见 proof1/Codex/path0.jpg、proof1/Codex/light.jpg、proof1/Codex/run.json。"
+      },
+      "画面": {
+        "points": 5,
+        "basis": "栈桥、石阶、灯笼和鸟居串起视线，红枫与青松形成主次，岸边睡莲和碎石经得住低机位观察。落日高光带、雾山、深夜局部暖光在多视角保持空间层次，正午俯视局部偏亮。见 proof1/Codex/views.jpg、proof1/Codex/motion.jpg、proof1/Codex/path0.jpg。"
+      },
+      "Shader 与数学": {
+        "points": 4,
+        "basis": "同源高度图驱动深浅、焦散和泡沫，多尺度扰动配合 Fresnel 和镜像投影，九点阴影边缘衰减及两遍分离辉光完整。主光方向按太阳高度符号翻转，强度下限 0.21 导致过渡不连续。见 Codex/r01/shaders.js、Codex/r01/main.js、proof1/Codex/light.jpg。"
+      },
+      "性能": {
+        "points": 5,
+        "basis": "proof1/Codex/run.json 中 RTX 5080、1080p 原始分辨率，公开、快速横移、强风夜景各预热一次后三测回调 FPS 中位分别为 160、159.99、159.99，P99 中位均 6.5 ms，九次最大 6.7 ms。仅代表 Chrome 回调。"
+      },
+      "动态稳定性": {
+        "points": 3,
+        "basis": "强风、快移和窗口切换保持绘制，跨午夜同相位无差异。但 5.999→6.001、17.999→18.001 时岸石、树冠和水上长影突变，平均通道差超过 10 的像素分别占 17.36% 和 20.55%。见 proof1/Codex/light.json、proof1/Codex/light.jpg、proof1/Codex/run.json。"
+      },
+      "技术取舍": {
+        "points": 4,
+        "basis": "合批、60% 边长镜像和四分之一边长辉光兼顾局部照明与性能，明确记录镜像、云团和阴影局限。每帧全量绘制岛区阴影与镜像，没有独立画质缩放。见 Codex/r01/main.js、Codex/r01/README.md、proof1/Codex/run.json。"
+      },
+      "维护性": {
+        "points": 4,
+        "basis": "世界生成、GLSL、截图回放与断言测试分文件，状态可读，复测参数明确。主文件同时负责多通道渲染、交互和时钟，几何生成共享可变数组和种子，类型依赖数字编码。见 Codex/r01/world.js、Codex/r01/main.js、Codex/r01/bench.mjs。"
+      }
+    },
+    "strict": "pass",
+    "checks": "P0 3/3，P1 14/14，未测必要项无。逐项见 proof1/checks.md。另测 60 FPS 目标达标，未测物理显示帧率或长时温升。",
+    "gaps": [
+      "晨昏换向时明暗和投影突跳，尤其是水面长影。",
+      "泡沫未逐石贴合，正午俯视局部高光偏亮。"
+    ],
+    "summary": "构图和昼夜用色统一，近岸细节与局部灯光突出。回放、交互和性能达标，日月交替时阴影连续性不足。"
+  }
+}

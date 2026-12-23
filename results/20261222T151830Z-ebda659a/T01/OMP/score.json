@@ -1,0 +1,57 @@
+{
+  "id": "T01",
+  "task": "T01",
+  "status": "passed",
+  "rounds": [
+    {
+      "round": 1,
+      "submission": "T01/OMP/r01",
+      "evidence": [
+        "T01/OMP/r01/receipt.json",
+        "T01/review/main"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "scope": "all",
+      "criteria": {
+        "核心决策与乐趣": {
+          "points": 3,
+          "basis": "按冲刺裁旧区并定下条底边，贪刀、避弹和追满签回血有取舍。但26秒前的线最迟29.38秒消失，31秒后缺重画动作，无法依原叙述取得第三签。见 OMP/r01/answer.md L40–95、417–426，proof1/numbers.txt。"
+        },
+        "构筑差异": {
+          "points": 4,
+          "basis": "排除四项主要放宽距离或角度的改造后仍有20项可辨用法。记忆叠镜像、交点穿甲、穿轴迁移使同一卫兵和双钉出现不同解法，部分改造仍集中扩覆盖。见 proof1/OMP.md §4–5。"
+        },
+        "敌人与关卡互动": {
+          "points": 4,
+          "basis": "五敌分别压迫聚怪、出手时机、落点、续刀和路线。母版三阶段考单点、同步和先后，错失回滚清晰，最远点位受干扰时未展示逐尺验证。见 proof1/OMP.md §5–7。"
+        },
+        "可落地性": {
+          "points": 4,
+          "basis": "两人十二周有分工，九版刷新节拍支持目标局长，复用场地和部件。折返零长底边等组合边界尚待定义。见 proof1/OMP.md §1、4。"
+        },
+        "验证方案": {
+          "points": 4,
+          "basis": "记录轨迹、固定策略对照、换序盲测及自由重玩均对应否决条件。计划只有一套编队，三组对照及熟练基准未落实。见 OMP/r01/answer.md L487–527，proof1/OMP.md §8。"
+        }
+      }
+    }
+  ],
+  "score": 74.0,
+  "metrics": {
+    "tokens": 25241,
+    "cost": 0.6007760000000001,
+    "currency": "USD",
+    "interventions": 0,
+    "reworkMinutes": 0,
+    "durationSeconds": 429.44497323036194
+  },
+  "gaps": [
+    "第一只钉头兽被裁时上一条线已过期，红签进度缺一步依据。",
+    "固定策略否决所需的三组编队与第二天安排不一致。"
+  ],
+  "strict": "not_applicable",
+  "preference": "tie"
+}

@@ -1,0 +1,4 @@
+0 1150097 bytes 70 stones
+1 1148700 bytes 110 stones
+2 1149712 bytes 150 stones
+3 1149415 bytes 190 stones
