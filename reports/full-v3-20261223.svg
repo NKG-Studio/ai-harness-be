@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">Full v3 · 九项能力得分与领先分差</title>
+  <desc id="desc">左侧列出百分制得分，右侧从零线向左表示 Codex 领先，向右表示 OMP 领先。分差按未舍入的得分计算。</desc>
+  <style>
+    svg { font: 17px 'Segoe UI', 'Microsoft YaHei', sans-serif; font-variant-numeric: tabular-nums; fill: #24292f }
+    .panel { fill: #f6f8fa; stroke: #d0d7de }
+    .rule { stroke: #afb8c1 }
+    .codex { fill: #0969da }
+    .omp { fill: #8250df }
+    .muted { fill: #57606a; font-size: 14px }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #f0f6fc }
+      .panel { fill: #161b22; stroke: #3d444d }
+      .rule { stroke: #656c76 }
+      .codex { fill: #58a6ff }
+      .omp { fill: #bc8cff }
+      .muted { fill: #b1bac4 }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="758" height="398" rx="12"/>
+  <path class="rule" d="M18 48H742 M516 48V362"/>
+  <g font-weight="bold" text-anchor="middle">
+    <text x="20" y="32" text-anchor="start">能力</text>
+    <text x="150" y="32" class="codex">Codex</text>
+    <text x="238" y="32" class="omp">OMP</text>
+    <text x="400" y="32" class="codex">← Codex 领先</text>
+    <text x="516" y="32">0</text>
+    <text x="632" y="32" class="omp">OMP 领先 →</text>
+  </g>
+  <!-- 以 x=516 为零点，分差每分 32 像素。 -->
+  <g text-anchor="middle">
+    <g transform="translate(0 68)">
+      <text x="20" y="6" text-anchor="start">性能优化</text><text x="150" y="6">93.14</text><text x="238" y="6">88.57</text>
+      <g class="codex"><rect x="369.76" y="-7" width="146.24" height="14"/><text x="361" y="6" text-anchor="end">4.57</text></g>
+    </g>
+    <g transform="translate(0 102)">
+      <text x="20" y="6" text-anchor="start">审美</text><text x="150" y="6">94.50</text><text x="238" y="6">91.44</text>
+      <g class="codex"><rect x="418.08" y="-7" width="97.92" height="14"/><text x="410" y="6" text-anchor="end">3.06</text></g>
+    </g>
+    <g transform="translate(0 136)">
+      <text x="20" y="6" text-anchor="start">图形学</text><text x="150" y="6">90.33</text><text x="238" y="6">89.78</text>
+      <g class="codex"><rect x="498.08" y="-7" width="17.92" height="14"/><text x="490" y="6" text-anchor="end">0.56</text></g>
+    </g>
+    <g transform="translate(0 170)">
+      <text x="20" y="6" text-anchor="start">故障定位</text><text x="150" y="6">98.40</text><text x="238" y="6">98.40</text>
+      <circle cx="516" r="4"/><text x="532" y="5" class="muted" text-anchor="start">持平</text>
+    </g>
+    <g transform="translate(0 204)">
+      <text x="20" y="6" text-anchor="start">代码审查</text><text x="150" y="6">100.00</text><text x="238" y="6">100.00</text>
+      <circle cx="516" r="4"/><text x="532" y="5" class="muted" text-anchor="start">持平</text>
+    </g>
+    <g transform="translate(0 238)">
+      <text x="20" y="6" text-anchor="start">玩法</text><text x="150" y="6">90.65</text><text x="238" y="6">90.69</text>
+      <g class="omp"><rect x="516" y="-7" width="1.28" height="14"/><text x="526" y="6" text-anchor="start">0.04</text></g>
+    </g>
+    <g transform="translate(0 272)">
+      <text x="20" y="6" text-anchor="start">编码</text><text x="150" y="6">95.89</text><text x="238" y="6">96.11</text>
+      <g class="omp"><rect x="516" y="-7" width="7.36" height="14"/><text x="532" y="6" text-anchor="start">0.23</text></g>
+    </g>
+    <g transform="translate(0 306)">
+      <text x="20" y="6" text-anchor="start">多轮工程</text><text x="150" y="6">92.86</text><text x="238" y="6">96.00</text>
+      <g class="omp"><rect x="516" y="-7" width="100.48" height="14"/><text x="625" y="6" text-anchor="start">3.14</text></g>
+    </g>
+    <g transform="translate(0 340)">
+      <text x="20" y="6" text-anchor="start">推理</text><text x="150" y="6">89.88</text><text x="238" y="6">95.41</text>
+      <g class="omp"><rect x="516" y="-7" width="176.96" height="14"/><text x="701" y="6" text-anchor="start">5.53</text></g>
+    </g>
+  </g>
+  <text x="20" y="382" class="muted">各项满分 100。条长表示领先分数，分差在得分四舍五入前计算。</text>
+</svg>
